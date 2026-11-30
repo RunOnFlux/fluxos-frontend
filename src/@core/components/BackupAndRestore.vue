@@ -1850,8 +1850,6 @@ const restoreFromLocalFile = async () => {
     const headers = {
       zelidauth,
       'Content-Type': 'application/json',
-      'Access-Control-Allow-Origin': '*',
-      Connection: 'keep-alive',
     }
 
     const url = props.currentInstanceIp.split(':')[0]
@@ -1916,8 +1914,6 @@ const restoreFromRemoteFile = async () => {
     const headers = {
       zelidauth,
       'Content-Type': 'application/json',
-      'Access-Control-Allow-Origin': '*',
-      Connection: 'keep-alive',
     }
 
     // A remote archive is read from the browser where its server allows it
@@ -2190,8 +2186,6 @@ async function createBackup(selectedBackupComponents) {
   const headers = {
     zelidauth,
     'Content-Type': 'application/json',
-    'Access-Control-Allow-Origin': '*',
-    Connection: 'keep-alive',
   }
 
   const postLayout = buildPostBody('backup')
@@ -2662,8 +2656,6 @@ async function restoreFromFluxDrive(newComponents) {
   const headers = {
     zelidauth,
     'Content-Type': 'application/json',
-    'Access-Control-Allow-Origin': '*',
-    Connection: 'keep-alive',
   }
 
   const postLayout = buildPostBody('restore', 'remote')
@@ -2952,7 +2944,6 @@ async function upload(file) {
       }
     }
 
-    xhr.setRequestHeader('Access-Control-Allow-Origin', '*')
     xhr.send(formData)
   })
 }
