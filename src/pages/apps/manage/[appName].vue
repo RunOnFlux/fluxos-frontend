@@ -1892,7 +1892,6 @@ async function executeLocalCommand(
   command,
   postObject = null,
   axiosConfigAux = null,
-  skipCache = false,
   suppressErrorAlert = false,
 ) {
   try {
@@ -1901,7 +1900,6 @@ async function executeLocalCommand(
     const axiosConfig = axiosConfigAux || {
       headers: {
         zelidauth,
-        ...(skipCache && { "x-apicache-bypass": "true" }),
       },
       timeout: 60000,
     }
@@ -2224,7 +2222,6 @@ async function getInstalledApplicationSpecifics(silent = false) {
         `/apps/installedapps/${appName.value}`,
         null,
         null,
-        true,
         true, // suppressErrorAlert
       )
 
@@ -2450,7 +2447,7 @@ async function appsGetListAllApps() {
   // Skip if logout is in progress or not authorized
   if (!globalZelidAuthorized.value || logoutTrigger.value) return
 
-  const response = await executeLocalCommand("/apps/listallapps", null, null, true)
+  const response = await executeLocalCommand("/apps/listallapps")
 
   getAllAppsResponse.value.status = response?.data?.status
   getAllAppsResponse.value.data = response?.data?.data

@@ -120,24 +120,10 @@ export default {
     })
   },
   getRouterIP() {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    
-    return Api().get('/flux/routerip', axiosConfig)
+    return Api().get('/flux/routerip')
   },
   getAPIPort() {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    
-    return Api().get('/flux/apiport', axiosConfig)
+    return Api().get('/flux/apiport')
   },
 
   // The enterprise app owners the node holds, flattened from the policy document it
@@ -150,14 +136,7 @@ export default {
     return Api().get('/flux/marketplaceurl')
   },
   getZelid() {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    
-    return Api().get('/flux/zelid', axiosConfig)
+    return Api().get('/flux/zelid')
   },
   getStaticIpInfo() {
     return Api().get('/flux/staticip')
@@ -169,7 +148,6 @@ export default {
     const axiosConfig = {
       headers: {
         zelidauth: zelidauthHeader,
-        'x-apicache-bypass': true,
       },
     }
 
