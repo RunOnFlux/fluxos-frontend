@@ -73,16 +73,16 @@ export default {
     return Api().post('/flux/broadcastmessage', JSON.stringify(data), axiosConfig)
   },
   connectedPeers() {
-    return Api().get(`/flux/connectedpeers?timestamp=${Date.now()}`)
+    return Api().get('/flux/connectedpeers')
   },
   connectedPeersInfo() {
-    return Api().get(`/flux/connectedpeersinfo?timestamp=${Date.now()}`)
+    return Api().get('/flux/connectedpeersinfo')
   },
   incomingConnections() {
-    return Api().get(`/flux/incomingconnections?timestamp=${Date.now()}`)
+    return Api().get('/flux/incomingconnections')
   },
   incomingConnectionsInfo() {
-    return Api().get(`/flux/incomingconnectionsinfo?timestamp=${Date.now()}`)
+    return Api().get('/flux/incomingconnectionsinfo')
   },
   addPeer(zelidauthHeader, ip) {
     return Api().get(`/flux/addpeer/${ip}`, {
