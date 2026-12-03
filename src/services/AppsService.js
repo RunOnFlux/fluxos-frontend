@@ -2,22 +2,10 @@ import Api from '@/services/ApiClient'
 
 export default {
   listRunningApps() {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-    
-    return Api().get('/apps/listrunningapps', axiosConfig)
+    return Api().get('/apps/listrunningapps')
   },
   installedApps() {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-    
-    return Api().get('/apps/installedapps', axiosConfig)
+    return Api().get('/apps/installedapps')
   },
   availableApps() {
     return Api().get('/apps/availableapps')
@@ -29,7 +17,6 @@ export default {
     const axiosConfig = {
       headers: {
         zelidauth: zelidauthHeader,
-        'x-apicache-bypass': true,
       },
     }
     
@@ -111,13 +98,7 @@ export default {
     return Api().get(`/apps/location/${name}`)
   },
   getAppInstallingLocation(name) {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    return Api().get(`/apps/installinglocation/${name}`, axiosConfig)
+    return Api().get(`/apps/installinglocation/${name}`)
   },
   globalAppSpecifications() {
     return Api().get('/apps/globalappsspecifications')
@@ -125,26 +106,17 @@ export default {
   myGlobalAppSpecifications(owner) {
     return Api().get(`/apps/globalappsspecifications?owner=${owner}`)
   },
-  permanentMessagesOwner(owner) {
-    return Api().get(`/apps/permanentmessages?owner=${owner}`)
+  messagesCountOwner(owner) {
+    return Api().get(`/apps/messagescount/${owner}`)
+  },
+  newestSpecificationsOwner(owner) {
+    return Api().get(`/apps/newestspecifications/owner/${owner}`)
   },
   getInstalledAppSpecifics(name) {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    return Api().get(`/apps/installedapps/${name}`, axiosConfig)
+    return Api().get(`/apps/installedapps/${name}`)
   },
   getAppSpecifics(name) {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    return Api().get(`/apps/appspecifications/${name}`, axiosConfig)
+    return Api().get(`/apps/appspecifications/${name}`)
   },
   getAppEncryptedSpecifics(name, zelidauthHeader, data, resolveStorage = false) {
     const axiosConfig = {
@@ -161,7 +133,6 @@ export default {
     const axiosConfig = {
       headers: {
         zelidauth: zelidauthHeader,
-        'x-apicache-bypass': true,
       },
     }
 
