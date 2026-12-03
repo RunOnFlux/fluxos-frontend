@@ -1639,7 +1639,6 @@ async function upload(file, isContentUpload = false) {
         xhr.setRequestHeader(key, headers[key])
       }
     })
-    xhr.setRequestHeader('Access-Control-Allow-Origin', '*')
     xhr.send(formData)
   })
 }
