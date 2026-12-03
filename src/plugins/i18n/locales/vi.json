@@ -2475,7 +2475,9 @@
           "globalDistribution": "Phân phối toàn cầu",
           "unlimitedBandwidth": "Băng thông không giới hạn"
         },
-        "customizable": "Có thể tùy chỉnh"
+        "customizable": "Có thể tùy chỉnh",
+        "addMonth": "Thêm 30 ngày",
+        "downgradeLater": "Dùng được khi gói hiện tại kết thúc"
       }
     }
   },
@@ -5135,6 +5137,7 @@
       "theforest": "Máy chủ The Forest với mọi cài đặt máy chủ, năm ô lưu, bản lưu co-op của bạn và bản sao lưu ngay trong trình duyệt",
       "icarus": "Máy chủ Icarus với mọi thiết lập máy chủ, thế giới bạn có thể chuyển đổi, tải lên và tải xuống, quản trị viên, cấm và sao lưu ngay trên trình duyệt",
       "killingfloor2": "Máy chủ Killing Floor 2 với mọi thiết lập máy chủ, trình chỉnh sửa vòng lặp bản đồ, bản đồ và mutator từ Workshop, người chơi trực tiếp với kick và cấm, và bản sao lưu ngay trên trình duyệt",
+      "foundry": "Máy chủ FOUNDRY với mọi cài đặt máy chủ, các thế giới bạn có thể chuyển đổi, bắt đầu bằng seed và nhập vào, tùy chọn phiên bản game, người chơi và bản sao lưu ngay trên trình duyệt",
       "wordpress": "WordPress phi tập trung, chống kiểm duyệt",
       "n8n": "Tự lưu trữ tự động hóa quy trình n8n",
       "openclaw": "Trợ lý AI tự lưu trữ, không phụ thuộc mô hình",

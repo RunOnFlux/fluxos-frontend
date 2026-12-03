@@ -4235,7 +4235,9 @@
         "signUp": "Zarejestruj się",
         "perDay": "/ dzień",
         "dailyCost": "Koszt dzienny",
-        "title": "FluxDrive Storage Plans"
+        "title": "FluxDrive Storage Plans",
+        "addMonth": "Dodaj 30 dni",
+        "downgradeLater": "Dostępne po zakończeniu obecnego planu"
       },
       "storageInfo": {
         "usedSpace": "Wykorzystane miejsce",
@@ -5136,6 +5138,7 @@
       "theforest": "Serwery The Forest ze wszystkimi ustawieniami serwera, pięcioma slotami zapisu, twoim zapisem co-op i kopiami zapasowymi w przeglądarce",
       "icarus": "Serwery Icarus ze wszystkimi ustawieniami serwera, światy, które możesz przełączać, wysyłać i pobierać, administratorzy, bany i kopie zapasowe w przeglądarce",
       "killingfloor2": "Serwery Killing Floor 2 ze wszystkimi ustawieniami serwera, edytor cyklu map, mapy i mutatory z Workshop, gracze na żywo z wyrzucaniem i banami oraz kopie zapasowe w przeglądarce",
+      "foundry": "Serwery FOUNDRY ze wszystkimi ustawieniami serwera, światy, które możesz przełączać, zaczynać od ziarna i importować, wybrana wersja gry, gracze i kopie zapasowe w przeglądarce",
       "wordpress": "Zdecentralizowany WordPress odporny na cenzurę",
       "n8n": "Samodzielnie hostowana automatyzacja n8n",
       "openclaw": "Samodzielnie hostowany asystent AI niezależny od modelu",

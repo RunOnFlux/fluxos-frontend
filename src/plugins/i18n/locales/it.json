@@ -2475,7 +2475,9 @@
           "globalDistribution": "Distribuzione globale",
           "unlimitedBandwidth": "Larghezza di banda illimitata"
         },
-        "customizable": "Personalizzabile"
+        "customizable": "Personalizzabile",
+        "addMonth": "Aggiungi 30 giorni",
+        "downgradeLater": "Disponibile al termine del piano attuale"
       }
     }
   },
@@ -5135,6 +5137,7 @@
       "theforest": "Server The Forest con tutte le impostazioni del server, cinque slot di salvataggio, il tuo salvataggio co-op e backup nel tuo browser",
       "icarus": "Server Icarus con tutte le impostazioni del server, mondi che puoi cambiare, caricare e scaricare, admin, ban e backup nel tuo browser",
       "killingfloor2": "Server Killing Floor 2 con tutte le impostazioni del server, editor del ciclo di mappe, mappe e mutator del Workshop, giocatori online con kick e ban, e backup nel tuo browser",
+      "foundry": "Server FOUNDRY con tutte le impostazioni del server, mondi che puoi cambiare, avviare con un seed e importare, la versione del gioco che preferisci, giocatori e backup nel tuo browser",
       "wordpress": "WordPress decentralizzato e resistente alla censura",
       "n8n": "Automazione dei flussi n8n self-hosted",
       "openclaw": "Assistente IA self-hosted e indipendente dal modello",

@@ -2475,7 +2475,9 @@
           "globalDistribution": "Distribution mondiale",
           "unlimitedBandwidth": "Bande passante illimitée"
         },
-        "customizable": "Personnalisable"
+        "customizable": "Personnalisable",
+        "addMonth": "Ajouter 30 jours",
+        "downgradeLater": "Disponible à la fin de votre offre actuelle"
       }
     }
   },
@@ -5135,6 +5137,7 @@
       "theforest": "Serveurs The Forest avec tous les réglages du serveur, cinq emplacements de sauvegarde, votre partie coopérative et des sauvegardes dans votre navigateur",
       "icarus": "Serveurs Icarus avec tous les paramètres serveur, mondes que vous pouvez changer, importer et exporter, admins, bannissements et sauvegardes dans votre navigateur",
       "killingfloor2": "Serveurs Killing Floor 2 avec tous les paramètres serveur, éditeur de rotation des cartes, cartes et mutateurs du Workshop, joueurs en direct avec expulsion et bannissement, et sauvegardes dans votre navigateur",
+      "foundry": "Serveurs FOUNDRY avec tous les paramètres serveur, des mondes que vous pouvez changer, démarrer avec une graine et importer, la version du jeu de votre choix, les joueurs et les sauvegardes dans votre navigateur",
       "wordpress": "WordPress décentralisé et résistant à la censure",
       "n8n": "Automatisation de workflows n8n auto-hébergée",
       "openclaw": "Assistant IA auto-hébergé, indépendant du modèle",
