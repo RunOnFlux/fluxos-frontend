@@ -5321,12 +5321,12 @@ onMounted(() => {
   if (!props.appSpec?.compose) {
     props.appSpec.compose = []
   } else {
-    // Ensure all compose components have repoauth and secrets fields
+    // Ensure all compose components have repoauth, and v7 components secrets (v8 has no secrets field)
     props.appSpec.compose.forEach(component => {
       if (!component.hasOwnProperty('repoauth')) {
         component.repoauth = ''
       }
-      if (!component.hasOwnProperty('secrets')) {
+      if (props.appSpec.version === 7 && !component.hasOwnProperty('secrets')) {
         component.secrets = ''
       }
     })
@@ -7034,11 +7034,13 @@ watch(() => isPrivateApp.value, async (newValue, oldValue) => {
       selectedNodes.value = []
       props.appSpec.nodes = []
       
-      // Clear repository auth and secrets for all versions
+      // Clear repository auth, and secrets on v7 (v8 has no secrets field)
       if (props.appSpec.compose) {
         props.appSpec.compose.forEach(component => {
           component.repoauth = ''
-          component.secrets = ''
+          if (props.appSpec.version === 7) {
+            component.secrets = ''
+          }
         })
       }
       
@@ -7168,9 +7170,11 @@ function addComposeComponent() {
     cpu: 1,
     ram: 1024,
     hdd: 10,
-    tiered: false,
+
+    // tiered exists up to v7 and secrets only on v7; v8 has neither
+    ...(props.appSpec.version <= 7 ? { tiered: false } : {}),
     repoauth: '',
-    secrets: '',
+    ...(props.appSpec.version === 7 ? { secrets: '' } : {}),
   }) - 1
 
   componentTab.value = `component-${index}`
@@ -8905,11 +8909,11 @@ async function verifyAppSpec() {
     // NOTE: V4-V7 specs keep their tiered fields and secrets when validating as-is
     // These fields are only removed during spec version conversion (handled separately)
 
-    // V8: Ensure tiered fields don't exist in components
+    // V8: Ensure tiered fields and secrets don't exist in components; v8 has neither, and a v9 node refuses them
     if (appSpecTemp.version >= 8) {
-      console.log('[V8 Cleanup] Ensuring no tiered fields in components')
+      console.log('[V8 Cleanup] Ensuring no tiered fields or secrets in components')
       if (appSpecTemp.compose && Array.isArray(appSpecTemp.compose)) {
-        const fieldsToCheck = ['tiered', 'cpubasic', 'rambasic', 'hddbasic', 'cpusuper', 'ramsuper', 'hddsuper', 'cpubamf', 'rambamf', 'hddbamf']
+        const fieldsToCheck = ['tiered', 'cpubasic', 'rambasic', 'hddbasic', 'cpusuper', 'ramsuper', 'hddsuper', 'cpubamf', 'rambamf', 'hddbamf', 'secrets']
 
         appSpecTemp.compose.forEach((component, index) => {
           const foundTieredFields = fieldsToCheck.filter(field => component[field] !== undefined)
@@ -8927,6 +8931,7 @@ async function verifyAppSpec() {
           delete component.cpubamf
           delete component.rambamf
           delete component.hddbamf
+          delete component.secrets
         })
       }
     }
