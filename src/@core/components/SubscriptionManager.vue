@@ -8909,11 +8909,11 @@ async function verifyAppSpec() {
     // NOTE: V4-V7 specs keep their tiered fields and secrets when validating as-is
     // These fields are only removed during spec version conversion (handled separately)
 
-    // V8: Ensure tiered fields and secrets don't exist in components; v8 has neither, and a v9 node refuses them
+    // V8: Ensure the v7 component fields (tiered, secrets, envFluxStorage) don't exist; v8 has none of them, and a v9 node refuses them
     if (appSpecTemp.version >= 8) {
-      console.log('[V8 Cleanup] Ensuring no tiered fields or secrets in components')
+      console.log('[V8 Cleanup] Ensuring no v7 component fields in components')
       if (appSpecTemp.compose && Array.isArray(appSpecTemp.compose)) {
-        const fieldsToCheck = ['tiered', 'cpubasic', 'rambasic', 'hddbasic', 'cpusuper', 'ramsuper', 'hddsuper', 'cpubamf', 'rambamf', 'hddbamf', 'secrets']
+        const fieldsToCheck = ['tiered', 'cpubasic', 'rambasic', 'hddbasic', 'cpusuper', 'ramsuper', 'hddsuper', 'cpubamf', 'rambamf', 'hddbamf', 'secrets', 'envFluxStorage']
 
         appSpecTemp.compose.forEach((component, index) => {
           const foundTieredFields = fieldsToCheck.filter(field => component[field] !== undefined)
@@ -8932,6 +8932,7 @@ async function verifyAppSpec() {
           delete component.rambamf
           delete component.hddbamf
           delete component.secrets
+          delete component.envFluxStorage
         })
       }
     }
