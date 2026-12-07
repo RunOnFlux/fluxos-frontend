@@ -4964,7 +4964,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "Page Not Found ⚠️",
+      "pageNotFoundTitle": "Page Not Found",
       "pageNotFoundDescription": "We couldn't find the page you are looking for.",
       "backToHome": "Back to Home",
       "error404Alt": "404 Page Not Found - Error Illustration",

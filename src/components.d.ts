@@ -69,6 +69,7 @@ declare module 'vue' {
     FeaturesPanel: typeof import('./components/Marketplace/Panels/FeaturesPanel.vue')['default']
     FileManager: typeof import('./components/FluxDrive/FileManager.vue')['default']
     FileUpload: typeof import('./@core/components/FileUpload.vue')['default']
+    FluxNotFoundArt: typeof import('./components/FluxNotFoundArt.vue')['default']
     GameCard: typeof import('./components/Marketplace/GameCard.vue')['default']
     Games: typeof import('./components/Marketplace/games/index.vue')['default']
     GitDeploymentFeatures: typeof import('./components/GitDeploymentFeatures.vue')['default']

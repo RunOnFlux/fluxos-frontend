@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "找不到页面⚠️",
+      "pageNotFoundTitle": "找不到页面",
       "pageNotFoundDescription": "我们找不到您要查找的页面。",
       "backToHome": "返回首页",
       "error404Alt": "404 页面未找到 - 错误说明",

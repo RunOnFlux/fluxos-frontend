@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "पृष्ठ आढळले नाही ⚠️",
+      "pageNotFoundTitle": "पृष्ठ आढळले नाही",
       "pageNotFoundDescription": "आपण शोधत असलेले पृष्ठ आम्हाला सापडले नाही.",
       "backToHome": "घरी परत",
       "error404Alt": "404 पृष्ठ आढळले नाही - त्रुटी चित्रण",

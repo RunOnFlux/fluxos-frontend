@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "Không tìm thấy trang ⚠️",
+      "pageNotFoundTitle": "Không tìm thấy trang",
       "pageNotFoundDescription": "Chúng tôi không thể tìm thấy trang bạn đang tìm kiếm.",
       "backToHome": "Quay lại trang chủ",
       "error404Alt": "Không tìm thấy trang 404 - Minh họa lỗi",
