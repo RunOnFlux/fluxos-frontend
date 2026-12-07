@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "페이지를 찾을 수 없습니다 ⚠️",
+      "pageNotFoundTitle": "페이지를 찾을 수 없습니다",
       "pageNotFoundDescription": "원하시는 페이지를 찾을 수 없습니다.",
       "backToHome": "홈으로 돌아가기",
       "error404Alt": "404 페이지를 찾을 수 없음 - 오류 그림",

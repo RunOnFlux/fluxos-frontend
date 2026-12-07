@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "Halaman Tidak Ditemukan ⚠️",
+      "pageNotFoundTitle": "Halaman Tidak Ditemukan",
       "pageNotFoundDescription": "Kami tidak dapat menemukan halaman yang Anda cari.",
       "backToHome": "Kembali ke Rumah",
       "error404Alt": "404 Halaman Tidak Ditemukan - Ilustrasi Kesalahan",

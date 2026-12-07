@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "Seite nicht gefunden ⚠️",
+      "pageNotFoundTitle": "Seite nicht gefunden",
       "pageNotFoundDescription": "Wir konnten die von Ihnen gesuchte Seite nicht finden.",
       "backToHome": "Zurück nach Hause",
       "error404Alt": "404-Seite nicht gefunden – Fehlerdarstellung",

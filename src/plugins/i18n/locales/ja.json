@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "ページが見つかりません ⚠️",
+      "pageNotFoundTitle": "ページが見つかりません",
       "pageNotFoundDescription": "お探しのページは見つかりませんでした。",
       "backToHome": "ホームに戻る",
       "error404Alt": "404 ページが見つかりません - エラーの図",
