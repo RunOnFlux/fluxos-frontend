@@ -73,16 +73,16 @@ export default {
     return Api().post('/flux/broadcastmessage', JSON.stringify(data), axiosConfig)
   },
   connectedPeers() {
-    return Api().get(`/flux/connectedpeers?timestamp=${Date.now()}`)
+    return Api().get('/flux/connectedpeers')
   },
   connectedPeersInfo() {
-    return Api().get(`/flux/connectedpeersinfo?timestamp=${Date.now()}`)
+    return Api().get('/flux/connectedpeersinfo')
   },
   incomingConnections() {
-    return Api().get(`/flux/incomingconnections?timestamp=${Date.now()}`)
+    return Api().get('/flux/incomingconnections')
   },
   incomingConnectionsInfo() {
-    return Api().get(`/flux/incomingconnectionsinfo?timestamp=${Date.now()}`)
+    return Api().get('/flux/incomingconnectionsinfo')
   },
   addPeer(zelidauthHeader, ip) {
     return Api().get(`/flux/addpeer/${ip}`, {
@@ -120,24 +120,10 @@ export default {
     })
   },
   getRouterIP() {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    
-    return Api().get('/flux/routerip', axiosConfig)
+    return Api().get('/flux/routerip')
   },
   getAPIPort() {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    
-    return Api().get('/flux/apiport', axiosConfig)
+    return Api().get('/flux/apiport')
   },
 
   // The enterprise app owners the node holds, flattened from the policy document it
@@ -150,14 +136,7 @@ export default {
     return Api().get('/flux/marketplaceurl')
   },
   getZelid() {
-    const axiosConfig = {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    }
-
-    
-    return Api().get('/flux/zelid', axiosConfig)
+    return Api().get('/flux/zelid')
   },
   getStaticIpInfo() {
     return Api().get('/flux/staticip')
@@ -169,7 +148,6 @@ export default {
     const axiosConfig = {
       headers: {
         zelidauth: zelidauthHeader,
-        'x-apicache-bypass': true,
       },
     }
 

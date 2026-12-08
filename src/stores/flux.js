@@ -456,12 +456,11 @@ export const useFluxStore = defineStore("flux", {
           return
         }
 
-        // Check for expired apps
-        const expiredResponses = await Promise.all(historyOwners(auth.zelid).map(owner =>
-          AppsService.permanentMessagesOwner(owner).catch(() => ({ data: { data: [] } }))))
-        const expiredApps = expiredResponses.flatMap(response => response.data.data || [])
+        // Any app ever registered under this account, expired ones included
+        const countResponses = await Promise.all(historyOwners(auth.zelid).map(owner =>
+          AppsService.messagesCountOwner(owner).catch(() => ({ data: { data: 0 } }))))
 
-        this.userApps.hasApps = expiredApps.length > 0
+        this.userApps.hasApps = countResponses.some(response => response.data.data > 0)
         this.userApps.isChecked = true
       } catch (error) {
         console.error('Error checking user apps:', error)

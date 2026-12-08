@@ -462,7 +462,7 @@ async function getExpiredApps() {
 
     // An SSO account's apps that expired under its ZelID from before the key rotation are still its own.
     const responses = await Promise.all(historyOwners(auth.zelid).map(owner =>
-      AppsService.permanentMessagesOwner(owner).catch(() => ({ data: { data: [] } }))))
+      AppsService.newestSpecificationsOwner(owner).catch(() => ({ data: { data: [] } }))))
 
     const appMessages = responses.flatMap(response => response.data.data || [])
     const adjustedPermMessages = []

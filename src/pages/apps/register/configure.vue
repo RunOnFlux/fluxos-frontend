@@ -325,7 +325,6 @@ async function executeLocalCommand(
   command,
   postObject = null,
   axiosConfigAux = null,
-  skipCache = false,
 ) {
   try {
     const zelidauth = localStorage.getItem("zelidauth")
@@ -337,7 +336,6 @@ async function executeLocalCommand(
     const axiosConfig = {
       headers: {
         zelidauth,
-        ...(skipCache && { "x-apicache-bypass": "true" }),
         ...(axiosConfigAux?.headers || {}),
       },
     }

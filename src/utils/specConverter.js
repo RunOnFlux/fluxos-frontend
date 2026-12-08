@@ -392,21 +392,14 @@ export async function getSpecFromPermanentMessages(appName, apiUrl = null) {
       }
     }
 
-    const response = await fetch(`${backendURL}/apps/permanentmessages?appname=${appName}`)
+    const response = await fetch(`${backendURL}/apps/newestspecifications/app/${appName}`)
     const result = await response.json()
 
     if (result.status !== 'success' || !result.data || result.data.length === 0) {
       return null
     }
 
-    // Get all messages for this app
-    const messages = result.data
-
-    // Sort by height (newest first)
-    messages.sort((a, b) => b.height - a.height)
-
-    // Return the latest message's appSpecifications
-    return messages[0].appSpecifications
+    return result.data[0].appSpecifications
   } catch (error) {
     console.error('Error fetching from permanent messages:', error)
 

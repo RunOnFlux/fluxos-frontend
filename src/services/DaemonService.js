@@ -55,11 +55,7 @@ export default {
     })
   },
   getBlockCount() {
-    return Api().get('/daemon/getBlockCount', {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    })
+    return Api().get('/daemon/getBlockCount')
   },
   getBlockchainInfo() {
     return Api().get('/daemon/getblockchaininfo')

@@ -16,7 +16,7 @@ export default {
   },
 
   loggedSessions(zelidauthHeader) {
-    return Api().get(`/id/loggedsessions?timestamp=${Date.now()}`, {
+    return Api().get('/id/loggedsessions', {
       headers: {
         zelidauth: zelidauthHeader,
       },
@@ -24,7 +24,7 @@ export default {
   },
 
   loggedUsers(zelidauthHeader) {
-    return Api().get(`/id/loggedusers?timestamp=${Date.now()}`, {
+    return Api().get('/id/loggedusers', {
       headers: {
         zelidauth: zelidauthHeader,
       },

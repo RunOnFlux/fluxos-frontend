@@ -8,11 +8,7 @@ export default {
     return Api().get(`/explorer/transactions/${address}`)
   },
   getScannedHeight() {
-    return Api().get('/explorer/scannedheight', {
-      headers: {
-        'x-apicache-bypass': true,
-      },
-    })
+    return Api().get('/explorer/scannedheight')
   },
   reindexExplorer(zelidauthHeader) {
     return Api().get('/explorer/reindex/false', {
