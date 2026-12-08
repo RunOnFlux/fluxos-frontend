@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "পেজ পাওয়া যায়নি ⚠️",
+      "pageNotFoundTitle": "পেজ পাওয়া যায়নি",
       "pageNotFoundDescription": "আপনি যে পৃষ্ঠাটি খুঁজছেন তা আমরা খুঁজে পাইনি৷",
       "backToHome": "হোমে ফিরে যান",
       "error404Alt": "404 পৃষ্ঠা পাওয়া যায়নি - ত্রুটি চিত্রণ",

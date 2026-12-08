@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "Sayfa Bulunamadı ⚠️",
+      "pageNotFoundTitle": "Sayfa Bulunamadı",
       "pageNotFoundDescription": "Aradığınız sayfayı bulamadık.",
       "backToHome": "Ana Sayfaya Geri Dön",
       "error404Alt": "404 Sayfa Bulunamadı - Hata İllüstrasyonu",

@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "الصفحة غير موجودة ⚠️",
+      "pageNotFoundTitle": "الصفحة غير موجودة",
       "pageNotFoundDescription": "لم نتمكن من العثور على الصفحة التي تبحث عنها.",
       "backToHome": "العودة إلى المنزل",
       "error404Alt": "404 لم يتم العثور على الصفحة - خطأ توضيحي",

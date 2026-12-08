@@ -4847,7 +4847,7 @@
       }
     },
     "error": {
-      "pageNotFoundTitle": "Página no encontrada ⚠️",
+      "pageNotFoundTitle": "Página no encontrada",
       "pageNotFoundDescription": "No pudimos encontrar la página que estás buscando.",
       "backToHome": "Volver a Inicio",
       "error404Alt": "Página 404 no encontrada: ilustración de error",
