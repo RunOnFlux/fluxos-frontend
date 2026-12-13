@@ -1724,6 +1724,29 @@ const props = defineProps({
 })
 const emit = defineEmits(['update:modelValue', 'deployed', 'installed'])
 
+// Component fields of v7 and earlier that a v8 spec does not have; a v9 node refuses them
+const V7_COMPONENT_FIELDS = [
+  'tiered',
+  'cpubasic',
+  'rambasic',
+  'hddbasic',
+  'cpusuper',
+  'ramsuper',
+  'hddsuper',
+  'cpubamf',
+  'rambamf',
+  'hddbamf',
+  'secrets',
+  'envFluxStorage',
+]
+
+function asV8Component(component) {
+  const v8Component = { ...component }
+  V7_COMPONENT_FIELDS.forEach(field => delete v8Component[field])
+
+  return v8Component
+}
+
 // i18n
 const { t } = useI18n()
 
@@ -2528,7 +2551,6 @@ const fetchPricingFromAPI = async () => {
         cpu: totalCpu,
         ram: totalRam,
         hdd: totalHdd,
-        tiered: false,
       }]
     } else {
       // Regular apps/games: Use API price from app spec
@@ -2564,7 +2586,7 @@ const fetchPricingFromAPI = async () => {
       name: (props.app.name || props.app.displayName || '').toLowerCase(),
       description: props.app.description || props.app.displayName || 'Marketplace App',
       owner: props.app.owner || 'marketplace',
-      compose: appSpecCompose,
+      compose: appSpecCompose.map(asV8Component),
       instances: config.value.instances,
       expire: defaultExpireBlocks, // Always 1 month - total calculated client-side
       contacts: props.app.contacts || [],
@@ -3845,6 +3867,9 @@ const generateDeploymentMessage = async () => {
       }
     }
   }
+
+  // envFluxStorage has been read; the spec sent and signed carries no v7 component fields
+  globalAppSpec.compose = globalAppSpec.compose.map(asV8Component)
 
   // Handle v8 enterprise encryption if isAutoEnterprise is enabled
   if (globalAppSpec.version >= 8 && props.app.isAutoEnterprise) {
