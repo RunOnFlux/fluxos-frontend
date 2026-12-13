@@ -54,7 +54,7 @@
     "clipboard": "^2.0.11",
     "cookie-es": "1.2.2",
     "destr": "2.0.3",
-    "dompurify": "^3.2.7",
+    "dompurify": "^3.5.0",
     "draggable-resizable-vue3": "^1.0.94-beta",
     "element-plus": "^2.11.7",
     "esbuild": "^0.25.2",
