@@ -2684,20 +2684,6 @@
           },
           "nodeConfiguration": {
             "title": "Node Configuration",
-            "routerIp": {
-              "title": "Router IP",
-              "subtitle": "Network configuration",
-              "tooltip": "Configure your router's IP address for UPNP port forwarding. Leave blank if not using UPNP.",
-              "hint": "Leave blank if not using UPNP",
-              "button": "Update Router IP"
-            },
-            "apiPort": {
-              "title": "API Port",
-              "subtitle": "Service port configuration",
-              "tooltip": "Configure the port number for Flux Gravity API service. Default is 16127.",
-              "hint": "Default: 16127",
-              "button": "Update API Port"
-            },
             "restartFluxOs": {
               "title": "Restart Flux Gravity",
               "subtitle": "Restart application",
@@ -2726,11 +2712,6 @@
               "title": "Restart",
               "subtitle": "Restart daemon",
               "button": "Restart Daemon"
-            },
-            "stop": {
-              "title": "Stop",
-              "subtitle": "Stop daemon",
-              "button": "Stop Daemon"
             }
           },
           "info": {
@@ -2765,11 +2746,6 @@
               "title": "Restart",
               "subtitle": "Restart benchmark",
               "button": "Restart Benchmark"
-            },
-            "stop": {
-              "title": "Stop",
-              "subtitle": "Stop benchmark",
-              "button": "Stop Benchmark"
             }
           },
           "info": {
@@ -2786,12 +2762,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Router IP Address",
-          "apiPort": "API Port",
           "type": "Type"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "Not authenticated",
@@ -2800,7 +2771,6 @@
           "updateCompletedFluxWillReload": "Update completed. Flux will now reload",
           "fluxAlreadyUpToDate": "Flux is already up to date",
           "errorCheckingFluxVersion": "Error checking Flux version",
-          "apiPortNotValid": "API Port not valid",
           "errorLoadingFluxLogs": "Error loading Flux logs",
           "errorLoadingDaemonLogs": "Error loading Daemon logs",
           "errorLoadingBenchmarkLogs": "Error loading Benchmark logs",
@@ -2810,10 +2780,8 @@
         },
         "dialogs": {
           "cancel": "Cancel",
-          "update": "Update",
           "restart": "Restart",
           "start": "Start",
-          "stop": "Stop",
           "confirmProceed": "Are you sure you want to proceed?",
           "updateFlux": {
             "title": "Confirm Flux Gravity Update",
@@ -2821,13 +2789,9 @@
             "button": "Update Flux Gravity"
           },
           "updateRouterIp": {
-            "title": "Update Router IP",
-            "message": "Are you sure you want to update the router IP address?",
             "button": "Update"
           },
           "updateApiPort": {
-            "title": "Update API Port",
-            "message": "Are you sure you want to update the API port?",
             "button": "Update"
           },
           "restartFluxOs": {
@@ -2855,10 +2819,6 @@
             "title": "Restart Daemon",
             "confirm": "Are you sure you want to restart the daemon?"
           },
-          "stopDaemon": {
-            "title": "Stop Daemon",
-            "warning": "This will stop the daemon."
-          },
           "startBenchmark": {
             "title": "Start Benchmark",
             "confirm": "Are you sure you want to start the benchmark?"
@@ -2866,10 +2826,6 @@
           "restartBenchmark": {
             "title": "Restart Benchmark",
             "confirm": "Are you sure you want to restart the benchmark?"
-          },
-          "stopBenchmark": {
-            "title": "Stop Benchmark",
-            "warning": "This will stop the benchmark."
           }
         }
       },

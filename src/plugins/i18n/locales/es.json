@@ -2567,20 +2567,6 @@
           },
           "nodeConfiguration": {
             "title": "Configuración de nodo",
-            "routerIp": {
-              "title": "IP del enrutador",
-              "subtitle": "Configuración de red",
-              "tooltip": "Configure la dirección IP de su enrutador para el reenvío de puertos UPNP. Déjelo en blanco si no utiliza UPNP.",
-              "hint": "Déjelo en blanco si no usa UPNP",
-              "button": "Actualizar IP del enrutador"
-            },
-            "apiPort": {
-              "title": "Puerto API",
-              "subtitle": "Configuración del puerto de servicio",
-              "tooltip": "Configure el número de puerto para el servicio API Flux Gravity. El valor predeterminado es 16127.",
-              "hint": "Predeterminado: 16127",
-              "button": "Actualizar puerto API"
-            },
             "restartFluxOs": {
               "title": "Reiniciar la gravedad del flujo",
               "subtitle": "Reiniciar la aplicación",
@@ -2609,11 +2595,6 @@
               "title": "Reanudar",
               "subtitle": "Reiniciar demonio",
               "button": "Reiniciar demonio"
-            },
-            "stop": {
-              "title": "Detener",
-              "subtitle": "Detener demonio",
-              "button": "Detener demonio"
             }
           },
           "info": {
@@ -2648,11 +2629,6 @@
               "title": "Reanudar",
               "subtitle": "Reiniciar punto de referencia",
               "button": "Reiniciar punto de referencia"
-            },
-            "stop": {
-              "title": "Detener",
-              "subtitle": "Detener punto de referencia",
-              "button": "Detener punto de referencia"
             }
           },
           "info": {
@@ -2669,12 +2645,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Dirección IP del enrutador",
-          "apiPort": "Puerto API",
           "type": "Tipo"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "No autenticado",
@@ -2683,7 +2654,6 @@
           "updateCompletedFluxWillReload": "Actualización completada. Flux ahora se recargará",
           "fluxAlreadyUpToDate": "Flux ya está actualizado",
           "errorCheckingFluxVersion": "Error al comprobar la versión de Flux",
-          "apiPortNotValid": "Puerto API no válido",
           "errorLoadingFluxLogs": "Error al cargar registros de flujo",
           "errorLoadingDaemonLogs": "Error al cargar registros de Daemon",
           "errorLoadingBenchmarkLogs": "Error al cargar registros de referencia",
@@ -2693,10 +2663,8 @@
         },
         "dialogs": {
           "cancel": "Cancelar",
-          "update": "Actualizar",
           "restart": "Reanudar",
           "start": "Comenzar",
-          "stop": "Detener",
           "confirmProceed": "¿Estás seguro de que quieres continuar?",
           "updateFlux": {
             "title": "Confirmar la actualización de Flux Gravity",
@@ -2704,13 +2672,9 @@
             "button": "Actualizar la gravedad del flujo"
           },
           "updateRouterIp": {
-            "title": "Actualizar IP del enrutador",
-            "message": "¿Está seguro de que desea actualizar la dirección IP del enrutador?",
             "button": "Actualizar"
           },
           "updateApiPort": {
-            "title": "Actualizar puerto API",
-            "message": "¿Está seguro de que desea actualizar el puerto API?",
             "button": "Actualizar"
           },
           "restartFluxOs": {
@@ -2738,10 +2702,6 @@
             "title": "Reiniciar demonio",
             "confirm": "¿Estás seguro de que quieres reiniciar el demonio?"
           },
-          "stopDaemon": {
-            "title": "Detener demonio",
-            "warning": "Esto detendrá al demonio."
-          },
           "startBenchmark": {
             "title": "Iniciar punto de referencia",
             "confirm": "¿Está seguro de que desea iniciar el punto de referencia?"
@@ -2749,10 +2709,6 @@
           "restartBenchmark": {
             "title": "Reiniciar punto de referencia",
             "confirm": "¿Está seguro de que desea reiniciar el punto de referencia?"
-          },
-          "stopBenchmark": {
-            "title": "Detener punto de referencia",
-            "warning": "Esto detendrá el punto de referencia."
           }
         }
       },

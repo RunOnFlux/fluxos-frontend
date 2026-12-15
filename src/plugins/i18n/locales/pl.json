@@ -3314,25 +3314,11 @@
             "title": "Aktualizacje systemu"
           },
           "nodeConfiguration": {
-            "routerIp": {
-              "title": "IP routera",
-              "tooltip": "Skonfiguruj adres IP routera dla przekierowania portów UPNP. Pozostaw puste, jeśli nie używasz UPNP.",
-              "button": "Aktualizuj IP routera",
-              "subtitle": "Konfiguracja sieci",
-              "hint": "Pozostaw puste, jeśli nie używasz UPNP"
-            },
             "restartFluxOs": {
               "title": "Uruchom ponownie Flux Gravity",
               "subtitle": "Uruchom ponownie aplikację",
               "button": "Uruchom ponownie Flux Gravity",
               "warning": "Ponowne uruchomienie zamknie i natychmiast uruchomi Flux Gravity. Musisz odświeżyć stronę i zalogować się ponownie."
-            },
-            "apiPort": {
-              "title": "Port API",
-              "hint": "Domyślny: 16127",
-              "subtitle": "Konfiguracja portu usługi",
-              "tooltip": "Skonfiguruj numer portu dla usługi API Flux Gravity. Domyślny to 16127.",
-              "button": "Aktualizuj port API"
             },
             "title": "Konfiguracja węzła"
           }
@@ -3369,16 +3355,8 @@
               "title": "Restart",
               "subtitle": "Restartuj benchmark",
               "button": "Restartuj Benchmark"
-            },
-            "stop": {
-              "subtitle": "Zatrzymaj benchmark",
-              "button": "Zatrzymaj Benchmark",
-              "title": "Stop"
             }
           }
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "dialogs": {
           "updateProgress": {
@@ -3388,15 +3366,9 @@
             "pleaseWait": "Proszę czekać, trwa stosowanie aktualizacji. Może to potrwać kilka minut."
           },
           "updateRouterIp": {
-            "title": "Aktualizuj IP routera",
-            "message": "Czy na pewno chcesz zaktualizować adres IP routera?",
             "button": "Aktualizuj"
           },
           "confirmProceed": "Czy na pewno chcesz kontynuować?",
-          "stopBenchmark": {
-            "title": "Zatrzymaj Benchmark",
-            "warning": "To zatrzyma Benchmark."
-          },
           "restartBenchmark": {
             "title": "Uruchom ponownie Benchmark",
             "confirm": "Czy na pewno chcesz ponownie uruchomić Benchmark?"
@@ -3425,32 +3397,19 @@
             "downloading": "Pobieranie...",
             "done": "Gotowe"
           },
-          "update": "Aktualizuj",
-          "stop": "Zatrzymaj",
           "startDaemon": {
             "title": "Uruchom Daemon",
             "confirm": "Czy na pewno chcesz uruchomić Daemon?"
           },
           "updateApiPort": {
-            "title": "Aktualizuj port API",
-            "message": "Czy na pewno chcesz zaktualizować port API?",
             "button": "Aktualizuj"
           },
           "cancel": "Anuluj",
-          "stopDaemon": {
-            "title": "Zatrzymaj Daemon",
-            "warning": "To zatrzyma Daemon."
-          },
           "start": "Uruchom",
           "restart": "Uruchom ponownie"
         },
         "daemon": {
           "control": {
-            "stop": {
-              "button": "Zatrzymaj Daemon",
-              "subtitle": "Zatrzymaj daemon",
-              "title": "Stop"
-            },
             "title": "Sterowanie Daemon",
             "restart": {
               "subtitle": "Restartuj daemon",
@@ -3484,8 +3443,6 @@
           }
         },
         "labels": {
-          "apiPort": "Port API",
-          "routerIpAddress": "Adres IP Routera",
           "type": "Typ"
         },
         "messages": {
@@ -3500,8 +3457,7 @@
           "fluxAlreadyUpToDate": "Flux jest już aktualny",
           "checkingForFluxUpdates": "Sprawdzanie aktualizacji Flux...",
           "fluxUpdatingInBackground": "Flux aktualizuje się w tle",
-          "errorCheckingFluxVersion": "Błąd podczas sprawdzania wersji Flux",
-          "apiPortNotValid": "Port API nieprawidłowy"
+          "errorCheckingFluxVersion": "Błąd podczas sprawdzania wersji Flux"
         },
         "title": "Zarządzaj Flux Gravity",
         "tabs": {

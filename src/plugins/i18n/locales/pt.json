@@ -2585,20 +2585,6 @@
           },
           "nodeConfiguration": {
             "title": "Configuração do nó",
-            "routerIp": {
-              "title": "IP do roteador",
-              "subtitle": "Configuração de rede",
-              "tooltip": "Configure o endereço IP do seu roteador para encaminhamento de porta UPNP. Deixe em branco se não estiver usando UPNP.",
-              "hint": "Deixe em branco se não estiver usando UPNP",
-              "button": "Atualizar IP do roteador"
-            },
-            "apiPort": {
-              "title": "Porta API",
-              "subtitle": "Configuração da porta de serviço",
-              "tooltip": "Configure o número da porta para o serviço API Flux Gravity. O padrão é 16127.",
-              "hint": "Padrão: 16127",
-              "button": "Atualizar porta API"
-            },
             "restartFluxOs": {
               "title": "Reinicie a gravidade do fluxo",
               "subtitle": "Reinicie o aplicativo",
@@ -2627,11 +2613,6 @@
               "title": "Reiniciar",
               "subtitle": "Reinicie o daemon",
               "button": "Reinicie o Daemon"
-            },
-            "stop": {
-              "title": "Parar",
-              "subtitle": "Pare o daemon",
-              "button": "Pare o Daemon"
             }
           },
           "info": {
@@ -2666,11 +2647,6 @@
               "title": "Reiniciar",
               "subtitle": "Reiniciar referência",
               "button": "Reiniciar referência"
-            },
-            "stop": {
-              "title": "Parar",
-              "subtitle": "Parar referência",
-              "button": "Parar referência"
             }
           },
           "info": {
@@ -2687,12 +2663,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Endereço IP do roteador",
-          "apiPort": "Porta API",
           "type": "Tipo"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "Não autenticado",
@@ -2701,7 +2672,6 @@
           "updateCompletedFluxWillReload": "Atualização concluída. Flux agora irá recarregar",
           "fluxAlreadyUpToDate": "O Flux já está atualizado",
           "errorCheckingFluxVersion": "Erro ao verificar a versão do Flux",
-          "apiPortNotValid": "Porta API inválida",
           "errorLoadingFluxLogs": "Erro ao carregar logs do Flux",
           "errorLoadingDaemonLogs": "Erro ao carregar logs do Daemon",
           "errorLoadingBenchmarkLogs": "Erro ao carregar logs do Benchmark",
@@ -2711,10 +2681,8 @@
         },
         "dialogs": {
           "cancel": "Cancelar",
-          "update": "Atualizar",
           "restart": "Reiniciar",
           "start": "Começar",
-          "stop": "Parar",
           "confirmProceed": "Tem certeza de que deseja prosseguir?",
           "updateFlux": {
             "title": "Confirme a atualização da gravidade do fluxo",
@@ -2722,13 +2690,9 @@
             "button": "Atualizar gravidade do fluxo"
           },
           "updateRouterIp": {
-            "title": "Atualizar IP do roteador",
-            "message": "Tem certeza de que deseja atualizar o endereço IP do roteador?",
             "button": "Atualizar"
           },
           "updateApiPort": {
-            "title": "Atualizar porta API",
-            "message": "Tem certeza de que deseja atualizar a porta da API?",
             "button": "Atualizar"
           },
           "restartFluxOs": {
@@ -2756,10 +2720,6 @@
             "title": "Reinicie o Daemon",
             "confirm": "Tem certeza de que deseja reiniciar o daemon?"
           },
-          "stopDaemon": {
-            "title": "Pare o Daemon",
-            "warning": "Isso irá parar o daemon."
-          },
           "startBenchmark": {
             "title": "Iniciar referência",
             "confirm": "Tem certeza de que deseja iniciar o benchmark?"
@@ -2767,10 +2727,6 @@
           "restartBenchmark": {
             "title": "Reiniciar referência",
             "confirm": "Tem certeza de que deseja reiniciar o benchmark?"
-          },
-          "stopBenchmark": {
-            "title": "Parar referência",
-            "warning": "Isso interromperá o benchmark."
           }
         }
       },

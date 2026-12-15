@@ -2567,20 +2567,6 @@
           },
           "nodeConfiguration": {
             "title": "Configuration du nœud",
-            "routerIp": {
-              "title": "IP du routeur",
-              "subtitle": "Configuration réseau",
-              "tooltip": "Configurez l'adresse IP de votre routeur pour la redirection de port UPNP. Laissez vide si vous n’utilisez pas UPNP.",
-              "hint": "Laisser vide si vous n'utilisez pas UPNP",
-              "button": "Mettre à jour l'adresse IP du routeur"
-            },
-            "apiPort": {
-              "title": "Port API",
-              "subtitle": "Configuration des ports de services",
-              "tooltip": "Configurez le numéro de port pour le service API Flux Gravity. La valeur par défaut est 16127.",
-              "hint": "Par défaut : 16127",
-              "button": "Mettre à jour le port API"
-            },
             "restartFluxOs": {
               "title": "Redémarrer la gravité du flux",
               "subtitle": "Redémarrer l'application",
@@ -2609,11 +2595,6 @@
               "title": "Redémarrage",
               "subtitle": "Redémarrer le démon",
               "button": "Redémarrer le démon"
-            },
-            "stop": {
-              "title": "Arrêt",
-              "subtitle": "Arrêter le démon",
-              "button": "Arrêter le démon"
             }
           },
           "info": {
@@ -2648,11 +2629,6 @@
               "title": "Redémarrage",
               "subtitle": "Redémarrer le test",
               "button": "Redémarrer l'analyse comparative"
-            },
-            "stop": {
-              "title": "Arrêt",
-              "subtitle": "Arrêter le benchmark",
-              "button": "Arrêter le benchmark"
             }
           },
           "info": {
@@ -2669,12 +2645,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Adresse IP du routeur",
-          "apiPort": "Port API",
           "type": "Taper"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "Non authentifié",
@@ -2683,7 +2654,6 @@
           "updateCompletedFluxWillReload": "Mise à jour terminée. Flux va maintenant recharger",
           "fluxAlreadyUpToDate": "Flux est déjà à jour",
           "errorCheckingFluxVersion": "Erreur lors de la vérification de la version de Flux",
-          "apiPortNotValid": "Port API non valide",
           "errorLoadingFluxLogs": "Erreur lors du chargement des journaux Flux",
           "errorLoadingDaemonLogs": "Erreur lors du chargement des journaux du démon",
           "errorLoadingBenchmarkLogs": "Erreur lors du chargement des journaux de référence",
@@ -2693,10 +2663,8 @@
         },
         "dialogs": {
           "cancel": "Annuler",
-          "update": "Mise à jour",
           "restart": "Redémarrage",
           "start": "Commencer",
-          "stop": "Arrêt",
           "confirmProceed": "Êtes-vous sûr de vouloir continuer ?",
           "updateFlux": {
             "title": "Confirmer la mise à jour de la gravité du flux",
@@ -2704,13 +2672,9 @@
             "button": "Mettre à jour la gravité du flux"
           },
           "updateRouterIp": {
-            "title": "Mettre à jour l'adresse IP du routeur",
-            "message": "Êtes-vous sûr de vouloir mettre à jour l'adresse IP du routeur ?",
             "button": "Mise à jour"
           },
           "updateApiPort": {
-            "title": "Mettre à jour le port API",
-            "message": "Êtes-vous sûr de vouloir mettre à jour le port API ?",
             "button": "Mise à jour"
           },
           "restartFluxOs": {
@@ -2738,10 +2702,6 @@
             "title": "Redémarrer le démon",
             "confirm": "Êtes-vous sûr de vouloir redémarrer le démon ?"
           },
-          "stopDaemon": {
-            "title": "Arrêter le démon",
-            "warning": "Cela arrêtera le démon."
-          },
           "startBenchmark": {
             "title": "Démarrer l'analyse comparative",
             "confirm": "Etes-vous sûr de vouloir démarrer le benchmark ?"
@@ -2749,10 +2709,6 @@
           "restartBenchmark": {
             "title": "Redémarrer l'analyse comparative",
             "confirm": "Êtes-vous sûr de vouloir redémarrer le test ?"
-          },
-          "stopBenchmark": {
-            "title": "Arrêter le benchmark",
-            "warning": "Cela arrêtera le benchmark."
           }
         }
       },
