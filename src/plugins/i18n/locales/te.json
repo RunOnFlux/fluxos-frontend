@@ -308,8 +308,7 @@
       "manageDaemon": "డెమోన్‌ని నిర్వహించండి",
       "manageBenchmark": "బెంచ్‌మార్క్‌ని నిర్వహించండి",
       "manageUsers": "వినియోగదారులను నిర్వహించండి",
-      "loggedSessions": "లాగిన్ చేసిన సెషన్‌లు",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "లాగిన్ చేసిన సెషన్‌లు"
     },
     "fluxXdao": {
       "title": "ఫ్లక్స్ XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "నోడ్ కాన్ఫిగరేషన్",
-            "routerIp": {
-              "title": "రూటర్ IP",
-              "subtitle": "నెట్‌వర్క్ కాన్ఫిగరేషన్",
-              "tooltip": "UPNP పోర్ట్ ఫార్వార్డింగ్ కోసం మీ రూటర్ యొక్క IP చిరునామాను కాన్ఫిగర్ చేయండి. UPNPని ఉపయోగించకుంటే ఖాళీగా వదలండి.",
-              "hint": "UPNPని ఉపయోగించకుంటే ఖాళీగా వదలండి",
-              "button": "రూటర్ IPని నవీకరించండి"
-            },
-            "apiPort": {
-              "title": "API పోర్ట్",
-              "subtitle": "సర్వీస్ పోర్ట్ కాన్ఫిగరేషన్",
-              "tooltip": "ఫ్లక్స్ గ్రావిటీ API సేవ కోసం పోర్ట్ నంబర్‌ను కాన్ఫిగర్ చేయండి. డిఫాల్ట్ 16127.",
-              "hint": "డిఫాల్ట్: 16127",
-              "button": "API పోర్ట్‌ని నవీకరించండి"
-            },
             "restartFluxOs": {
               "title": "ఫ్లక్స్ గ్రావిటీని పునఃప్రారంభించండి",
               "subtitle": "అప్లికేషన్ పునఃప్రారంభించండి",
@@ -2609,11 +2594,6 @@
               "title": "పునఃప్రారంభించండి",
               "subtitle": "డెమోన్‌ని పునఃప్రారంభించండి",
               "button": "డెమోన్‌ని పునఃప్రారంభించండి"
-            },
-            "stop": {
-              "title": "ఆపు",
-              "subtitle": "ఆపు డెమోన్",
-              "button": "డెమోన్‌ని ఆపు"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "పునఃప్రారంభించండి",
               "subtitle": "బెంచ్‌మార్క్‌ని పునఃప్రారంభించండి",
               "button": "బెంచ్‌మార్క్‌ని పునఃప్రారంభించండి"
-            },
-            "stop": {
-              "title": "ఆపు",
-              "subtitle": "స్టాప్ బెంచ్‌మార్క్",
-              "button": "బెంచ్‌మార్క్‌ను ఆపు"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "రూటర్ IP చిరునామా",
-          "apiPort": "API పోర్ట్",
           "type": "టైప్ చేయండి"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "ప్రమాణీకరించబడలేదు",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "నవీకరణ పూర్తయింది. ఫ్లక్స్ ఇప్పుడు రీలోడ్ అవుతుంది",
           "fluxAlreadyUpToDate": "ఫ్లక్స్ ఇప్పటికే తాజాగా ఉంది",
           "errorCheckingFluxVersion": "ఫ్లక్స్ వెర్షన్‌ని తనిఖీ చేయడంలో లోపం",
-          "apiPortNotValid": "API పోర్ట్ చెల్లదు",
           "errorLoadingFluxLogs": "ఫ్లక్స్ లాగ్‌లను లోడ్ చేయడంలో లోపం",
           "errorLoadingDaemonLogs": "డెమోన్ లాగ్‌లను లోడ్ చేయడంలో లోపం",
           "errorLoadingBenchmarkLogs": "బెంచ్‌మార్క్ లాగ్‌లను లోడ్ చేయడంలో లోపం",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "రద్దు చేయి",
-          "update": "నవీకరించు",
           "restart": "పునఃప్రారంభించండి",
           "start": "ప్రారంభించండి",
-          "stop": "ఆపు",
           "confirmProceed": "మీరు ఖచ్చితంగా కొనసాగించాలనుకుంటున్నారా?",
           "updateFlux": {
             "title": "ఫ్లక్స్ గ్రావిటీ అప్‌డేట్‌ని నిర్ధారించండి",
@@ -2704,13 +2671,9 @@
             "button": "ఫ్లక్స్ గ్రావిటీని నవీకరించండి"
           },
           "updateRouterIp": {
-            "title": "రూటర్ IPని నవీకరించండి",
-            "message": "మీరు రూటర్ IP చిరునామాను ఖచ్చితంగా నవీకరించాలనుకుంటున్నారా?",
             "button": "నవీకరించు"
           },
           "updateApiPort": {
-            "title": "API పోర్ట్‌ని నవీకరించండి",
-            "message": "మీరు ఖచ్చితంగా API పోర్ట్‌ను అప్‌డేట్ చేయాలనుకుంటున్నారా?",
             "button": "నవీకరించు"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "డెమోన్‌ని పునఃప్రారంభించండి",
             "confirm": "మీరు ఖచ్చితంగా డెమోన్‌ని పునఃప్రారంభించాలనుకుంటున్నారా?"
           },
-          "stopDaemon": {
-            "title": "డెమోన్‌ని ఆపు",
-            "warning": "ఇది డెమోన్‌ను ఆపివేస్తుంది."
-          },
           "startBenchmark": {
             "title": "బెంచ్‌మార్క్‌ను ప్రారంభించండి",
             "confirm": "మీరు ఖచ్చితంగా బెంచ్‌మార్క్‌ని ప్రారంభించాలనుకుంటున్నారా?"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "బెంచ్‌మార్క్‌ని పునఃప్రారంభించండి",
             "confirm": "మీరు ఖచ్చితంగా బెంచ్‌మార్క్‌ని పునఃప్రారంభించాలనుకుంటున్నారా?"
-          },
-          "stopBenchmark": {
-            "title": "బెంచ్‌మార్క్‌ను ఆపు",
-            "warning": "ఇది బెంచ్‌మార్క్‌ను నిలిపివేస్తుంది."
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

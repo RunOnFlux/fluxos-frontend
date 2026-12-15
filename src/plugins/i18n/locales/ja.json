@@ -308,8 +308,7 @@
       "manageDaemon": "デーモンの管理",
       "manageBenchmark": "ベンチマークの管理",
       "manageUsers": "ユーザーの管理",
-      "loggedSessions": "ログに記録されたセッション",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "ログに記録されたセッション"
     },
     "fluxXdao": {
       "title": "フラックスXDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "ノード構成",
-            "routerIp": {
-              "title": "ルーターIP",
-              "subtitle": "ネットワーク構成",
-              "tooltip": "UPNP ポート転送用にルーターの IP アドレスを構成します。 UPNP を使用しない場合は空白のままにします。",
-              "hint": "UPNP を使用しない場合は空白のままにしてください",
-              "button": "ルーターIPの更新"
-            },
-            "apiPort": {
-              "title": "APIポート",
-              "subtitle": "サービスポートの設定",
-              "tooltip": "Flux Gravity API サービスのポート番号を構成します。デフォルトは 16127 です。",
-              "hint": "デフォルト: 16127",
-              "button": "APIポートの更新"
-            },
             "restartFluxOs": {
               "title": "リスタート磁束重力",
               "subtitle": "アプリケーションを再起動する",
@@ -2609,11 +2594,6 @@
               "title": "再起動",
               "subtitle": "デーモンを再起動します",
               "button": "デーモンの再起動"
-            },
-            "stop": {
-              "title": "停止",
-              "subtitle": "デーモンを停止する",
-              "button": "デーモンの停止"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "再起動",
               "subtitle": "ベンチマークを再起動します",
               "button": "再起動ベンチマーク"
-            },
-            "stop": {
-              "title": "停止",
-              "subtitle": "停止ベンチマーク",
-              "button": "停止ベンチマーク"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "ルーターのIPアドレス",
-          "apiPort": "APIポート",
           "type": "タイプ"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "認証されていません",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "アップデートが完了しました。 Flux がリロードされるようになりました",
           "fluxAlreadyUpToDate": "Flux はすでに最新です",
           "errorCheckingFluxVersion": "Flux バージョンのチェック中にエラーが発生しました",
-          "apiPortNotValid": "API ポートが無効です",
           "errorLoadingFluxLogs": "Flux ログのロード中にエラーが発生しました",
           "errorLoadingDaemonLogs": "デーモンログの読み込みエラー",
           "errorLoadingBenchmarkLogs": "ベンチマーク ログの読み込みエラー",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "キャンセル",
-          "update": "アップデート",
           "restart": "再起動",
           "start": "始める",
-          "stop": "停止",
           "confirmProceed": "続行してもよろしいですか?",
           "updateFlux": {
             "title": "磁束重力の更新を確認する",
@@ -2704,13 +2671,9 @@
             "button": "磁束重力の更新"
           },
           "updateRouterIp": {
-            "title": "ルーターIPの更新",
-            "message": "ルーターの IP アドレスを更新してもよろしいですか?",
             "button": "アップデート"
           },
           "updateApiPort": {
-            "title": "APIポートの更新",
-            "message": "API ポートを更新してもよろしいですか?",
             "button": "アップデート"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "デーモンの再起動",
             "confirm": "デーモンを再起動してもよろしいですか?"
           },
-          "stopDaemon": {
-            "title": "デーモンの停止",
-            "warning": "これによりデーモンが停止します。"
-          },
           "startBenchmark": {
             "title": "ベンチマークを開始する",
             "confirm": "ベンチマークを開始してもよろしいですか?"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "再起動ベンチマーク",
             "confirm": "ベンチマークを再開してもよろしいですか?"
-          },
-          "stopBenchmark": {
-            "title": "停止ベンチマーク",
-            "warning": "これによりベンチマークが停止します。"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

@@ -308,8 +308,7 @@
       "manageDaemon": "إدارة الشيطان",
       "manageBenchmark": "إدارة المعيار",
       "manageUsers": "إدارة المستخدمين",
-      "loggedSessions": "الجلسات المسجلة",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "الجلسات المسجلة"
     },
     "fluxXdao": {
       "title": "تدفق XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "تكوين العقدة",
-            "routerIp": {
-              "title": "جهاز التوجيه IP",
-              "subtitle": "تكوين الشبكة",
-              "tooltip": "قم بتكوين عنوان IP الخاص بجهاز التوجيه الخاص بك لإعادة توجيه منفذ UPNP. اتركه فارغًا في حالة عدم استخدام UPNP.",
-              "hint": "اتركه فارغًا في حالة عدم استخدام UPNP",
-              "button": "تحديث IP لجهاز التوجيه"
-            },
-            "apiPort": {
-              "title": "منفذ واجهة برمجة التطبيقات",
-              "subtitle": "تكوين منفذ الخدمة",
-              "tooltip": "قم بتكوين رقم المنفذ لخدمة Flux Gravity API. الافتراضي هو 16127.",
-              "hint": "الافتراضي: 16127",
-              "button": "تحديث منفذ API"
-            },
             "restartFluxOs": {
               "title": "إعادة تشغيل الجاذبية الجريان",
               "subtitle": "إعادة تشغيل التطبيق",
@@ -2609,11 +2594,6 @@
               "title": "إعادة تشغيل",
               "subtitle": "إعادة تشغيل البرنامج الخفي",
               "button": "أعد تشغيل البرنامج الخفي"
-            },
-            "stop": {
-              "title": "قف",
-              "subtitle": "توقف عن الشيطان",
-              "button": "وقف الشيطان"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "إعادة تشغيل",
               "subtitle": "إعادة تشغيل المعيار",
               "button": "إعادة تشغيل المعيار"
-            },
-            "stop": {
-              "title": "قف",
-              "subtitle": "وقف المعيار",
-              "button": "إيقاف المعيار"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "عنوان IP لجهاز التوجيه",
-          "apiPort": "منفذ واجهة برمجة التطبيقات",
           "type": "يكتب"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "لم تتم المصادقة عليها",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "اكتمل التحديث. سيتم الآن إعادة تحميل التدفق",
           "fluxAlreadyUpToDate": "التدفق محدث بالفعل",
           "errorCheckingFluxVersion": "خطأ في التحقق من إصدار Flux",
-          "apiPortNotValid": "منفذ API غير صالح",
           "errorLoadingFluxLogs": "حدث خطأ أثناء تحميل سجلات التدفق",
           "errorLoadingDaemonLogs": "حدث خطأ أثناء تحميل سجلات البرنامج الخفي",
           "errorLoadingBenchmarkLogs": "حدث خطأ أثناء تحميل سجلات الأداء",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "يلغي",
-          "update": "تحديث",
           "restart": "إعادة تشغيل",
           "start": "يبدأ",
-          "stop": "قف",
           "confirmProceed": "هل أنت متأكد أنك تريد المتابعة؟",
           "updateFlux": {
             "title": "قم بتأكيد تحديث Flux Gravity",
@@ -2704,13 +2671,9 @@
             "button": "تحديث الجاذبية الجريان"
           },
           "updateRouterIp": {
-            "title": "تحديث IP لجهاز التوجيه",
-            "message": "هل أنت متأكد أنك تريد تحديث عنوان IP لجهاز التوجيه؟",
             "button": "تحديث"
           },
           "updateApiPort": {
-            "title": "تحديث منفذ API",
-            "message": "هل أنت متأكد أنك تريد تحديث منفذ API؟",
             "button": "تحديث"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "أعد تشغيل البرنامج الخفي",
             "confirm": "هل أنت متأكد أنك تريد إعادة تشغيل البرنامج الخفي؟"
           },
-          "stopDaemon": {
-            "title": "وقف الشيطان",
-            "warning": "سيؤدي هذا إلى إيقاف البرنامج الخفي."
-          },
           "startBenchmark": {
             "title": "ابدأ المعيار",
             "confirm": "هل أنت متأكد من أنك تريد بدء المعيار؟"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "إعادة تشغيل المعيار",
             "confirm": "هل أنت متأكد أنك تريد إعادة تشغيل المعيار؟"
-          },
-          "stopBenchmark": {
-            "title": "إيقاف المعيار",
-            "warning": "هذا سوف يوقف المعيار."
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

@@ -7,9 +7,9 @@
           <VIcon icon="mdi-cog" size="32" color="white" />
         </VAvatar>
         <div>
-          <h2 class="text-h5 font-weight-bold">{{ t(arcane ? 'pages.administration.manageFlux.nodeStatus.title' : 'pages.administration.manageFlux.title') }}</h2>
+          <h2 class="text-h5 font-weight-bold">{{ t(!changesNode ? 'pages.administration.manageFlux.nodeStatus.title' : 'pages.administration.manageFlux.title') }}</h2>
           <p class="text-body-2 text-medium-emphasis mb-0">
-            {{ t(arcane ? 'pages.administration.manageFlux.nodeStatus.subtitle' : 'pages.administration.manageFlux.subtitle') }}
+            {{ t(!changesNode ? 'pages.administration.manageFlux.nodeStatus.subtitle' : 'pages.administration.manageFlux.subtitle') }}
           </p>
         </div>
       </div>
@@ -18,7 +18,7 @@
     <!-- Tabs -->
     <VCard class="mb-3" elevation="2">
       <VTabs v-model="currentTab" bg-color="surface" color="primary">
-        <VTab v-if="!arcane" value="settings">
+        <VTab v-if="changesNode" value="settings">
           <VIcon icon="mdi-cog" size="22" class="mr-2" />
           <span class="text-subtitle-1 font-weight-medium">{{ t('pages.administration.manageFlux.tabs.settings') }}</span>
         </VTab>
@@ -90,94 +90,6 @@
           <VDivider />
           <VCardText class="pa-3">
             <VRow>
-              <!-- Router IP -->
-              <VCol cols="12" lg="6">
-                <VCard variant="outlined" class="h-100">
-                  <VCardText class="pa-3">
-                    <div class="d-flex align-center mb-4">
-                      <VAvatar color="primary" variant="flat" size="28" class="mr-2">
-                        <VIcon icon="mdi-router-wireless" size="18" color="white" />
-                      </VAvatar>
-                      <div class="flex-grow-1">
-                        <h3 class="text-body-1 font-weight-bold">{{ t('pages.administration.manageFlux.sections.nodeConfiguration.routerIp.title') }}</h3>
-                        <p class="text-caption text-medium-emphasis mb-0">{{ t('pages.administration.manageFlux.sections.nodeConfiguration.routerIp.subtitle') }}</p>
-                      </div>
-                      <VTooltip location="top">
-                        <template #activator="{ props }">
-                          <VIcon v-bind="props" icon="mdi-information-outline" size="20" color="grey" />
-                        </template>
-                        <span>{{ t('pages.administration.manageFlux.sections.nodeConfiguration.routerIp.tooltip') }}</span>
-                      </VTooltip>
-                    </div>
-                    <VTextField
-                      v-model="routerIPInput"
-                      :label="t('pages.administration.manageFlux.labels.routerIpAddress')"
-                      prepend-inner-icon="mdi-ip-network"
-                      variant="outlined"
-                      density="comfortable"
-                      class="mb-3"
-                      :hint="t('pages.administration.manageFlux.sections.nodeConfiguration.routerIp.hint')"
-                      persistent-hint
-                      :placeholder="t('pages.administration.manageFlux.placeholders.routerIpPlaceholder')"
-                    />
-                    <VBtn
-                      block
-                      color="info"
-                      variant="flat"
-                      size="default"
-                      @click="adjustRouterIPDialog = true"
-                    >
-                      <VIcon icon="mdi-check-circle" size="20" class="mr-2" />
-                      {{ t('pages.administration.manageFlux.sections.nodeConfiguration.routerIp.button') }}
-                    </VBtn>
-                  </VCardText>
-                </VCard>
-              </VCol>
-
-              <!-- API Port -->
-              <VCol cols="12" lg="6">
-                <VCard variant="outlined" class="h-100">
-                  <VCardText class="pa-3">
-                    <div class="d-flex align-center mb-4">
-                      <VAvatar color="primary" variant="flat" size="28" class="mr-2">
-                        <VIcon icon="mdi-ethernet" size="18" color="white" />
-                      </VAvatar>
-                      <div class="flex-grow-1">
-                        <h3 class="text-body-1 font-weight-bold">{{ t('pages.administration.manageFlux.sections.nodeConfiguration.apiPort.title') }}</h3>
-                        <p class="text-caption text-medium-emphasis mb-0">{{ t('pages.administration.manageFlux.sections.nodeConfiguration.apiPort.subtitle') }}</p>
-                      </div>
-                      <VTooltip location="top">
-                        <template #activator="{ props }">
-                          <VIcon v-bind="props" icon="mdi-information-outline" size="20" color="grey" />
-                        </template>
-                        <span>{{ t('pages.administration.manageFlux.sections.nodeConfiguration.apiPort.tooltip') }}</span>
-                      </VTooltip>
-                    </div>
-                    <VTextField
-                      v-model.number="apiPortInput"
-                      :label="t('pages.administration.manageFlux.labels.apiPort')"
-                      prepend-inner-icon="mdi-ethernet"
-                      type="number"
-                      variant="outlined"
-                      density="comfortable"
-                      class="mb-3"
-                      :hint="t('pages.administration.manageFlux.sections.nodeConfiguration.apiPort.hint')"
-                      persistent-hint
-                    />
-                    <VBtn
-                      block
-                      color="secondary"
-                      variant="flat"
-                      size="default"
-                      @click="adjustAPIPortDialog = true"
-                    >
-                      <VIcon icon="mdi-check-circle" size="20" class="mr-2" />
-                      {{ t('pages.administration.manageFlux.sections.nodeConfiguration.apiPort.button') }}
-                    </VBtn>
-                  </VCardText>
-                </VCard>
-              </VCol>
-
               <!-- FluxOS Restart -->
               <VCol cols="12" lg="6">
                 <VCard variant="outlined" class="h-100">
@@ -390,7 +302,7 @@
 
       <!-- Daemon Tab -->
       <VWindowItem value="daemon">
-        <VCard v-if="!arcane" elevation="1">
+        <VCard v-if="changesNode" elevation="1">
           <VCardTitle class="d-flex align-center pa-4 bg-surface">
             <VIcon icon="mdi-server" size="24" color="grey" class="mr-2" />
             <span class="text-h6">{{ t('pages.administration.manageFlux.daemon.control.title') }}</span>
@@ -398,7 +310,7 @@
           <VDivider />
           <VCardText class="pa-3">
             <VRow>
-              <VCol cols="12" md="4">
+              <VCol cols="12" md="6">
                 <VCard variant="outlined" class="h-100">
                   <VCardText class="pa-3">
                     <div class="d-flex align-center mb-3">
@@ -424,7 +336,7 @@
                 </VCard>
               </VCol>
 
-              <VCol cols="12" md="4">
+              <VCol cols="12" md="6">
                 <VCard variant="outlined" class="h-100">
                   <VCardText class="pa-3">
                     <div class="d-flex align-center mb-3">
@@ -445,32 +357,6 @@
                     >
                       <VIcon icon="mdi-restart" size="20" class="mr-2" />
                       {{ t('pages.administration.manageFlux.daemon.control.restart.button') }}
-                    </VBtn>
-                  </VCardText>
-                </VCard>
-              </VCol>
-
-              <VCol cols="12" md="4">
-                <VCard variant="outlined" class="h-100">
-                  <VCardText class="pa-3">
-                    <div class="d-flex align-center mb-3">
-                      <VAvatar color="error" variant="tonal" size="36" class="mr-2">
-                        <VIcon icon="mdi-stop" size="22" />
-                      </VAvatar>
-                      <div>
-                        <h3 class="text-body-1 font-weight-bold">{{ t('pages.administration.manageFlux.daemon.control.stop.title') }}</h3>
-                        <p class="text-caption text-medium-emphasis mb-0">{{ t('pages.administration.manageFlux.daemon.control.stop.subtitle') }}</p>
-                      </div>
-                    </div>
-                    <VBtn
-                      block
-                      color="error"
-                      variant="flat"
-                      size="default"
-                      @click="stopDaemonDialog = true"
-                    >
-                      <VIcon icon="mdi-stop" size="20" class="mr-2" />
-                      {{ t('pages.administration.manageFlux.daemon.control.stop.button') }}
                     </VBtn>
                   </VCardText>
                 </VCard>
@@ -615,7 +501,7 @@
 
       <!-- Benchmark Tab -->
       <VWindowItem value="benchmark">
-        <VCard v-if="!arcane" elevation="1">
+        <VCard v-if="changesNode" elevation="1">
           <VCardTitle class="d-flex align-center pa-4 bg-surface">
             <VIcon icon="mdi-speedometer" size="24" color="grey" class="mr-2" />
             <span class="text-h6">{{ t('pages.administration.manageFlux.benchmark.control.title') }}</span>
@@ -623,7 +509,7 @@
           <VDivider />
           <VCardText class="pa-3">
             <VRow>
-              <VCol cols="12" md="4">
+              <VCol cols="12" md="6">
                 <VCard variant="outlined" class="h-100">
                   <VCardText class="pa-3">
                     <div class="d-flex align-center mb-3">
@@ -649,7 +535,7 @@
                 </VCard>
               </VCol>
 
-              <VCol cols="12" md="4">
+              <VCol cols="12" md="6">
                 <VCard variant="outlined" class="h-100">
                   <VCardText class="pa-3">
                     <div class="d-flex align-center mb-3">
@@ -670,32 +556,6 @@
                     >
                       <VIcon icon="mdi-restart" size="20" class="mr-2" />
                       {{ t('pages.administration.manageFlux.benchmark.control.restart.button') }}
-                    </VBtn>
-                  </VCardText>
-                </VCard>
-              </VCol>
-
-              <VCol cols="12" md="4">
-                <VCard variant="outlined" class="h-100">
-                  <VCardText class="pa-3">
-                    <div class="d-flex align-center mb-3">
-                      <VAvatar color="error" variant="tonal" size="36" class="mr-2">
-                        <VIcon icon="mdi-stop" size="22" />
-                      </VAvatar>
-                      <div>
-                        <h3 class="text-body-1 font-weight-bold">{{ t('pages.administration.manageFlux.benchmark.control.stop.title') }}</h3>
-                        <p class="text-caption text-medium-emphasis mb-0">{{ t('pages.administration.manageFlux.benchmark.control.stop.subtitle') }}</p>
-                      </div>
-                    </div>
-                    <VBtn
-                      block
-                      color="error"
-                      variant="flat"
-                      size="default"
-                      @click="stopBenchmarkDialog = true"
-                    >
-                      <VIcon icon="mdi-stop" size="20" class="mr-2" />
-                      {{ t('pages.administration.manageFlux.benchmark.control.stop.button') }}
                     </VBtn>
                   </VCardText>
                 </VCard>
@@ -896,42 +756,6 @@
       </VCard>
     </VDialog>
 
-    <VDialog v-model="adjustRouterIPDialog" max-width="500">
-      <VCard>
-        <VCardTitle class="d-flex align-center pa-3 bg-primary">
-          <VIcon icon="mdi-router-wireless" size="28" color="white" class="mr-2" />
-          <span class="text-white">{{ t('pages.administration.manageFlux.dialogs.updateRouterIp.title') }}</span>
-        </VCardTitle>
-        <VDivider />
-        <VCardText class="pa-3">
-          {{ t('pages.administration.manageFlux.dialogs.updateRouterIp.message') }}
-        </VCardText>
-        <VCardActions class="pa-3 pt-0">
-          <VSpacer />
-          <VBtn color="error" variant="flat" size="small" @click="adjustRouterIPDialog = false">{{ t('pages.administration.manageFlux.dialogs.cancel') }}</VBtn>
-          <VBtn color="primary" variant="flat" size="small" @click="adjustRouterIP">{{ t('pages.administration.manageFlux.dialogs.update') }}</VBtn>
-        </VCardActions>
-      </VCard>
-    </VDialog>
-
-    <VDialog v-model="adjustAPIPortDialog" max-width="500">
-      <VCard>
-        <VCardTitle class="d-flex align-center pa-3 bg-primary">
-          <VIcon icon="mdi-ethernet" size="28" color="white" class="mr-2" />
-          <span class="text-white">{{ t('pages.administration.manageFlux.dialogs.updateApiPort.title') }}</span>
-        </VCardTitle>
-        <VDivider />
-        <VCardText class="pa-3">
-          {{ t('pages.administration.manageFlux.dialogs.updateApiPort.message') }}
-        </VCardText>
-        <VCardActions class="pa-3 pt-0">
-          <VSpacer />
-          <VBtn color="error" variant="flat" size="small" @click="adjustAPIPortDialog = false">{{ t('pages.administration.manageFlux.dialogs.cancel') }}</VBtn>
-          <VBtn color="primary" variant="flat" size="small" @click="adjustAPIPort">{{ t('pages.administration.manageFlux.dialogs.update') }}</VBtn>
-        </VCardActions>
-      </VCard>
-    </VDialog>
-
     <VDialog v-model="restartFluxOSDialog" max-width="550">
       <VCard>
         <VCardTitle class="d-flex align-center pa-3 bg-primary">
@@ -1023,27 +847,6 @@
       </VCard>
     </VDialog>
 
-    <VDialog v-model="stopDaemonDialog" max-width="500">
-      <VCard>
-        <VCardTitle class="d-flex align-center pa-4">
-          <VIcon icon="mdi-stop" color="error" class="mr-2" />
-          {{ t('pages.administration.manageFlux.dialogs.stopDaemon.title') }}
-        </VCardTitle>
-        <VDivider />
-        <VCardText class="pa-3">
-          <VAlert type="warning" variant="tonal" class="mb-2">
-            {{ t('pages.administration.manageFlux.dialogs.stopDaemon.warning') }}
-          </VAlert>
-          {{ t('pages.administration.manageFlux.dialogs.confirmProceed') }}
-        </VCardText>
-        <VCardActions class="pa-4 pt-0">
-          <VSpacer />
-          <VBtn variant="text" @click="stopDaemonDialog = false">{{ t('pages.administration.manageFlux.dialogs.cancel') }}</VBtn>
-          <VBtn color="error" variant="flat" size="default" @click="stopDaemon">{{ t('pages.administration.manageFlux.dialogs.stop') }}</VBtn>
-        </VCardActions>
-      </VCard>
-    </VDialog>
-
     <!-- Benchmark Control Dialogs -->
     <VDialog v-model="startBenchmarkDialog" max-width="500">
       <VCard>
@@ -1077,27 +880,6 @@
           <VSpacer />
           <VBtn variant="text" @click="restartBenchmarkDialog = false">{{ t('pages.administration.manageFlux.dialogs.cancel') }}</VBtn>
           <VBtn color="warning" variant="flat" size="default" @click="restartBenchmark">{{ t('pages.administration.manageFlux.dialogs.restart') }}</VBtn>
-        </VCardActions>
-      </VCard>
-    </VDialog>
-
-    <VDialog v-model="stopBenchmarkDialog" max-width="500">
-      <VCard>
-        <VCardTitle class="d-flex align-center pa-4">
-          <VIcon icon="mdi-stop" color="error" class="mr-2" />
-          {{ t('pages.administration.manageFlux.dialogs.stopBenchmark.title') }}
-        </VCardTitle>
-        <VDivider />
-        <VCardText class="pa-3">
-          <VAlert type="warning" variant="tonal" class="mb-2">
-            {{ t('pages.administration.manageFlux.dialogs.stopBenchmark.warning') }}
-          </VAlert>
-          {{ t('pages.administration.manageFlux.dialogs.confirmProceed') }}
-        </VCardText>
-        <VCardActions class="pa-4 pt-0">
-          <VSpacer />
-          <VBtn variant="text" @click="stopBenchmarkDialog = false">{{ t('pages.administration.manageFlux.dialogs.cancel') }}</VBtn>
-          <VBtn color="error" variant="flat" size="default" @click="stopBenchmark">{{ t('pages.administration.manageFlux.dialogs.stop') }}</VBtn>
         </VCardActions>
       </VCard>
     </VDialog>
@@ -1244,12 +1026,13 @@ const editorTheme = computed(() => {
 // Tab state
 const currentTab = ref('settings')
 
-// ArcaneOS manages its own daemon, benchmark, ports and updates, so these controls are a legacy
-// node's and the node refuses them.
-const { arcane } = storeToRefs(fluxStore)
+// A legacy node takes updates and daemon and benchmark control from the flux team
+// alone; ArcaneOS manages its own. The node operator reads their node here.
+const { arcane, privilege } = storeToRefs(fluxStore)
+const changesNode = computed(() => !arcane.value && privilege.value === 'fluxteam')
 
-watch(arcane, isArcane => {
-  if (isArcane) currentTab.value = 'logs'
+watch(changesNode, may => {
+  if (!may && currentTab.value === 'settings') currentTab.value = 'logs'
 }, { immediate: true })
 const logsTab = ref('flux')
 
@@ -1291,14 +1074,8 @@ const benchmarkInfo = ref(null)
 const benchmarkInfoLoading = ref(false)
 const benchmarkInfoParsed = ref(null)
 
-// Form inputs
-const routerIPInput = ref('')
-const apiPortInput = ref(16127)
-
 // Dialog states
 const updateFluxDialog = ref(false)
-const adjustRouterIPDialog = ref(false)
-const adjustAPIPortDialog = ref(false)
 const restartFluxOSDialog = ref(false)
 const updateProgressDialog = ref(false)
 const updateProgress = ref(0)
@@ -1306,12 +1083,10 @@ const updateProgress = ref(0)
 // Daemon control dialogs
 const startDaemonDialog = ref(false)
 const restartDaemonDialog = ref(false)
-const stopDaemonDialog = ref(false)
 
 // Benchmark control dialogs
 const startBenchmarkDialog = ref(false)
 const restartBenchmarkDialog = ref(false)
-const stopBenchmarkDialog = ref(false)
 
 // Download progress dialog
 const downloadDialog = ref(false)
@@ -1374,19 +1149,6 @@ const callAPI = async (endpoint, method = 'GET', data = null) => {
   }
 }
 
-// Load initial data
-const getRouterIP = async () => {
-  const response = await callAPI('/flux/routerip')
-  if (response?.status === 'success' && response.data)
-    routerIPInput.value = response.data
-}
-
-const getAPIPort = async () => {
-  const response = await callAPI('/flux/apiport')
-  if (response?.status === 'success' && response.data)
-    apiPortInput.value = response.data
-}
-
 // Action methods
 const updateFlux = async () => {
   updateFluxDialog.value = false
@@ -1445,34 +1207,6 @@ const updateFlux = async () => {
     showSnackbar(t('pages.administration.manageFlux.messages.errorCheckingFluxVersion'), 'error')
     console.error(error)
   }
-}
-
-const adjustRouterIP = async () => {
-  adjustRouterIPDialog.value = false
-  const routerIP = routerIPInput.value
-  const response = await callAPI(`/flux/adjustrouterip/${routerIP}`)
-  if (response?.status === 'error')
-    showSnackbar(response.data.message || response.data, 'error', 3000, 'mdi-alert-circle')
-  else
-    showSnackbar(response.data.message || response.data, 'success', 3000, 'mdi-check-circle')
-}
-
-const adjustAPIPort = async () => {
-  adjustAPIPortDialog.value = false
-  const apiPort = apiPortInput.value
-  const allowedAPIPorts = [16127, 16137, 16147, 16157, 16167, 16177, 16187, 16197]
-
-  if (!allowedAPIPorts.includes(Number(apiPort))) {
-    showSnackbar(t('pages.administration.manageFlux.messages.apiPortNotValid'), 'error')
-
-    return
-  }
-
-  const response = await callAPI(`/flux/adjustapiport/${apiPort}`)
-  if (response?.status === 'error')
-    showSnackbar(response.data.message || response.data, 'error', 3000, 'mdi-alert-circle')
-  else
-    showSnackbar(response.data.message || response.data, 'success', 3000, 'mdi-check-circle')
 }
 
 const restartFluxOS = async () => {
@@ -1711,15 +1445,6 @@ const restartDaemon = async () => {
     showSnackbar(response.data?.message || response.data || 'Daemon restarted successfully', 'success', 3000, 'mdi-check-circle')
 }
 
-const stopDaemon = async () => {
-  stopDaemonDialog.value = false
-  const response = await callAPI('/daemon/stop')
-  if (response?.status === 'error')
-    showSnackbar(response.data?.message || response.data || 'Failed to stop daemon', 'error', 3000, 'mdi-alert-circle')
-  else
-    showSnackbar(response.data?.message || response.data || 'Daemon stopped successfully', 'success', 3000, 'mdi-check-circle')
-}
-
 // Benchmark control functions
 const startBenchmark = async () => {
   startBenchmarkDialog.value = false
@@ -1749,21 +1474,6 @@ const restartBenchmark = async () => {
     showSnackbar(response.data?.message || response.data || 'Failed to restart benchmark', 'error', 3000, 'mdi-alert-circle')
   else
     showSnackbar(response.data?.message || response.data || 'Benchmark restarted successfully', 'success', 3000, 'mdi-check-circle')
-}
-
-const stopBenchmark = async () => {
-  stopBenchmarkDialog.value = false
-
-  // Track benchmark action
-  analytics.trackNodeAction('benchmark', {
-    action: 'stop',
-  })
-
-  const response = await callAPI('/benchmark/stop')
-  if (response?.status === 'error')
-    showSnackbar(response.data?.message || response.data || 'Failed to stop benchmark', 'error', 3000, 'mdi-alert-circle')
-  else
-    showSnackbar(response.data?.message || response.data || 'Benchmark stopped successfully', 'success', 3000, 'mdi-check-circle')
 }
 
 // Helper functions for formatting
@@ -2004,11 +1714,6 @@ onMounted(() => {
     page: 'manage_flux',
   })
 
-  // ArcaneOS refuses these, and the settings tab that shows them is gone
-  if (!arcane.value) {
-    getRouterIP()
-    getAPIPort()
-  }
   fetchDaemonInfo()
   fetchBenchmarkInfo()
 })

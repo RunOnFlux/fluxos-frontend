@@ -308,8 +308,7 @@
       "manageDaemon": "Kelola Daemon",
       "manageBenchmark": "Kelola Tolok Ukur",
       "manageUsers": "Kelola Pengguna",
-      "loggedSessions": "Sesi yang Dicatat",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Sesi yang Dicatat"
     },
     "fluxXdao": {
       "title": "Flux XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "Konfigurasi Node",
-            "routerIp": {
-              "title": "IP Perute",
-              "subtitle": "Konfigurasi jaringan",
-              "tooltip": "Konfigurasikan alamat IP router Anda untuk penerusan port UPNP. Biarkan kosong jika tidak menggunakan UPNP.",
-              "hint": "Biarkan kosong jika tidak menggunakan UPNP",
-              "button": "Perbarui IP Perute"
-            },
-            "apiPort": {
-              "title": "Port API",
-              "subtitle": "Konfigurasi port layanan",
-              "tooltip": "Konfigurasikan nomor port untuk layanan Flux Gravity API. Standarnya adalah 16127.",
-              "hint": "Bawaan: 16127",
-              "button": "Perbarui Port API"
-            },
             "restartFluxOs": {
               "title": "Mulai ulang Gravitasi Flux",
               "subtitle": "Mulai ulang aplikasi",
@@ -2609,11 +2594,6 @@
               "title": "Mulai ulang",
               "subtitle": "Mulai ulang daemon",
               "button": "Mulai ulang Daemon"
-            },
-            "stop": {
-              "title": "Berhenti",
-              "subtitle": "Hentikan daemon",
-              "button": "Hentikan Daemon"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "Mulai ulang",
               "subtitle": "Mulai ulang tolok ukur",
               "button": "Mulai ulang Tolok Ukur"
-            },
-            "stop": {
-              "title": "Berhenti",
-              "subtitle": "Hentikan tolok ukur",
-              "button": "Hentikan Tolok Ukur"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Alamat IP Perute",
-          "apiPort": "Port API",
           "type": "Jenis"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "Tidak diautentikasi",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "Pembaruan selesai. Flux sekarang akan dimuat ulang",
           "fluxAlreadyUpToDate": "Flux sudah diperbarui",
           "errorCheckingFluxVersion": "Kesalahan saat memeriksa versi Flux",
-          "apiPortNotValid": "Port API tidak valid",
           "errorLoadingFluxLogs": "Terjadi kesalahan saat memuat log Flux",
           "errorLoadingDaemonLogs": "Terjadi kesalahan saat memuat log Daemon",
           "errorLoadingBenchmarkLogs": "Terjadi kesalahan saat memuat log Tolok Ukur",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "Batal",
-          "update": "Perbarui",
           "restart": "Mulai ulang",
           "start": "Awal",
-          "stop": "Berhenti",
           "confirmProceed": "Apakah Anda yakin ingin melanjutkan?",
           "updateFlux": {
             "title": "Konfirmasikan Pembaruan Gravitasi Flux",
@@ -2704,13 +2671,9 @@
             "button": "Perbarui Gravitasi Flux"
           },
           "updateRouterIp": {
-            "title": "Perbarui IP Perute",
-            "message": "Apakah Anda yakin ingin memperbarui alamat IP router?",
             "button": "Perbarui"
           },
           "updateApiPort": {
-            "title": "Perbarui Port API",
-            "message": "Apakah Anda yakin ingin memperbarui port API?",
             "button": "Perbarui"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "Mulai ulang Daemon",
             "confirm": "Apakah Anda yakin ingin memulai ulang daemon?"
           },
-          "stopDaemon": {
-            "title": "Hentikan Daemon",
-            "warning": "Ini akan menghentikan daemon."
-          },
           "startBenchmark": {
             "title": "Mulai Tolok Ukur",
             "confirm": "Apakah Anda yakin ingin memulai benchmark?"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "Mulai ulang Tolok Ukur",
             "confirm": "Apakah Anda yakin ingin memulai ulang benchmark?"
-          },
-          "stopBenchmark": {
-            "title": "Hentikan Tolok Ukur",
-            "warning": "Ini akan menghentikan benchmark."
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

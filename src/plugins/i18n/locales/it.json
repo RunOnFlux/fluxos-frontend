@@ -308,8 +308,7 @@
       "manageDaemon": "Gestisci demone",
       "manageBenchmark": "Gestisci benchmark",
       "manageUsers": "Gestisci utenti",
-      "loggedSessions": "Sessioni registrate",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Sessioni registrate"
     },
     "fluxXdao": {
       "title": "Flusso XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "Configurazione del nodo",
-            "routerIp": {
-              "title": "IP del router",
-              "subtitle": "Configurazione di rete",
-              "tooltip": "Configura l'indirizzo IP del tuo router per il port forwarding UPNP. Lasciare vuoto se non si utilizza UPNP.",
-              "hint": "Lasciare vuoto se non si utilizza UPNP",
-              "button": "Aggiorna IP del router"
-            },
-            "apiPort": {
-              "title": "Porta API",
-              "subtitle": "Configurazione della porta di servizio",
-              "tooltip": "Configura il numero di porta per il servizio API Flux Gravity. Il valore predefinito è 16127.",
-              "hint": "Predefinito: 16127",
-              "button": "Aggiorna porta API"
-            },
             "restartFluxOs": {
               "title": "Riavvia la gravità del flusso",
               "subtitle": "Riavviare l'applicazione",
@@ -2609,11 +2594,6 @@
               "title": "Ricomincia",
               "subtitle": "Riavvia il demone",
               "button": "Riavvia Demone"
-            },
-            "stop": {
-              "title": "Fermare",
-              "subtitle": "Arresta demone",
-              "button": "Ferma Demone"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "Ricomincia",
               "subtitle": "Riavvia il benchmark",
               "button": "Riavviare il benchmark"
-            },
-            "stop": {
-              "title": "Fermare",
-              "subtitle": "Interrompere il benchmark",
-              "button": "Ferma il benchmark"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Indirizzo IP del router",
-          "apiPort": "Porta API",
           "type": "Tipo"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "Non autenticato",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "Aggiornamento completato. Il flusso ora si ricaricherà",
           "fluxAlreadyUpToDate": "Flux è già aggiornato",
           "errorCheckingFluxVersion": "Errore durante il controllo della versione di Flux",
-          "apiPortNotValid": "Porta API non valida",
           "errorLoadingFluxLogs": "Errore durante il caricamento dei log di flusso",
           "errorLoadingDaemonLogs": "Errore durante il caricamento dei registri del demone",
           "errorLoadingBenchmarkLogs": "Errore durante il caricamento dei log di benchmark",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "Cancellare",
-          "update": "Aggiornamento",
           "restart": "Ricomincia",
           "start": "Inizio",
-          "stop": "Fermare",
           "confirmProceed": "Sei sicuro di voler procedere?",
           "updateFlux": {
             "title": "Conferma l'aggiornamento della gravità del flusso",
@@ -2704,13 +2671,9 @@
             "button": "Aggiorna la gravità del flusso"
           },
           "updateRouterIp": {
-            "title": "Aggiorna IP del router",
-            "message": "Sei sicuro di voler aggiornare l'indirizzo IP del router?",
             "button": "Aggiornamento"
           },
           "updateApiPort": {
-            "title": "Aggiorna porta API",
-            "message": "Sei sicuro di voler aggiornare la porta API?",
             "button": "Aggiornamento"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "Riavvia Demone",
             "confirm": "Sei sicuro di voler riavviare il demone?"
           },
-          "stopDaemon": {
-            "title": "Ferma Demone",
-            "warning": "Questo fermerà il demone."
-          },
           "startBenchmark": {
             "title": "Avvia il benchmark",
             "confirm": "Sei sicuro di voler avviare il benchmark?"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "Riavviare il benchmark",
             "confirm": "Sei sicuro di voler riavviare il benchmark?"
-          },
-          "stopBenchmark": {
-            "title": "Ferma il benchmark",
-            "warning": "Questo fermerà il benchmark."
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

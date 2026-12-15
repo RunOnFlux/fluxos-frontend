@@ -308,8 +308,7 @@
       "manageDaemon": "Daemon'u Yönet",
       "manageBenchmark": "Karşılaştırmayı Yönet",
       "manageUsers": "Kullanıcıları Yönet",
-      "loggedSessions": "Günlüğe Kaydedilen Oturumlar",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Günlüğe Kaydedilen Oturumlar"
     },
     "fluxXdao": {
       "title": "Akı XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "Düğüm Yapılandırması",
-            "routerIp": {
-              "title": "Yönlendirici IP'si",
-              "subtitle": "Ağ yapılandırması",
-              "tooltip": "UPNP bağlantı noktası yönlendirme için yönlendiricinizin IP adresini yapılandırın. UPNP kullanılmıyorsa boş bırakın.",
-              "hint": "UPNP kullanılmıyorsa boş bırakın",
-              "button": "Yönlendirici IP'sini Güncelle"
-            },
-            "apiPort": {
-              "title": "API Bağlantı Noktası",
-              "subtitle": "Servis bağlantı noktası yapılandırması",
-              "tooltip": "Flux Gravity API hizmeti için bağlantı noktası numarasını yapılandırın. Varsayılan 16127'dir.",
-              "hint": "Varsayılan: 16127",
-              "button": "API Bağlantı Noktasını Güncelle"
-            },
             "restartFluxOs": {
               "title": "Flux Gravity'yi yeniden başlatın",
               "subtitle": "Uygulamayı yeniden başlat",
@@ -2609,11 +2594,6 @@
               "title": "Tekrar başlat",
               "subtitle": "Daemon'u yeniden başlat",
               "button": "Daemon'u yeniden başlat"
-            },
-            "stop": {
-              "title": "Durmak",
-              "subtitle": "Arka plan programını durdur",
-              "button": "Daemon'u Durdur"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "Tekrar başlat",
               "subtitle": "Karşılaştırmayı yeniden başlat",
               "button": "Karşılaştırmayı yeniden başlat"
-            },
-            "stop": {
-              "title": "Durmak",
-              "subtitle": "Karşılaştırmayı durdur",
-              "button": "Karşılaştırmayı Durdur"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Yönlendirici IP Adresi",
-          "apiPort": "API Bağlantı Noktası",
           "type": "Tip"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "Kimliği doğrulanmadı",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "Güncelleme tamamlandı. Flux şimdi yeniden yüklenecek",
           "fluxAlreadyUpToDate": "Flux zaten güncel",
           "errorCheckingFluxVersion": "Flux sürümü kontrol edilirken hata oluştu",
-          "apiPortNotValid": "API Bağlantı Noktası geçerli değil",
           "errorLoadingFluxLogs": "Flux günlükleri yüklenirken hata oluştu",
           "errorLoadingDaemonLogs": "Daemon günlükleri yüklenirken hata oluştu",
           "errorLoadingBenchmarkLogs": "Karşılaştırma günlükleri yüklenirken hata oluştu",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "İptal etmek",
-          "update": "Güncelleme",
           "restart": "Tekrar başlat",
           "start": "Başlangıç",
-          "stop": "Durmak",
           "confirmProceed": "Devam etmek istediğinizden emin misiniz?",
           "updateFlux": {
             "title": "Flux Gravity Güncellemesini Onaylayın",
@@ -2704,13 +2671,9 @@
             "button": "Flux Yerçekimini Güncelle"
           },
           "updateRouterIp": {
-            "title": "Yönlendirici IP'sini Güncelle",
-            "message": "Yönlendiricinin IP adresini güncellemek istediğinizden emin misiniz?",
             "button": "Güncelleme"
           },
           "updateApiPort": {
-            "title": "API Bağlantı Noktasını Güncelle",
-            "message": "API bağlantı noktasını güncellemek istediğinizden emin misiniz?",
             "button": "Güncelleme"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "Daemon'u yeniden başlat",
             "confirm": "Arka plan programını yeniden başlatmak istediğinizden emin misiniz?"
           },
-          "stopDaemon": {
-            "title": "Daemon'u Durdur",
-            "warning": "Bu daemon'u durduracaktır."
-          },
           "startBenchmark": {
             "title": "Karşılaştırmayı Başlat",
             "confirm": "Karşılaştırmayı başlatmak istediğinizden emin misiniz?"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "Karşılaştırmayı yeniden başlat",
             "confirm": "Karşılaştırmayı yeniden başlatmak istediğinizden emin misiniz?"
-          },
-          "stopBenchmark": {
-            "title": "Karşılaştırmayı Durdur",
-            "warning": "Bu, kıyaslamayı durduracaktır."
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

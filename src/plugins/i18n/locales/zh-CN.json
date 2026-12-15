@@ -308,8 +308,7 @@
       "manageDaemon": "管理守护进程",
       "manageBenchmark": "管理基准",
       "manageUsers": "管理用户",
-      "loggedSessions": "记录的会话",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "记录的会话"
     },
     "fluxXdao": {
       "title": "助焊剂 XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "节点配置",
-            "routerIp": {
-              "title": "路由器IP",
-              "subtitle": "网络配置",
-              "tooltip": "配置路由器的 IP 地址以进行 UPNP 端口转发。如果不使用 UPNP，请保留空白。",
-              "hint": "如果不使用 UPNP，请保留空白",
-              "button": "更新路由器IP"
-            },
-            "apiPort": {
-              "title": "API端口",
-              "subtitle": "服务端口配置",
-              "tooltip": "配置Flux Gravity API服务的端口号。默认值为 16127。",
-              "hint": "默认值：16127",
-              "button": "更新API端口"
-            },
             "restartFluxOs": {
               "title": "重新启动通量重力",
               "subtitle": "重新启动应用程序",
@@ -2609,11 +2594,6 @@
               "title": "重新启动",
               "subtitle": "重新启动守护进程",
               "button": "重新启动守护进程"
-            },
-            "stop": {
-              "title": "停止",
-              "subtitle": "停止守护进程",
-              "button": "停止守护进程"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "重新启动",
               "subtitle": "重新启动基准测试",
               "button": "重启基准测试"
-            },
-            "stop": {
-              "title": "停止",
-              "subtitle": "停止基准测试",
-              "button": "停止基准"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "路由器IP地址",
-          "apiPort": "API端口",
           "type": "类型"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "未经过身份验证",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "更新完成。 Flux 现在将重新加载",
           "fluxAlreadyUpToDate": "Flux 已经是最新的",
           "errorCheckingFluxVersion": "检查 Flux 版本时出错",
-          "apiPortNotValid": "API 端口无效",
           "errorLoadingFluxLogs": "加载 Flux 日志时出错",
           "errorLoadingDaemonLogs": "加载守护进程日志时出错",
           "errorLoadingBenchmarkLogs": "加载基准日志时出错",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "取消",
-          "update": "更新",
           "restart": "重新启动",
           "start": "开始",
-          "stop": "停止",
           "confirmProceed": "您确定要继续吗？",
           "updateFlux": {
             "title": "确认通量重力更新",
@@ -2704,13 +2671,9 @@
             "button": "更新通量重力"
           },
           "updateRouterIp": {
-            "title": "更新路由器IP",
-            "message": "您确定要更新路由器 IP 地址吗？",
             "button": "更新"
           },
           "updateApiPort": {
-            "title": "更新API端口",
-            "message": "您确定要更新 API 端口吗？",
             "button": "更新"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "重新启动守护进程",
             "confirm": "您确定要重新启动守护进程吗？"
           },
-          "stopDaemon": {
-            "title": "停止守护进程",
-            "warning": "这将停止守护进程。"
-          },
           "startBenchmark": {
             "title": "启动基准测试",
             "confirm": "您确定要开始基准测试吗？"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "重启基准测试",
             "confirm": "您确定要重新启动基准测试吗？"
-          },
-          "stopBenchmark": {
-            "title": "停止基准",
-            "warning": "这将停止基准测试。"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

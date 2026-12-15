@@ -308,8 +308,7 @@
       "manageDaemon": "ਡੈਮਨ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
       "manageBenchmark": "ਬੈਂਚਮਾਰਕ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
       "manageUsers": "ਉਪਭੋਗਤਾਵਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
-      "loggedSessions": "ਲੌਗ ਕੀਤੇ ਸੈਸ਼ਨ",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "ਲੌਗ ਕੀਤੇ ਸੈਸ਼ਨ"
     },
     "fluxXdao": {
       "title": "Flux XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "ਨੋਡ ਸੰਰਚਨਾ",
-            "routerIp": {
-              "title": "ਰਾਊਟਰ IP",
-              "subtitle": "ਨੈੱਟਵਰਕ ਸੰਰਚਨਾ",
-              "tooltip": "UPNP ਪੋਰਟ ਫਾਰਵਰਡਿੰਗ ਲਈ ਆਪਣੇ ਰਾਊਟਰ ਦਾ IP ਪਤਾ ਕੌਂਫਿਗਰ ਕਰੋ। ਜੇਕਰ UPNP ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕਰ ਰਹੇ ਹੋ ਤਾਂ ਖਾਲੀ ਛੱਡੋ।",
-              "hint": "ਜੇਕਰ UPNP ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕਰ ਰਹੇ ਹੋ ਤਾਂ ਖਾਲੀ ਛੱਡੋ",
-              "button": "ਰਾਊਟਰ IP ਅੱਪਡੇਟ ਕਰੋ"
-            },
-            "apiPort": {
-              "title": "API ਪੋਰਟ",
-              "subtitle": "ਸੇਵਾ ਪੋਰਟ ਸੰਰਚਨਾ",
-              "tooltip": "Flux Gravity API ਸੇਵਾ ਲਈ ਪੋਰਟ ਨੰਬਰ ਕੌਂਫਿਗਰ ਕਰੋ। ਡਿਫਾਲਟ 16127 ਹੈ।",
-              "hint": "ਮੂਲ: 16127",
-              "button": "API ਪੋਰਟ ਅੱਪਡੇਟ ਕਰੋ"
-            },
             "restartFluxOs": {
               "title": "Flux Gravity ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰੋ",
               "subtitle": "ਐਪਲੀਕੇਸ਼ਨ ਰੀਸਟਾਰਟ ਕਰੋ",
@@ -2609,11 +2594,6 @@
               "title": "ਰੀਸਟਾਰਟ ਕਰੋ",
               "subtitle": "ਡੈਮਨ ਰੀਸਟਾਰਟ ਕਰੋ",
               "button": "ਡੈਮਨ ਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰੋ"
-            },
-            "stop": {
-              "title": "ਰੂਕੋ",
-              "subtitle": "ਡੈਮਨ ਨੂੰ ਰੋਕੋ",
-              "button": "ਡੈਮਨ ਨੂੰ ਰੋਕੋ"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "ਰੀਸਟਾਰਟ ਕਰੋ",
               "subtitle": "ਬੈਂਚਮਾਰਕ ਰੀਸਟਾਰਟ ਕਰੋ",
               "button": "ਬੈਂਚਮਾਰਕ ਰੀਸਟਾਰਟ ਕਰੋ"
-            },
-            "stop": {
-              "title": "ਰੂਕੋ",
-              "subtitle": "ਬੈਂਚਮਾਰਕ ਨੂੰ ਰੋਕੋ",
-              "button": "ਬੈਂਚਮਾਰਕ ਨੂੰ ਰੋਕੋ"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "ਰਾਊਟਰ IP ਪਤਾ",
-          "apiPort": "API ਪੋਰਟ",
           "type": "ਟਾਈਪ ਕਰੋ"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "ਪ੍ਰਮਾਣਿਤ ਨਹੀਂ ਹੈ",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "ਅੱਪਡੇਟ ਪੂਰਾ ਹੋਇਆ। Flux ਹੁਣ ਰੀਲੋਡ ਹੋਵੇਗਾ",
           "fluxAlreadyUpToDate": "ਫਲੈਕਸ ਪਹਿਲਾਂ ਹੀ ਅੱਪ ਟੂ ਡੇਟ ਹੈ",
           "errorCheckingFluxVersion": "Flux ਸੰਸਕਰਣ ਦੀ ਜਾਂਚ ਕਰਨ ਵਿੱਚ ਤਰੁੱਟੀ",
-          "apiPortNotValid": "API ਪੋਰਟ ਵੈਧ ਨਹੀਂ ਹੈ",
           "errorLoadingFluxLogs": "ਫਲੈਕਸ ਲੌਗ ਲੋਡ ਕਰਨ ਵਿੱਚ ਤਰੁੱਟੀ",
           "errorLoadingDaemonLogs": "ਡੈਮਨ ਲੌਗ ਲੋਡ ਕਰਨ ਦੌਰਾਨ ਗਲਤੀ",
           "errorLoadingBenchmarkLogs": "ਬੈਂਚਮਾਰਕ ਲੌਗਾਂ ਨੂੰ ਲੋਡ ਕਰਨ ਵਿੱਚ ਤਰੁੱਟੀ",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "ਰੱਦ ਕਰੋ",
-          "update": "ਅੱਪਡੇਟ ਕਰੋ",
           "restart": "ਰੀਸਟਾਰਟ ਕਰੋ",
           "start": "ਸ਼ੁਰੂ ਕਰੋ",
-          "stop": "ਰੂਕੋ",
           "confirmProceed": "ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ ਅੱਗੇ ਵਧਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
           "updateFlux": {
             "title": "Flux Gravity ਅੱਪਡੇਟ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
@@ -2704,13 +2671,9 @@
             "button": "ਫਲੈਕਸ ਗਰੈਵਿਟੀ ਨੂੰ ਅੱਪਡੇਟ ਕਰੋ"
           },
           "updateRouterIp": {
-            "title": "ਰਾਊਟਰ IP ਅੱਪਡੇਟ ਕਰੋ",
-            "message": "ਕੀ ਤੁਸੀਂ ਪੱਕਾ ਰਾਊਟਰ ਦਾ IP ਪਤਾ ਅੱਪਡੇਟ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?",
             "button": "ਅੱਪਡੇਟ ਕਰੋ"
           },
           "updateApiPort": {
-            "title": "API ਪੋਰਟ ਅੱਪਡੇਟ ਕਰੋ",
-            "message": "ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ API ਪੋਰਟ ਨੂੰ ਅੱਪਡੇਟ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?",
             "button": "ਅੱਪਡੇਟ ਕਰੋ"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "ਡੈਮਨ ਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰੋ",
             "confirm": "ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ ਡੈਮਨ ਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
           },
-          "stopDaemon": {
-            "title": "ਡੈਮਨ ਨੂੰ ਰੋਕੋ",
-            "warning": "ਇਹ ਡੈਮਨ ਨੂੰ ਰੋਕ ਦੇਵੇਗਾ।"
-          },
           "startBenchmark": {
             "title": "ਬੈਂਚਮਾਰਕ ਸ਼ੁਰੂ ਕਰੋ",
             "confirm": "ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ ਬੈਂਚਮਾਰਕ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "ਬੈਂਚਮਾਰਕ ਰੀਸਟਾਰਟ ਕਰੋ",
             "confirm": "ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ ਬੈਂਚਮਾਰਕ ਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
-          },
-          "stopBenchmark": {
-            "title": "ਬੈਂਚਮਾਰਕ ਨੂੰ ਰੋਕੋ",
-            "warning": "ਇਹ ਬੈਂਚਮਾਰਕ ਨੂੰ ਰੋਕ ਦੇਵੇਗਾ।"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

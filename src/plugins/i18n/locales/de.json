@@ -308,8 +308,7 @@
       "manageDaemon": "Daemon verwalten",
       "manageBenchmark": "Benchmark verwalten",
       "manageUsers": "Benutzer verwalten",
-      "loggedSessions": "Protokollierte Sitzungen",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Protokollierte Sitzungen"
     },
     "fluxXdao": {
       "title": "Fluss XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "Knotenkonfiguration",
-            "routerIp": {
-              "title": "Router-IP",
-              "subtitle": "Netzwerkkonfiguration",
-              "tooltip": "Konfigurieren Sie die IP-Adresse Ihres Routers für die UPNP-Portweiterleitung. Lassen Sie das Feld leer, wenn Sie UPNP nicht verwenden.",
-              "hint": "Lassen Sie das Feld leer, wenn Sie UPNP nicht verwenden",
-              "button": "Router-IP aktualisieren"
-            },
-            "apiPort": {
-              "title": "API-Port",
-              "subtitle": "Service-Port-Konfiguration",
-              "tooltip": "Konfigurieren Sie die Portnummer für den Flux Gravity API-Dienst. Der Standardwert ist 16127.",
-              "hint": "Standard: 16127",
-              "button": "API-Port aktualisieren"
-            },
             "restartFluxOs": {
               "title": "Starten Sie die Flussgravitation neu",
               "subtitle": "Anwendung neu starten",
@@ -2609,11 +2594,6 @@
               "title": "Neustart",
               "subtitle": "Starten Sie den Daemon neu",
               "button": "Starten Sie den Daemon neu"
-            },
-            "stop": {
-              "title": "Stoppen",
-              "subtitle": "Stoppen Sie den Dämon",
-              "button": "Stoppen Sie Daemon"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "Neustart",
               "subtitle": "Benchmark neu starten",
               "button": "Benchmark neu starten"
-            },
-            "stop": {
-              "title": "Stoppen",
-              "subtitle": "Benchmark stoppen",
-              "button": "Benchmark stoppen"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Router-IP-Adresse",
-          "apiPort": "API-Port",
           "type": "Typ"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "Nicht authentifiziert",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "Aktualisierung abgeschlossen. Flux wird nun neu geladen",
           "fluxAlreadyUpToDate": "Flux ist bereits auf dem neuesten Stand",
           "errorCheckingFluxVersion": "Fehler beim Überprüfen der Flux-Version",
-          "apiPortNotValid": "API-Port nicht gültig",
           "errorLoadingFluxLogs": "Fehler beim Laden der Flux-Protokolle",
           "errorLoadingDaemonLogs": "Fehler beim Laden der Daemon-Protokolle",
           "errorLoadingBenchmarkLogs": "Fehler beim Laden der Benchmark-Protokolle",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "Stornieren",
-          "update": "Aktualisieren",
           "restart": "Neustart",
           "start": "Start",
-          "stop": "Stoppen",
           "confirmProceed": "Sind Sie sicher, dass Sie fortfahren möchten?",
           "updateFlux": {
             "title": "Bestätigen Sie die Aktualisierung der Flussgravitation",
@@ -2704,13 +2671,9 @@
             "button": "Aktualisieren Sie die Flussgravitation"
           },
           "updateRouterIp": {
-            "title": "Router-IP aktualisieren",
-            "message": "Sind Sie sicher, dass Sie die IP-Adresse des Routers aktualisieren möchten?",
             "button": "Aktualisieren"
           },
           "updateApiPort": {
-            "title": "API-Port aktualisieren",
-            "message": "Sind Sie sicher, dass Sie den API-Port aktualisieren möchten?",
             "button": "Aktualisieren"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "Starten Sie den Daemon neu",
             "confirm": "Sind Sie sicher, dass Sie den Daemon neu starten möchten?"
           },
-          "stopDaemon": {
-            "title": "Stoppen Sie Daemon",
-            "warning": "Dadurch wird der Daemon gestoppt."
-          },
           "startBenchmark": {
             "title": "Benchmark starten",
             "confirm": "Sind Sie sicher, dass Sie den Benchmark starten möchten?"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "Benchmark neu starten",
             "confirm": "Sind Sie sicher, dass Sie den Benchmark neu starten möchten?"
-          },
-          "stopBenchmark": {
-            "title": "Benchmark stoppen",
-            "warning": "Dadurch wird der Benchmark gestoppt."
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

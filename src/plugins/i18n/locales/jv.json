@@ -308,8 +308,7 @@
       "manageDaemon": "Atur Daemon",
       "manageBenchmark": "Atur Benchmark",
       "manageUsers": "Atur Panganggo",
-      "loggedSessions": "Sesi sing Mlebu",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Sesi sing Mlebu"
     },
     "fluxXdao": {
       "title": "Flux XDAO"
@@ -2567,20 +2566,6 @@
           },
           "nodeConfiguration": {
             "title": "Konfigurasi Node",
-            "routerIp": {
-              "title": "IP Router",
-              "subtitle": "Konfigurasi jaringan",
-              "tooltip": "Setel alamat IP router sampeyan kanggo terusake port UPNP. Kosongake yen ora nggunakake UPNP.",
-              "hint": "Kosongake yen ora nggunakake UPNP",
-              "button": "Nganyari IP Router"
-            },
-            "apiPort": {
-              "title": "Port API",
-              "subtitle": "Konfigurasi port layanan",
-              "tooltip": "Setel nomer port kanggo layanan API Flux Gravity. Gawan 16127.",
-              "hint": "Gawan: 16127",
-              "button": "Nganyari Port API"
-            },
             "restartFluxOs": {
               "title": "Miwiti Ulang Flux Gravity",
               "subtitle": "Miwiti ulang aplikasi",
@@ -2609,11 +2594,6 @@
               "title": "Miwiti Ulang",
               "subtitle": "Miwiti ulang daemon",
               "button": "Miwiti Ulang Daemon"
-            },
-            "stop": {
-              "title": "Mandheg",
-              "subtitle": "Mandhegake daemon",
-              "button": "Mandhegake Daemon"
             }
           },
           "info": {
@@ -2648,11 +2628,6 @@
               "title": "Miwiti Ulang",
               "subtitle": "Miwiti ulang benchmark",
               "button": "Miwiti Ulang Benchmark"
-            },
-            "stop": {
-              "title": "Mandheg",
-              "subtitle": "Mandhegake benchmark",
-              "button": "Mandhegake Benchmark"
             }
           },
           "info": {
@@ -2669,12 +2644,7 @@
           }
         },
         "labels": {
-          "routerIpAddress": "Alamat IP Router",
-          "apiPort": "Port API",
           "type": "Jinis"
-        },
-        "placeholders": {
-          "routerIpPlaceholder": "192.168.1.1"
         },
         "messages": {
           "notAuthenticated": "Ora diautentikasi",
@@ -2683,7 +2653,6 @@
           "updateCompletedFluxWillReload": "Pembaruan rampung. Flux saiki bakal miwiti maneh",
           "fluxAlreadyUpToDate": "Flux wis versi paling anyar",
           "errorCheckingFluxVersion": "Kesalahan mriksa versi Flux",
-          "apiPortNotValid": "Port API ora sah",
           "errorLoadingFluxLogs": "Kesalahan ngemot log Flux",
           "errorLoadingDaemonLogs": "Kesalahan ngemot log Daemon",
           "errorLoadingBenchmarkLogs": "Kesalahan ngemot log Benchmark",
@@ -2693,10 +2662,8 @@
         },
         "dialogs": {
           "cancel": "Batal",
-          "update": "Nganyari",
           "restart": "Miwiti Ulang",
           "start": "Miwiti",
-          "stop": "Mandheg",
           "confirmProceed": "Apa sampeyan yakin arep nerusake?",
           "updateFlux": {
             "title": "Konfirmasi Pembaruan Flux Gravity",
@@ -2704,13 +2671,9 @@
             "button": "Nganyari Flux Gravity"
           },
           "updateRouterIp": {
-            "title": "Nganyari IP Router",
-            "message": "Apa sampeyan yakin arep nganyari alamat IP router?",
             "button": "Nganyari"
           },
           "updateApiPort": {
-            "title": "Nganyari Port API",
-            "message": "Apa sampeyan yakin arep nganyari port API?",
             "button": "Nganyari"
           },
           "restartFluxOs": {
@@ -2738,10 +2701,6 @@
             "title": "Miwiti Ulang Daemon",
             "confirm": "Apa sampeyan yakin arep miwiti ulang daemon?"
           },
-          "stopDaemon": {
-            "title": "Mandhegake Daemon",
-            "warning": "Iki bakal mandhegake daemon."
-          },
           "startBenchmark": {
             "title": "Miwiti Benchmark",
             "confirm": "Apa sampeyan yakin arep miwiti benchmark?"
@@ -2749,23 +2708,8 @@
           "restartBenchmark": {
             "title": "Miwiti Ulang Benchmark",
             "confirm": "Apa sampeyan yakin arep miwiti ulang benchmark?"
-          },
-          "stopBenchmark": {
-            "title": "Mandhegake Benchmark",
-            "warning": "Iki bakal mandhegake benchmark."
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {
