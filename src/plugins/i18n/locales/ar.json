@@ -308,8 +308,7 @@
       "manageDaemon": "إدارة الشيطان",
       "manageBenchmark": "إدارة المعيار",
       "manageUsers": "إدارة المستخدمين",
-      "loggedSessions": "الجلسات المسجلة",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "الجلسات المسجلة"
     },
     "fluxXdao": {
       "title": "تدفق XDAO"
@@ -2711,17 +2710,6 @@
             "confirm": "هل أنت متأكد أنك تريد إعادة تشغيل المعيار؟"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

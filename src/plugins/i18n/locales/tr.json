@@ -308,8 +308,7 @@
       "manageDaemon": "Daemon'u Yönet",
       "manageBenchmark": "Karşılaştırmayı Yönet",
       "manageUsers": "Kullanıcıları Yönet",
-      "loggedSessions": "Günlüğe Kaydedilen Oturumlar",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Günlüğe Kaydedilen Oturumlar"
     },
     "fluxXdao": {
       "title": "Akı XDAO"
@@ -2711,17 +2710,6 @@
             "confirm": "Karşılaştırmayı yeniden başlatmak istediğinizden emin misiniz?"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

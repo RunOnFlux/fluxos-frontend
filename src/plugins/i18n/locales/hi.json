@@ -308,8 +308,7 @@
       "manageDaemon": "डेमॉन को प्रबंधित करें",
       "manageBenchmark": "बेंचमार्क प्रबंधित करें",
       "manageUsers": "उपयोगकर्ताओं को प्रबंधित करें",
-      "loggedSessions": "लॉग सत्र",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "लॉग सत्र"
     },
     "fluxXdao": {
       "title": "फ्लक्स XDAO"
@@ -2711,17 +2710,6 @@
             "confirm": "क्या आप वाकई बेंचमार्क को पुनः आरंभ करना चाहते हैं?"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

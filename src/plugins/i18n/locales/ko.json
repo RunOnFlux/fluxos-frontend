@@ -308,8 +308,7 @@
       "manageDaemon": "데몬 관리",
       "manageBenchmark": "벤치마크 관리",
       "manageUsers": "사용자 관리",
-      "loggedSessions": "기록된 세션",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "기록된 세션"
     },
     "fluxXdao": {
       "title": "플럭스 XDAO"
@@ -2711,17 +2710,6 @@
             "confirm": "벤치마크를 다시 시작하시겠습니까?"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

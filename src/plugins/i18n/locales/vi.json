@@ -308,8 +308,7 @@
       "manageDaemon": "Quản lý Daemon",
       "manageBenchmark": "Quản lý điểm chuẩn",
       "manageUsers": "Quản lý người dùng",
-      "loggedSessions": "Phiên đã ghi",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Phiên đã ghi"
     },
     "fluxXdao": {
       "title": "Thông lượng XDAO"
@@ -2711,17 +2710,6 @@
             "confirm": "Bạn có chắc chắn muốn khởi động lại điểm chuẩn không?"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

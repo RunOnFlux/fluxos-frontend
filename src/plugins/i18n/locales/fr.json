@@ -308,8 +308,7 @@
       "manageDaemon": "Gérer le démon",
       "manageBenchmark": "Gérer le benchmark",
       "manageUsers": "Gérer les utilisateurs",
-      "loggedSessions": "Sessions enregistrées",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Sessions enregistrées"
     },
     "fluxXdao": {
       "title": "FluxXDAO"
@@ -2711,17 +2710,6 @@
             "confirm": "Êtes-vous sûr de vouloir redémarrer le test ?"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

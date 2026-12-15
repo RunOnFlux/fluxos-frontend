@@ -308,8 +308,7 @@
       "manageDaemon": "Управление демоном",
       "manageBenchmark": "Управление тестом",
       "manageUsers": "Управление пользователями",
-      "loggedSessions": "Зарегистрированные сеансы",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Зарегистрированные сеансы"
     },
     "fluxXdao": {
       "title": "Флюс XDAO"
@@ -2711,17 +2710,6 @@
             "confirm": "Вы уверены, что хотите перезапустить тест?"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {

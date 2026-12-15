@@ -17,15 +17,6 @@ export default [
         privilege: ['admin', 'fluxteam'],
       },
 
-      // The operator alone: these are their own files on their own hardware,
-      // and the node has never let the flux team read them.
-      {
-        title: 'menu.administration.fluxShare',
-        to: 'administration-flux-share',
-        icon: { icon: 'mdi-download-outline', size: 20 },
-        privilege: ['admin'],
-      },
-
       // {
       //   title: 'menu.administration.dockerEvents',
       //   to: 'administration-docker-events',

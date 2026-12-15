@@ -308,8 +308,7 @@
       "manageDaemon": "Kelola Daemon",
       "manageBenchmark": "Kelola Tolok Ukur",
       "manageUsers": "Kelola Pengguna",
-      "loggedSessions": "Sesi yang Dicatat",
-      "fluxShare": "FluxShare"
+      "loggedSessions": "Sesi yang Dicatat"
     },
     "fluxXdao": {
       "title": "Flux XDAO"
@@ -2711,17 +2710,6 @@
             "confirm": "Apakah Anda yakin ingin memulai ulang benchmark?"
           }
         }
-      },
-      "fluxShare": {
-        "title": "FluxShare",
-        "readOnlyNotice": "Files previously stored on this node. Download only — uploading and sharing have been removed.",
-        "root": "FluxShare",
-        "name": "Name",
-        "size": "Size",
-        "modified": "Modified",
-        "download": "Download",
-        "empty": "There are no files stored on this node.",
-        "loadFailed": "Could not read the FluxShare directory"
       }
     },
     "apps": {
