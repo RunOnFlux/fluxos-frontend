@@ -110,6 +110,7 @@
           <VIcon>mdi-redo</VIcon>
         </VBtn>
         <VBtn
+          v-if="folderRules.uploads"
           icon
           class="mr-1"
           @click="uploadFilesDialog = true"
@@ -117,6 +118,7 @@
           <VIcon>mdi-cloud-upload</VIcon>
         </VBtn>
         <VBtn
+          v-if="folderRules.makes"
           icon
           @click="createDirectoryDialogVisible = true"
         >
@@ -240,7 +242,7 @@
               </VTooltip>
 
               <!-- Rename -->
-              <VTooltip :text="t('core.volumeBrowser.rename')" location="top">
+              <VTooltip v-if="folderRules.changes" :text="t('core.volumeBrowser.rename')" location="top">
                 <template #activator="{ props }">
                   <VBtn
                     v-bind="props"
@@ -274,7 +276,7 @@
               </VTooltip>
 
               <!-- Delete -->
-              <VTooltip :text="t('core.volumeBrowser.delete')" location="top">
+              <VTooltip v-if="folderRules.changes" :text="t('core.volumeBrowser.delete')" location="top">
                 <template #activator="{ props }">
                   <VBtn
                     v-bind="props"
@@ -547,6 +549,17 @@ const monacoReady = ref(false)
 const loadingFolder = ref(false)
 const folderView = ref([])
 const currentFolder = ref('')
+
+// What the browser offers in the open folder. The top of a volume holds one entry for each
+// of the app's mounts beside the node's own folders, and its file-mounts folder one file for
+// each file mount. The entries of both are the node's: nothing is made, renamed or removed
+// there. A file mount's file is replaced by an upload of its name.
+const folderRules = computed(() => {
+  const top = currentFolder.value === ''
+  const fileMounts = currentFolder.value === 'file-mounts'
+
+  return { makes: !top && !fileMounts, uploads: !top, changes: !top && !fileMounts }
+})
 const uploadFilesDialog = ref(false)
 const filterFolder = ref('')
 const createDirectoryDialogVisible = ref(false)
