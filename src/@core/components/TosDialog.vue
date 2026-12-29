@@ -117,7 +117,7 @@ const loadTOS = async () => {
     tosContent.value = html
   } catch (error) {
     console.error('[TOS] Failed to load TOS:', error)
-    tosContent.value = `<p>Failed to load Terms of Service. Please visit <a href="https://cdn.runonflux.io/Flux_Terms_of_Service.pdf" target="_blank">https://cdn.runonflux.io/Flux_Terms_of_Service.pdf</a></p>`
+    tosContent.value = `<p>Failed to load Terms of Service. Please visit <a href="https://cloud.runonflux.com/legal/terms" target="_blank">https://cloud.runonflux.com/legal/terms</a></p>`
   } finally {
     isLoading.value = false
   }
