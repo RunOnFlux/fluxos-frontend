@@ -691,8 +691,8 @@ const props = defineProps({
 // Declare emitted events
 const emit = defineEmits(['loginSuccess'])
 
-const tosLink = "https://cdn.runonflux.io/Flux_Terms_of_Service.pdf"
-const privacyLink = "https://runonflux.io/privacyPolicy"
+const tosLink = "https://cloud.runonflux.com/legal/terms"
+const privacyLink = "https://cloud.runonflux.com/legal/privacy"
 
 const { t } = useI18n()
 const fluxStore = useFluxStore()

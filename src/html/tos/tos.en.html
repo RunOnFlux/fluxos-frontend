@@ -1,651 +1,354 @@
-<style type="text/css">
- * { margin:0; padding:0; text-indent:0; }
- .h1 { -webkit-text-fill-color: unset;background: unset;color: black!important; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- .p { color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 12pt; margin:0pt; }
- .s2 { color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 11pt; }
- .a { color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: normal; text-decoration: none; font-size: 12pt; }
- .li { color: black; display: block;font-family:"Times New Roman", serif; }
- #l1 {padding-left: 0pt;counter-reset: c1 1; }
- #l1> li>*:first-child:before {counter-increment: c1; content: counter(c1, decimal)". "; color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- #l1> li:first-child>*:first-child:before {counter-increment: c1 0;  }
- #l2 {padding-left: 0pt;counter-reset: c2 1; }
- #l2> li>*:first-child:before {counter-increment: c2; content: "("counter(c2, lower-latin)") "; color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- #l2> li:first-child>*:first-child:before {counter-increment: c2 0;  }
- #l3 {padding-left: 0pt;counter-reset: c2 1; }
- #l3> li>*:first-child:before {counter-increment: c2; content: "("counter(c2, lower-latin)") "; color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- #l3> li:first-child>*:first-child:before {counter-increment: c2 0;  }
- #l4 {padding-left: 0pt;counter-reset: c2 1; }
- #l4> li>*:first-child:before {counter-increment: c2; content: "("counter(c2, lower-latin)") "; color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- #l4> li:first-child>*:first-child:before {counter-increment: c2 0;  }
- #l5 {padding-left: 0pt;counter-reset: c2 1; }
- #l5> li>*:first-child:before {counter-increment: c2; content: "("counter(c2, lower-latin)") "; color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- #l5> li:first-child>*:first-child:before {counter-increment: c2 0;  }
- #l6 {padding-left: 0pt;counter-reset: c2 1; }
- #l6> li>*:first-child:before {counter-increment: c2; content: "("counter(c2, lower-latin)") "; color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- #l6> li:first-child>*:first-child:before {counter-increment: c2 0;  }
- #l7 {padding-left: 0pt;counter-reset: c2 1; }
- #l7> li>*:first-child:before {counter-increment: c2; content: "("counter(c2, lower-latin)") "; color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- #l7> li:first-child>*:first-child:before {counter-increment: c2 0;  }
- #l8 {padding-left: 0pt;counter-reset: c2 1; }
- #l8> li>*:first-child:before {counter-increment: c2; content: "("counter(c2, lower-latin)") "; color: black; font-family:"Times New Roman", serif; font-style: normal; font-weight: bold; text-decoration: none; font-size: 12pt; }
- #l8> li:first-child>*:first-child:before {counter-increment: c2 0;  }
- </style>
-
-<h1 class="h1" style="text-align: center;font-size: 14pt;">Last Updated: April 10, 2025</h1>
-<p class="p" style="text-indent: 0pt;text-align: left;">
-    <br>
-</p>
-<p class="p" style="text-indent: 0pt;text-align: justify;">Please read these Terms of Service (the “
-    <i>
-        <b>Terms</b>
-    </i>”) carefully because they govern your use of the website located at runonflux.io (the “
-    <i>
-        <b>Site</b>
-    </i>”). The Site is made available by InFlux Technologies, Limited (the “
-    <i>
-        <b>Company</b>
-    </i>”, “
-    <i>
-        <b>we</b>
-    </i>”, “
-    <i>
-        <b>us</b>
-    </i>” or “
-    <i>
-        <b>our</b>
-    </i>”) to enable users to deploy, monitor, use and access decentralized applications and the services, content, features, products,
-    smart contracts or other functionalities provided therein (collectively, “
-    <i>
-        <b>dApps</b>
-    </i>”). To make these Terms easier to read, the Site and our services are collectively called the “
-    <i>
-        <b>Interface</b>
-    </i>.”
-</p>
-<p class="p" style="text-indent: 0pt;text-align: left;">
-    <br>
-</p>
-<h1 class="h1" style="text-indent: 0pt;text-align: justify;">NOTICE ON PROHIBITED USE – RESTRICTED PERSONS:
-    <span class="p">THE COMPANY INTERFACE AND ANY RELATED SERVICES ARE NOT OFFERED TO AND MAY NOT BE USED BY:</span>
-</h1>
-<p class="p" style="text-indent: 0pt;text-align: left;">
-    <br>
-</p>
-<p class="p" style="text-indent: 0pt;text-align: justify;">PERSONS OR ENTITIES WHO RESIDE IN, ARE CITIZENS OF, ARE LOCATED IN,
-    ARE INCORPORATED IN, OR HAVE A REGISTERED OFFICE IN ANY RESTRICTED TERRITORY, AS  DEFINED  BELOW  (EACH  SUCH  PERSON  OR  ENTITY
-    FROM  A RESTRICTED TERRITORY, A “
-    <i>
-        <b>RESTRICTED PERSON</b>
-    </i>”).
-</p>
-<p class="p" style="text-indent: 0pt;text-align: left;">
-    <br>
-</p>
-<p class="p" style="text-indent: 0pt;text-align: justify;">WE DO NOT MAKE EXCEPTIONS. THEREFORE, IF YOU ARE A RESTRICTED PERSON, THEN DO NOT ATTEMPT TO USE THE COMPANY INTERFACE OR ANY RELATED SERVICES. USE OF A VIRTUAL PRIVATE NETWORK (“
-    <i>
-        <b>VPN</b>
-    </i>”) OR ANY OTHER SIMILAR MEANS INTENDED TO CIRCUMVENT THE RESTRICTIONS SET FORTH HEREIN IS PROHIBITED.
-</p>
-<p class="p" style="text-indent: 0pt;text-align: left;">
-    <br>
-</p>
-<h1 class="h1" style="text-indent: 0pt;text-align: justify;">WHEN YOU AGREE TO THESE TERMS, YOU ARE AGREEING (WITH LIMITED EXCEPTION) TO RESOLVE ANY DISPUTE BETWEEN YOU AND THE COMPANY THROUGH BINDING, INDIVIDUAL ARBITRATION RATHER THAN IN COURT. PLEASE REVIEW CAREFULLY SECTION 16 (DISPUTE RESOLUTION) BELOW FOR DETAILS REGARDING  ARBITRATION.  HOWEVER,  IF  YOU  ARE  A  RESIDENT  OF  A JURISDICTION WHERE APPLICABLE LAW PROHIBITS ARBITRATION OF DISPUTES, THE AGREEMENT TO ARBITRATE IN SECTION 16 WILL NOT APPLY TO YOU BUT THE PROVISIONS OF SECTION 15 (GOVERNING LAW AND FORUM CHOICE) WILL APPLY INSTEAD.</h1>
-<p class="p" style="text-indent: 0pt;text-align: left;">
-    <br>
-</p>
-<ol id="l1">
-    <li class="li" data-list-text="1.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Agreement to Terms.</b>
-            By using our Interface, you agree to be bound by these Terms. If you don’t agree to be bound by these Terms, then you must not use the Interface or access the Site. If you are accessing or using the Interface on behalf of a company (such as your employer) or other legal entity, you represent and warrant that you have the authority to bind that entity to these Terms. In that case, “you” and “your” will also refer to that entity. Notwithstanding the foregoing, the laws of some jurisdictions may limit or not permit certain provisions of this agreement, such as indemnification, the exclusion of certain warranties or the limitation of liability. In such a case, such provisions will apply only to the maximum extent permitted by the laws of such jurisdictions. Also, you may have additional legal rights in your jurisdiction, and nothing in these terms will prejudice such rights that you may have as a consumer of the Interface under such applicable law.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="2.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Changes to these Terms or the Interface.</b> The Interface may need to be updated, for example, for bug fixes, enhanced functions, missing plug-ins and new versions (collectively, “
-            <i>
-                <b>Updates</b>
-            </i>”). Such Updates may be necessary in order for you to use the Interface or to access or use the Interface and supported dApps. By agreeing to these Terms and using the Interface, you agree to receive such Updates automatically. We may update the Interface and these Terms from time to time in our sole discretion. If we do, we’ll let you know by posting the updated Terms on the Site and/or may also send other communications. It’s important that you review these Terms whenever we update them or you use the Interface. If you continue to use the Interface after we have posted updated Terms, it means that you accept and agree to the changes. If you don’t agree to be bound by the changes, you may not use the Interface anymore. Because our Interface is evolving over time, we may change or discontinue all or any part of the Interface, at any time and without notice, at our sole discretion.</p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="3.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Who May Use the Interface?</b> You may use the Interface only if you are at least 18 years of age (or such other minimum age at which you can provide consent to data processing under the laws of your territory), are capable of forming a binding contract with the Company and not otherwise barred from using the Interface under applicable law. In order to protect the integrity of the Interface, we reserve the right, at any time, in our sole discretion, to block access to the Interface from certain IP addresses and unique device identifiers. For the purposes of these Terms, “
-            <i>
-                <b>Restricted Territory</b>
-            </i>” means the Crimea region of Ukraine, Cuba, Donetsk People’s Republic (DNR) of Ukraine, Iran, Luhansk People’s Republic (LNR) of Ukraine, North Korea, Syria, or any other country to which the United States embargoes goods or imposes similar sanctions.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="4.">
-        <h1 class="h1">About the Interface.</h1>
-        <ol id="l2" style="list-style-type: lower-alpha;">
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Interface</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    The Site provides an interface by which users may deploy and monitor dApps, and provides information about the Company’s ecosystem and various interfaces and integrations to the Interface. All information provided in connection with your access and use of the Interface is for informational purposes only. You should not take, or refrain from taking, any action based on any information contained on the Site or any other information that we make available at any time, including blog posts, data, articles, links to third-party content, social media content, news feeds, tutorials, Tweets, and videos. Before you make any financial, legal, technical, or other decisions involving the Interface, you should seek independent professional advice from a licensed and qualified individual in the area for which such advice would be appropriate. The software underlying blockchain networks on which the Interface is deployed is open source, which means that anyone can use, utilize, and build on top of it. By using the Interface, you acknowledge and agree (i) that we are not responsible for the operation of the blockchain-based software and networks underlying the Interface, (ii) that there exists no guarantee of the functionality, security, or availability of that software and networks, and (iii) that the underlying blockchain-based networks are subject to sudden changes in operating rules, such as those commonly referred to as “forks”.<br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: left;">Our Relationship</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">You acknowledge and agree that the Company is an online interface provider and not a broker-dealer. The Company does not direct or control the day-to-day activities of the users accessing the Site. Neither we nor any affiliated entity is a party to any transaction on the blockchain networks underlying the Interface; we do not have possession, custody or control over any cryptoassets appearing on the Interface; and we do not have possession, custody, or control over any user’s funds or cryptoassets. Further, we do not store, send, or receive any funds or cryptoassets. You understand that when you interact with any
-                smart contracts on the Interface, you retain control over your cryptoassets at all times. The private key associated with the wallet address from which you transfer cryptoassets or the private key associated is the only private key that can control the cryptoassets you transfer into the smart contracts. You alone are responsible for securing your private keys. We do not have
-                access to your private keys. Due to the non-custodial and decentralized nature of the technology, we are not intermediaries, agents, advisors, or custodians, and we do not have a fiduciary relationship or obligation to you regarding any other decisions or activities that you affect when using our Interface. You acknowledge that we, for the avoidance of doubt, do not have any information regarding any users, users’ identities, or services beyond what is available or obtainable publicly via the blockchain. We are not responsible for any activities you engage in when using the Interface, and you should understand the risks associated with cryptoassets, blockchain technology generally, and the Interface.
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Digital Asset Wallet Integration.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    In order to access the Interface, you must first connect a supported third-party validated digital asset wallet. More information on the types of digital asset wallets supported by the Interface is available at <a href="https://runonflux.io/login.html" target="_blank">runonflux.io/login.html</a>.<br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">dApp Fees.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    You are responsible for any access or data fees incurred from third parties (such as your internet provider or the applicable dApp developer) in connection with your use and viewing of the Interface and any content therein. Through your use of dApps, you may be conducting transactions on the blockchain, and there may be associated blockchain fees. All transactions using blockchains require the payment of fees paid on every transaction that occurs on the selected blockchain network. All payments made through the Interface are final. Please note that returns, replacements or refunds are not permitted.<br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Disputes Between Developers and End Users.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    The Company is not a party to any relationship between end users of dApps and any developer that is using the Interface to create or deploy dApps ("
-                    <i>
-                        <b>Developer</b>
-                    </i>"). In the event that you have a dispute with any user of the Site, you agree to address such dispute directly with such user. If permitted in your jurisdiction, you release the Company (and the Company's officers, directors, agents, investors, subsidiaries, and employees) (collectively "
-                    <i>
-                        <b>Releasees</b>
-                    </i>") from, and covenant not to sue Releasees for any and all claims, demands, or damages (actual or consequential) of any kind and nature, known and unknown, suspected and unsuspected, disclosed and undisclosed, arising out of or in any way connected with such dispute.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Regulatory and Compliance Suspensions or Terminations.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    We may suspend or terminate your access to the Interface at any time as required by applicable law, any governmental authority, or if we in our sole and reasonable discretion determine you are violating these Terms or the terms of any Developer. Such suspension or termination shall not be a breach of these Terms by the Company. In accordance with its anti-money laundering, anti-terrorism, anti-fraud, and other compliance policies and practices, we may impose reasonable limitations and controls on the ability of you or any beneficiary to utilize the Interface.                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-        </ol>
-    </li>
-    <li class="li" data-list-text="5.">
-        <h1 class="h1">Content.</h1>
-        <ol id="l3" style="list-style-type: lower-alpha;">
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Links to Third Party Websites or Resources.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    The Interface may allow you to access dApps, content, websites or other resources provided by our affiliates or third parties. dApps are made available to you under the terms of the applicable Developer, and we are not responsible for the content, products or services on or available from those dApps, websites or other resources. Please review the applicable terms prior to using or accessing dApps. By using any dApps, you acknowledge that (i) you have read and agree to the terms that apply to such dApps and (ii) you may be exposed to the risks inherent in such dApps. Such risks include, without limitation, delays in or inability to access funds or cryptographic tokens held by such parties or loss of funds of cryptographic tokens. You acknowledge sole responsibility for and assume all risk arising from your use of any dApps, content or resources.</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Posting Content.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                The Interface may allow you to store or share content such as text (in posts or communications with others), files, documents, graphics, images, music, software, audio and video. Anything, other than Feedback (defined below), that you post or otherwise make available through the Interface is referred to as “
-                    <i>
-                        <b>User Content</b>
-                    </i>”. The Company does not claim any ownership rights in any User Content and nothing in these Terms will be deemed to restrict any rights that you may have to your User Content.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Permissions to Your User Content.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                By making any User Content available through the Interface you hereby grant to the Company a non-exclusive, transferable, worldwide, royalty-free license, with the right to sublicense, use, copy, distribute, publicly display, and publicly perform your User Content in connection with operating, marketing and providing the Interface.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Your Responsibility for User Content.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    You are solely responsible for all your User Content. You represent and warrant that you have (and will have) all rights that are necessary to grant us the license rights in your User Content under these Terms. You represent and warrant that neither your User Content, nor your use and provision of your User Content to be made available through the Interface, nor any use of your User Content by the Company on or through the Interface will infringe, misappropriate or violate a third party’s intellectual property rights, or rights of publicity or privacy, or result in the violation of any applicable law or regulation.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Removal of User Content.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    You can remove your User Content by specifically deleting it. You should know that in certain instances, some of your User Content may not be completely removed and copies of your User Content may continue to exist on the Interface. To the maximum extent permitted by law, we are not responsible or liable for the removal or deletion of (or the failure to remove or delete) any of your User Content.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">The Company’s Intellectual Property.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    We may make available through the Interface content that is subject to intellectual property rights. We retain all rights to that content.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Feedback.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    We appreciate feedback, comments, ideas, proposals and suggestions for improvements to the Interface (“
-                    <i>
-                        <b>Feedback</b>
-                    </i>”). If you choose to submit Feedback, you agree that we are free to use it (and permit others to use it) without any restriction or compensation to you.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-        </ol>
-    </li>
-    <li class="li" data-list-text="6.">
-        <h1 class="h1">General Prohibitions and the Company’s Enforcement Rights.</h1>
-        You agree not to do any of the following:
-        <ol id="l4" style="list-style-type: lower-alpha;">
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Post, upload, publish, submit or transmit any content, including in the form of or via a dApp, that: (i) infringes, misappropriates or violates a third party’s patent, copyright, trademark, trade secret, moral rights or other intellectual property rights, or rights of publicity or privacy; (ii) violates, or encourages any conduct that would violate, any applicable law or regulation or would give rise to civil liability; (iii) is fraudulent, false, misleading or deceptive; (iv) is defamatory, obscene, pornographic, vulgar or offensive; (v) promotes discrimination, bigotry, racism, hatred, harassment or harm against any individual or group; (vi) is violent or threatening or promotes violence or actions that are threatening to any person or entity; or (vii) promotes illegal or harmful activities or substances;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Use, display, mirror or frame the Interface or any individual element within the Interface, the Company’s name, any Company trademark, logo or other proprietary information, or the layout and design of any page or form contained on a page, without the Company’s express written consent;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Access, tamper with, or use non-public areas of the Interface, the Company’s computer systems, or the technical delivery systems of the Company’s providers;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Attempt to probe, scan or test the vulnerability of any Company system or network or breach any security or authentication measures;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Avoid, bypass, remove, deactivate, impair, descramble or otherwise circumvent any technological measure implemented by the Company or any of the Company’s providers or any other third party (including another user) to protect the Interface;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Attempt to access or search the Interface or download content from the Interface using any engine, software, tool, agent, device or mechanism (including spiders, robots, crawlers, data mining tools or the like) other than the software and/or search agents provided by the Company or other generally available third-party web browsers;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Send any unsolicited or unauthorized advertising, promotional materials, email, junk mail, spam, chain letters or other form of solicitation;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Use any meta tags or other hidden text or metadata utilizing Company trademark, logo URL or product name without the Company’s express written consent;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Use the Interface, or any portion thereof, in any manner not permitted by these Terms;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Forge any TCP/IP packet header or any part of the header information in any email or newsgroup posting, or in any way use the Interface to send altered, deceptive or false source-identifying information;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Attempt to decipher, decompile, disassemble or reverse engineer any of the software used to provide the Interface;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Interfere with, or attempt to interfere with, the access of any user, host or network, including,  without  limitation,  sending  a  virus,  overloading,  flooding,  spamming, or mail-bombing the Interface;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Collect or store any personally identifiable information from the Interface from other users of the Interface without their express permission;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Impersonate or misrepresent your affiliation with any person or entity;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Violate any applicable law, rule, or regulation concerning the integrity of trading markets, including (but not limited to) the manipulative tactics commonly known as spoofing and wash trading;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Violate any applicable law or regulation; or</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Encourage or enable any other individual to do any of the foregoing;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;"><b>Mining Applications:</b> You may not deploy or operate cryptocurrency mining applications, including those that mine using bandwidth or any similar resource-intensive process;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;"><b>Private Network Scanning:</b> Applications that perform network scans or any form of enumeration over the Flux private network are strictly prohibited;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;"><b>Application Monitoring:</b> The Flux Team reserves the right to monitor and access all applications deployed on the network in order to ensure security, performance, and compliance with these Terms;</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;"><b>Post-Deployment Modifications:</b> The Flux Team may update specifications or configurations of applications deployed via the marketplace after deployment if a critical issue, vulnerability, or necessary update is identified; or</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;"><b>Bandwidth Throttling:</b> Applications that continuously utilize excessive bandwidth may be subject to rate-limiting to ensure stable network access and performance for all users.</p>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    The Company is not obligated to monitor access to or use of the Interface or to review or edit any content. However, we have the right to do so for the purpose of operating the Interface, to ensure compliance with these Terms and to comply with applicable law or other legal requirements. We reserve the right, but are not obligated, to remove or disable access to any content, including any User Content or dApps, at any time and without notice, including, but not limited to, if a service or content is discontinued or if we, at our sole discretion, consider it objectionable or in violation of these Terms. If we have a reasonable belief that you have created multiple accounts or have associated the same digital asset wallet to multiple accounts, we reserve the right to disable your access to the Interface. If you believe we have erroneously disabled your access, you may contact us at <a href="mailto:info@runonflux.io" class="a" target="_blank">info@runonflux.io</a>. We have the right to investigate violations of these Terms or conduct that affects the Interface. We may also consult and cooperate with law enforcement authorities to prosecute users who violate the law.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-        </ol>
-    </li>
-    <li class="li" data-list-text="7.">
-        <h1 class="h1">Developer Terms.</h1>
-        If you are a Developer, you agree to the additional terms:
-        <ol id="l5" style="list-style-type: lower-alpha;">
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">dApp Content.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    As between the Company and Developer, Developer shall continue to exclusively own all right, title and interest, or have the licensed rights, in and to the dApp and all intellectual property rights in the foregoing (collectively, the “
-                    <i>
-                        <b>dApp Content</b>
-                    </i>”). Notwithstanding the foregoing, Developer grants to the Company a perpetual, irrevocable, worldwide, non-exclusive, royalty-free, fully paid-up license, with the right to sublicense through multiple tiers, to use dApp Content for the purpose of performing the Company’s obligations under these Terms, including hosting the dApp Content and marketing or promoting the Interface.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li" data-list-text="(b)">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Developer Obligations.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                Developer is responsible for obtaining all rights to the dApp Content in connection with the use thereof by the Company and users of the Interface as contemplated in these Terms, including but not limited to: (i) clearing and obtaining any rights in connection with the dApp Content; (ii) acquiring any services or materials needed in connection with dApp Content and benefits offered to users of the Interface; and (iii) the costs and compliance for the benefits. Developer will provide the Company all dApp Content in accordance with any specifications as may be mutually agreed upon between Developer and the Company in writing.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li" data-list-text="(c)">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Developer Warranties.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                Developer represents and warrants that (i) Developer has the full right, power and authority to grant the rights granted or agreed to be granted hereunder, including but not limited to, fully cleared permissions, consents, rights and licenses to the dApp Content in these Terms; (ii) the deployment and sharing of the dApp Content, as contemplated by these Terms, comply with all, and do not and will not violate any, applicable law, statute, rule, or regulation, will perform in accordance with the intended specifications and without material error, and will be delivered free and clear of any claims, liens or rights of third parties; (iii) the dApp Content and the Company’s use thereof in accordance with these Terms does not and will not infringe any intellectual property rights of any third party or any right of privacy or publicity, or contain any libelous, defamatory, obscene or unlawful material, or otherwise violate or infringe any other right of any third party; (iv) Developer will fulfill its obligations under any terms with a user of the Interface, as applicable; (v) any advertising or promotion of the dApp Content by Developer or on Developer’s behalf will not constitute false, deceptive or unfair advertising or disparagement under any applicable laws and will not suggest a likely increase in value of any asset offered through the dApp; and (vi) Developer will not use the proceeds retained from the operation of the dApp for capital raising purposes.
-                </p>
-            </li>
-        </ol>
-    </li>
-    <li class="li" data-list-text="8.">
-        <p class="p" style="padding-top: 3pt;text-indent: 0pt;text-align: justify;">
-            <b>Taxes.</b>
-            You are solely responsible for all costs incurred by you in using the Interface and determining, collecting, reporting and paying all applicable Taxes. As used herein, “
-            <i>
-                <b>Taxes</b>
-            </i>” means the taxes, duties, levies, tariffs, and other governmental charges that you may be required by law to collect and remit to governmental agencies, and other similar municipal, state, federal and national indirect or other withholding and personal or corporate income taxes. We reserve the right to report any activity occurring using the Interface to relevant tax authorities as required under applicable law. You are solely responsible for maintaining all relevant Tax records and complying with any reporting requirements you may have as related to the Interface. You are further solely responsible for independently maintaining the accuracy of any record submitted to any tax authority including any information derived from the Interface.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="9.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>No Fiduciary Duties.</b>
-            The Interface is not intended to, and does not, create or impose any fiduciary duties on the Company. To the fullest extent permitted by law, any user of the Interface acknowledges and agrees that the Company owes no fiduciary duties or liabilities to it or any other party, and that to the extent any such duties or liabilities may exist at law or in equity, those duties and liabilities are hereby irrevocably disclaimed, waived, and eliminated. Any user of the Interface further agrees that the only duties and obligations that the Company may owe are those set out expressly herein.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="10.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Copyright Policy.</b>
-            The Company respects copyright law and expects its users to do the same. It is the Company’s policy to terminate access in appropriate circumstances for account holders who repeatedly infringe or are believed to be repeatedly infringing the rights of copyright holders.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="11.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Termination.</b>
-            We may suspend or terminate your access to and use of the Interface, including suspending access to your account, at our sole discretion, at any time and without notice to you. You may cancel your access at any time by sending us an email at
-            <a href="mailto:info@runonflux.io" class="a" target="_blank">info@runonflux.io</a>. Upon any termination, discontinuation or cancellation of the Interface or your access to the Interface, the following Sections, and such other provisions that by their nature are intended to survive, will survive: 4(e), 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 and 17.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="12.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Warranty  Disclaimers.</b>
-            THE  SERVICES  ARE  PROVIDED  “AS  IS,” WITHOUT WARRANTY OF ANY KIND. WITHOUT LIMITING THE FOREGOING, WE EXPLICITLY DISCLAIM  ANY  IMPLIED  WARRANTIES  OF  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT AND NON-INFRINGEMENT, AND ANY WARRANTIES ARISING OUT OF COURSE OF DEALING OR USAGE OF TRADE. WE MAKE NO WARRANTY THAT THE INTERFACE WILL MEET YOUR REQUIREMENTS OR BE AVAILABLE ON AN UNINTERRUPTED, SECURE, OR ERROR-FREE BASIS. WE MAKE NO WARRANTY REGARDING THE QUALITY, ACCURACY, TIMELINESS, TRUTHFULNESS, COMPLETENESS OR RELIABILITY OF ANY INFORMATION OR CONTENT ON THE INTERFACE.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-        <p class="p" style="text-indent: 36pt;text-align: justify;">THE COMPANY WILL NOT BE RESPONSIBLE OR LIABLE TO YOU FOR ANY LOSS AND TAKES NO RESPONSIBILITY FOR, AND WILL NOT BE LIABLE TO YOU FOR, ANY USE OF THE SERVICES, INCLUDING BUT NOT LIMITED TO ANY LOSSES, DAMAGES OR CLAIMS  ARISING  FROM:  (I)  USER  ERROR  SUCH  AS  FORGOTTEN  PASSWORDS, INCORRECTLY CONSTRUCTED TRANSACTIONS, OR MISTYPED WALLET ADDRESSES;  (II) SERVER FAILURE OR DATA LOSS; (III) CRYPTOCURRENCY WALLETS OR CORRUPT FILES;  (IV)  UNAUTHORIZED  ACCESS TO SERVICES; OR (V) ANY THIRD PARTY ACTIVITIES, INCLUDING WITHOUT LIMITATION THE USE OF VIRUSES, PHISHING, BRUTEFORCING OR OTHER MEANS OF ATTACK AGAINST ANY BLOCKCHAIN NETWORK UNDERLYING THE SERVICES.</p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-        <p class="p" style="text-indent: 36pt;text-align: justify;">By accessing and using the Interface, you represent that you understand the inherent risks associated with using cryptographic and blockchain-based systems, and that you have a working knowledge of the usage and intricacies of cryptoassets and other digital assets such as bitcoin (BTC), ether (ETH), USD Coin (USDC), and other digital tokens such as those following the Ethereum Token Standard (ERC-20). You further understand that the markets for these cryptoassets are highly volatile due to factors including (but not limited to) adoption, speculation, technology, security, and regulation. You acknowledge that the cost and speed of transacting with cryptographic and blockchain-based systems are variable and may increase at any time. You further acknowledge the risk that your cryptoassets may lose some or all of their value while they are supplied to or from the Interface. You further acknowledge that we are not responsible for any of these variables or risks and cannot be held liable for any resulting losses that you experience while accessing Interface. Accordingly, you understand and agree to assume full responsibility for all of the risks of accessing, using and interacting with the Interface.</p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="13.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Indemnity.</b>
-            You will indemnify and hold the Company and its officers, directors, employees and agents harmless from and against any claims, disputes, demands, liabilities, damages, losses, costs and expenses, including, without limitation, reasonable legal and accounting fees arising out of or in any way connected with (a) your access to or use of the Interface, (b) any content, including any User Content or dApps, that you post, deploy or otherwise make available through the Interface, or (c) your violation of these Terms.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="14.">
-        <h1 class="h1">Limitation of Liability.</h1>
-        <ol id="l6" style="list-style-type: lower-alpha;">
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">TO THE MAXIMUM EXTENT PERMITTED BY LAW, NEITHER THE COMPANY NOR  ITS  SERVICE  PROVIDERS  INVOLVED  IN  CREATING,  PRODUCING,  OR DELIVERING THE SERVICES WILL BE LIABLE FOR ANY INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES, OR DAMAGES FOR LOST PROFITS, LOST REVENUES, LOST SAVINGS, LOST BUSINESS OPPORTUNITY, LOSS OF DATA OR GOODWILL, SERVICE INTERRUPTION, COMPUTER DAMAGE OR SYSTEM FAILURE OR THE COST OF SUBSTITUTE SERVICES OF ANY KIND ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR FROM THE USE OF OR INABILITY TO USE  THE  SERVICES,  WHETHER  BASED  ON  WARRANTY,  CONTRACT,  TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT THE COMPANY OR ITS SERVICE PROVIDERS HAVE BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGE, EVEN IF A LIMITED REMEDY SET FORTH HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">TO THE MAXIMUM EXTENT PERMITTED BY THE LAW OF THE APPLICABLE JURISDICTION, IN NO EVENT WILL THE COMPANY’S TOTAL LIABILITY ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR FROM THE USE OF OR INABILITY TO USE THE SERVICES EXCEED, AS APPLICABLE, THE AMOUNTS YOU HAVE PAID OR ARE PAYABLE BY YOU TO THE COMPANY FOR USE OF THE SERVICES OR, IF YOU HAVE NOT HAD ANY PAYMENT OBLIGATIONS TO THE COMPANY, ONE HUNDRED DOLLARS ($100).</p>
-            </li>
-            <li class="li">
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">THE EXCLUSIONS AND LIMITATIONS OF DAMAGES SET FORTH ABOVE ARE FUNDAMENTAL ELEMENTS OF THE BASIS OF THE BARGAIN BETWEEN THE COMPANY AND YOU.</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-        </ol>
-    </li>
-    <li class="li" data-list-text="15.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Governing Law and Forum Choice.</b>
-            These Terms and any action related thereto will be governed by the laws of the State of Delaware, without regard to its conflict of laws provisions. Except as otherwise expressly set forth in Section 16 (Dispute Resolution), the exclusive jurisdiction for all Disputes (defined below) that you and the Company are not required to arbitrate will be the courts located in New Castle County, Delaware, and you and the Company each waive any objection to jurisdiction and venue in such courts.
-        </p>
-        <p class="p" style="text-indent: 0pt;text-align: left;">
-            <br>
-        </p>
-    </li>
-    <li class="li" data-list-text="16.">
-        <h1 class="h1">Dispute Resolution.</h1>
-        <ol id="l7" style="list-style-type: lower-alpha;">
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Mandatory Arbitration of Disputes.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    We each agree that any dispute, claim or controversy arising out of or relating to these Terms or the breach, termination, enforcement, interpretation or validity thereof or the use of the Interface (collectively, “
-                    <i>
-                        <b>Disputes</b>
-                    </i>”) will be resolved
-                    <b>solely by binding, individual arbitration and not in a class, representative or consolidated action or proceeding</b>. You and the Company agree that the law of the State of Delaware governs the interpretation and enforcement of these Terms, and that you and the Company are each waiving the right to a trial by jury or to participate in a class action. This arbitration provision shall survive termination of these Terms.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Exceptions.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    As limited exceptions to Section 16(a) above: (i) we both may seek to resolve a Dispute in small claims court if it qualifies; and (ii) we each retain the right to seek injunctive or other equitable relief from a court to prevent (or enjoin) the infringement or misappropriation of our intellectual property rights.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Conducting Arbitration and Arbitration Rules.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    The arbitration will be conducted by JAMS under its JAMS Comprehensive Arbitration Rules and Procedures (the “
-                    <i>JAMS Rules</i>”) then in effect, except as modified by these Terms. The JAMS Rules are available at https://www.jamsadr.com/.
-                    A party who wishes to start arbitration must submit a written Demand for Arbitration to JAMS and give notice to the other party as specified in the JAMS Rules. JAMS provides a
-                    form Demand for Arbitration at <a href="http://www.jamsadr.com/" target="_blank">https://www.jamsadr.com/.</a>
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Any arbitration hearings will take place New Castle County, Delaware, but will be conducted remotely to the extent permitted by the JAMS Rules. The parties agree that the arbitrator shall have exclusive authority to decide all issues relating to the interpretation, applicability, enforceability and scope of this arbitration agreement.</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Arbitration Costs.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    Payment of all filing, administration and arbitrator fees will be governed by the JAMS Rules, and we won’t seek to recover the administration and arbitrator fees we are responsible for paying, unless the arbitrator finds your Dispute frivolous. If we prevail in arbitration we’ll pay all of our attorneys’ fees and costs and won’t seek to recover them from you. If you prevail in arbitration you will be entitled to an award of attorneys’ fees and expenses to the extent provided under applicable law.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Injunctive and Declaratory Relief.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Except as provided in Section 16(b) above, the arbitrator shall determine all issues of liability on the merits of any claim asserted by either party and may award declaratory or injunctive relief only in favor of the individual party seeking relief and only to the extent necessary to provide relief warranted by that party’s individual claim. To the extent that you or we prevail on a claim and seek public injunctive relief (that is, injunctive relief that has the primary purpose and effect of prohibiting unlawful acts that threaten future injury to the public), the entitlement to and extent of such relief must be litigated in a civil court of competent jurisdiction and not in arbitration. The parties agree that litigation of any issues of public injunctive relief shall be stayed pending the outcome of the merits of any individual claims in arbitration.</p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Class Action Waiver.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    YOU AND THE COMPANY AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING.
-                    Further, if the parties’ Dispute is resolved through arbitration, the arbitrator may not consolidate another person’s claims with your claims, and may not otherwise preside over any form of a representative or class proceeding. If this specific provision is found to be unenforceable, then the entirety of this Dispute Resolution section shall be null and void.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Severability.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    With the exception of any of the provisions in Section 16(f) (Class Action Waiver), if an arbitrator or court of competent jurisdiction decides that any part of these Terms is invalid or unenforceable, the other parts of these Terms will still apply.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-        </ol>
-    </li>
-    <li class="li" data-list-text="17.">
-        <h1 class="h1">General Terms.</h1>
-        <ol id="l8" style="list-style-type: lower-alpha;">
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Reservation of Rights.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    The Company and its licensors exclusively own all right, title and interest in and to the Interface, including all associated intellectual property rights. You acknowledge that the Interface is protected by copyright, trademark, and other laws of the United States and foreign countries. You agree not to remove, alter or obscure any copyright, trademark, service mark or other proprietary rights notices incorporated in or accompanying the Interface.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Entire Agreement.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    These Terms constitute the entire and exclusive understanding and agreement between the Company and you regarding the Interface, and these Terms supersede and replace all prior oral or written understandings or agreements between the Company and you regarding the Interface. If any provision of these Terms is held invalid or unenforceable by an arbitrator or a court of competent jurisdiction, that provision will be enforced to the maximum extent permissible and the other provisions of these Terms will remain in full force and effect. You may not assign or transfer these Terms, by operation of law or otherwise, without the Company’s prior written consent. Any attempt by you to assign or transfer these Terms, without such consent, will be null. The Company may freely assign or transfer these Terms without restriction. Subject to the foregoing, these Terms will bind and inure to the benefit of the parties, their successors and permitted assigns.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Notices.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    Any notices or other communications provided by the Company under these Terms will be given: (i) via email; or (ii) by posting to the Interface. For notices made by email, the date of receipt will be deemed the date on which such notice is transmitted.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-            <li class="li">
-                <h1 class="h1" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">Waiver of Rights.</h1>
-                <p class="p" style="padding-left: 27pt;text-indent: 0pt;text-align: justify;">
-                    The Company’s failure to enforce any right or provision of these Terms will not be considered a waiver of such right or provision. The waiver of any such right or provision will be effective only if in writing and signed by a duly authorized representative of the Company. Except as expressly set forth in these Terms, the exercise by either party of any of its remedies under these Terms will be without prejudice to its other remedies under these Terms or otherwise.
-                </p>
-                <p class="p" style="text-indent: 0pt;text-align: left;">
-                    <br>
-                </p>
-            </li>
-        </ol>
-    </li>
-    <li class="li" data-list-text="18.">
-        <p class="p" style="text-indent: 0pt;text-align: justify;">
-            <b>Contact Information.</b>
-            If you have any questions about these Terms or the Interface, please contact the Company at
-                <a href="mailto:info@runonflux.io" target="_blank">info@runonflux.io.</a>
-        </p>
-    </li>
-</ol>
-
+<style type="text/css">.flux-terms{line-height:1.6}.flux-terms p{margin:0 0 .9em}.flux-terms h1{font-size:1.4em;margin:0 0 .6em}.flux-terms h2{font-size:1.15em;margin:1.4em 0 .5em}.flux-terms ul{margin:0 0 1em;padding-left:1.6em}.flux-terms li{margin-bottom:.4em}.flux-terms a{text-decoration:underline}.flux-terms .note{padding:.7em .9em;border:1px solid currentColor;border-radius:8px;opacity:.9}</style>
+<div class="flux-terms">
+<p class="note">These are the Flux Cloud Terms of Service, version 2026-12-29. They apply to apps on the Flux network however you pay for them. The version in force is always at <a href="https://cloud.runonflux.com/legal/terms" target="_blank" rel="noopener noreferrer">cloud.runonflux.com/legal/terms</a>, and the <a href="https://cloud.runonflux.com/legal/acceptable-use" target="_blank" rel="noopener noreferrer">Acceptable Use Policy</a> is part of them.</p>
+<h1>Flux Cloud Terms of Service</h1>
+<p>Last updated: 29 December 2026 (version 2026-12-29). This version of the terms takes effect on the date shown in the Service.</p>
+<p>PLEASE READ SECTION 15 (DISCLAIMERS, RISKS AND LIMITS ON OUR LIABILITY) AND SECTION 17 (BINDING INDIVIDUAL ARBITRATION, CLASS ACTION WAIVER AND JURY TRIAL WAIVER) CAREFULLY. THEY LIMIT YOUR RIGHTS AND HOW YOU CAN BRING A CLAIM AGAINST US. YOU CAN OPT OUT OF ARBITRATION WITHIN 30 DAYS AS SECTION 17.7 EXPLAINS.</p>
+<h2>Key points</h2>
+<p>This summary helps you find the important parts. The full terms below are what bind you and us.</p>
+<ul>
+<li><strong>No guarantees.</strong> The Service is provided "as is" and "as available". We give no warranty of any kind and no uptime or availability promise (no SLA) unless a feature's own terms state one (section 15.1).</li>
+<li><strong>Data loss can happen at any time.</strong> Machines leave, disks fail, rentals end, providers switch off and software has bugs. When a rental ends, everything on it is deleted. You alone are responsible for keeping backups. We are not liable for lost data (sections 7D, 8.6, 8A and 15.3).</li>
+<li><strong>Independent providers run most machines.</strong> We do not control, monitor or vouch for them, for the Flux network, or for anything that runs on either. Content, software and images on any machine may be malicious, infringing or unlawful, and we are not responsible for any content, whether yours, a provider's or anyone else's (sections 15.4 and 15.5).</li>
+<li><strong>We don't look inside what you run, but we can't promise that nobody can.</strong> Our staff do so only with your permission (section 9.2). Providers and node operators are forbidden to look, but they control the machines and may be technically able to. Treat everything you run, store or send as potentially public. Do not put secrets, other people's personal data or regulated data on the Service unless you accept that risk (sections 8.3 and 15.6). Windows PC machines protect you even less (section 7C).</li>
+<li><strong>Our liability is capped</strong> at the lesser of what you paid us in the 3 months before the claim and USD 100, and we exclude indirect and consequential loss, lost profits, lost data and lost business (sections 15.7 and 15.8). You indemnify us for claims arising from your content and use (section 15.10).</li>
+<li><strong>Disputes go to binding individual arbitration</strong> (JAMS, Delaware), with no class actions and no jury, and claims must be brought within one year. You can opt out of arbitration within 30 days. Consumers in the EU, the UK and other places whose law gives them that right can still use their local courts (sections 16 and 17).</li>
+<li><strong>We act on a written rule, with evidence, and with notice first</strong>, except in the few urgent cases in section 14 of the Acceptable Use Policy. We may also stop serving anyone at our discretion, with notice where we can and a refund of what is unused (section 14.2). Unused paid balance is refunded as section 5.6 says, unless it came from fraud or you owe it to us (sections 10 and 14).</li>
+<li><strong>Flux VPS runs on our own servers, without backups.</strong> Its disk is not redundant and we keep no copy of it, so a single disk failure can lose it. It is billed by the hour, never more than its monthly price in a month, and a stopped VPS is billed in full (section 7D).</li>
+<li>You pay from a prepaid US dollar balance. Rental time is charged about every minute while a rental runs. A cloud instance pays its first hour when you rent it, and a reservation is paid for its whole term in advance (sections 5 to 7B).</li>
+<li>If you use the Service as a team, whatever its members and their API keys do within their roles is the team's act and is charged to its balance (section 4A).</li>
+<li>Unused paid balance can be refunded on request. Promotional credit can't (sections 5.4 and 5.6).</li>
+<li>Prices don't include tax. Where VAT applies to you, it is added when you spend your balance, not when you top up, and the Service shows the price with VAT before you buy (section 5.9).</li>
+<li>Our fee is published: providers receive 80% of the price of rental time and we keep 20% (section 6.3).</li>
+<li>Nothing in these terms limits liability that cannot be limited by law, or your mandatory rights as a consumer where you live (section 15.9 and section 16).</li>
+</ul>
+<h2>1. About these terms</h2>
+<p>1.1 These terms are an agreement between you and InFlux Technologies USA LLC, a Delaware limited liability company (file number 10433683) whose registered address is 8 The Green, Suite B, Dover, Delaware 19901, United States ("InFlux", "we", "us", "our").</p>
+<p>1.2 They apply to everything you use or buy from Flux Cloud: the account and balance, Flux Compute (renting GPU, CPU-only and large-memory machines), Flux VPS (virtual servers on our own servers), serverless endpoints, Flux Drive plans paid from the balance, and Flux Cloud apps, whether you pay for them from your balance (section 12) or from your own wallet (section 12C). It does not matter whether you use the Flux Cloud console at cloud.runonflux.com (and copies of it served by Flux network nodes), our API at api.compute.runonflux.io, or our command-line tools and SDKs (together, the "Service"). These terms replace the earlier Flux Cloud interface terms at <a href="https://cloud.runonflux.com/terms" target="_blank" rel="noopener noreferrer">https://cloud.runonflux.com/terms</a>. Someone who uses the Flux network only with software of their own, without the Service, has no contract with us, but the network's rules still apply to their apps.</p>
+<p>1.3 The agreement between us is made up of these terms, the Acceptable Use Policy, the prices, fees and limits shown in the Service and on <a href="https://cloud.runonflux.com/compute/pricing" target="_blank" rel="noopener noreferrer">https://cloud.runonflux.com/compute/pricing</a> (the "pricing page"), and any notes or extra terms we show you before you use a particular feature (for example the note shown with every Windows PC machine, the minimum charge of a cloud instance, or the cancellation rule of a reservation). The Privacy Notice explains how we handle personal data. If you also make machines available, the Provider Agreement applies to that.</p>
+<p>1.4 If these documents conflict, the extra terms or note for a feature win for that feature, and these terms win over the pricing page. For providing machines, the Provider Agreement wins.</p>
+<p>1.5 You accept these terms when you accept them in the Service, which it asks you to do before your first top-up or rental and again whenever a new version takes effect (section 18). By using the Service you also accept them. If you do not agree, do not use the Service.</p>
+<p>1.6 Not every feature described in these terms is offered at all times or to everyone. We decide which features to offer, to whom and where, and the Service shows what is available to you.</p>
+<p>1.7 Limits. We may set, change or remove limits on what an account, a team, a wallet or the owner of an app may run or use at one time, for example the number of rentals, VPS, apps and instances. We may do so at any time, and a limit may depend on how long you have been a customer, what you have spent and your record. The Service shows the limits that apply to you where it can. A lower limit applies to what you start, update or renew after it is set. What already runs carries on until it ends.</p>
+<p>1.8 Test features. A feature marked beta, preview or test is offered for you to try. It may change, fail, lose data or be withdrawn at any time without notice, and we promise nothing about it. Section 15 applies to it in full.</p>
+<h2>2. Words with a special meaning</h2>
+<p>2.1 In these terms:</p>
+<ul>
+<li>"account" means your Flux Cloud account and the sign-in methods attached to it;</li>
+<li>"team" means the account that owns a balance and everything paid from it: your own personal team, of which you are the only member, or a shared team with the members its owner and admins invite (section 4A). The API calls a team an "organisation";</li>
+<li>"balance" means the prepaid US dollar amount of a team. It is made up of "paid balance" (money added by card, FLUX, stablecoin or another paid method, including the bonus on a FLUX top-up, less what has been spent) and "promotional credit" (credit we gave for free, such as vouchers, referral rewards and goodwill credit);</li>
+<li>"provider" means a person or company that makes machines available through the Service under the Provider Agreement;</li>
+<li>"machine" means a computer listed in the Service, with or without GPUs;</li>
+<li>"rental" means your use of all or part of a machine, from the moment it starts until it ends. A rental can be "stopped" with its disk kept and started again later; a stopped rental has not ended. A rental "ends" when it is finished for good (in the API, when it is destroyed), and its data is then deleted;</li>
+<li>"your content" means the images, code, data, models and other material you or your team's members, keys or callers run, store or send through the Service, and whatever it produces;</li>
+<li>"API key" means a key a member of a team creates to use the Service through the API, the command-line tools or the SDKs;</li>
+<li>"tunnel" means our relay servers, through which people reach rentals on machines that cannot accept direct connections;</li>
+<li>"volume" means a disk of a size you choose on one machine, which your rentals on that machine mount and which keeps its data from one rental to the next (section 8A);</li>
+<li>"interruptible rental" means a rental at a lower price that may be stopped, with its disk kept, when someone rents the same resources at the normal price (section 7.9);</li>
+<li>"endpoint" means a queue of jobs and the rentals ("workers") that the Service starts and stops for you to run them (section 12A);</li>
+<li>"Flux network" means the decentralised network of independently operated FluxOS nodes and the Flux blockchain;</li>
+<li>"Flux Cloud app" means an application registered on the Flux network and run by FluxOS nodes (sections 12 and 12C);</li>
+<li>"network policy" means the signed list of rules published with FluxOS, including the list of apps the network refuses (section 11.3);</li>
+<li>"reservation" means all or part of a machine that you pay for in advance for a fixed term, at a discount, and on which you run rentals during that term (section 7B);</li>
+<li>"cloud instance" means a machine that we rent for you from a cloud supplier when you rent it, and give back when your rental ends (section 7A);</li>
+<li>"Windows PC machine" means a machine that is a provider's Windows computer running our agent in the Windows Subsystem for Linux (section 7C);</li>
+<li>"VPS" means a Flux VPS: a virtual server of the plan or custom size you choose, on one of our own servers (section 7D). A VPS is a rental, and what these terms say about rentals applies to it except where section 7D says otherwise.</li>
+</ul>
+<h2>3. Who can use the Service</h2>
+<p>3.1 You must be at least 18 and able to make a binding contract.</p>
+<p>3.2 You may not use the Service if you are located, ordinarily resident or organised in a country or region listed in section 9 of the Acceptable Use Policy, or if you are on a sanctions list named there or owned or controlled by someone who is.</p>
+<p>3.3 You must give us true information and keep it up to date, including your billing country and, if you use the Service for a business, its name, address and VAT or tax number.</p>
+<p>3.4 We do not ask you to verify your identity to use the Service. We may ask you to at any time, for example when we see signs of fraud or the law requires it. If you don't, we may limit, suspend or close your account.</p>
+<h2>4. Your account and API keys</h2>
+<p>4.1 You sign in with Flux sign-in (e-mail and password, Google or Apple, run on Google Firebase) or by signing a message with a wallet you control (a ZelID, an SSP wallet or an Ethereum-type address). Flux sign-in is shared by other Flux services, so the same sign-in may also give access to your accounts there.</p>
+<p>4.2 Keep your password, wallet keys and API keys secret, and turn on two-factor authentication. You are responsible for everything done with your account and keys, by anyone, until you tell us at security@runonflux.com that they may be compromised. We will never ask for your password, seed phrase or private key.</p>
+<p>4.3 If you use the Service for a company or another organisation, you confirm that you may bind it, and "you" then includes that company or organisation. Section 4A says how teams work.</p>
+<p>4.4 Each API key has scopes (read, deploy, rent, pay, provide), a daily spending limit and an optional expiry date, and can do only what its scopes and limit allow. Anyone who holds a key can use it. Treat keys like passwords, revoke a key you no longer trust and never publish one. We may revoke a key at any time, for example one we find in public, and we will tell you if we do.</p>
+<p>4.5 Keep to one account per person, also if you are a provider who also rents. Don't open more accounts to get around limits, promotions or a suspension, and don't sell, lend or transfer your account.</p>
+<h2>4A. Teams</h2>
+<p>4A.1 Every account works through a team: your own personal team, of which you are the only member, or a shared team, which a person makes in the Service and invites others to. A team has its own balance, API keys, rentals, volumes, endpoints, Flux Cloud apps, machines and earnings, billing details, invoices, limits and settings. They belong to the team, not to the member who made them, and they stay with it when that member leaves. Money can't be moved from one team's balance to another's, with one exception: the owner of a shared team can move paid balance (never promotional credit) from their personal team into it, less what their personal team's own rentals and volumes need.</p>
+<p>4A.2 The person who makes a team is its owner and confirms that they may bind the company or group it stands for (section 4.3). The team is then our customer, and "you" in these terms means the team. Whatever a member does, or an API key that a member made does, within the role the team gave that member is the team's own act: what they use is charged to its balance, and the team is responsible for what they run and for their keeping to these terms and the Acceptable Use Policy.</p>
+<p>4A.3 A team has one owner and may have admins, developers, billing members and viewers. The Service shows exactly what each role may do. In short: the owner and admins manage members, invitations and every member's API keys, accept these terms, the Acceptable Use Policy and the Provider Agreement for the team, and can have its earnings paid out; developers rent, deploy and manage machines; billing members add money and manage billing details, spending limits and webhooks; viewers can only read. Only the owner can hand the team to another member or close it. An API key never does more than the member who made it may do at the moment it is used.</p>
+<p>4A.4 When a new version of these terms takes effect, an owner or admin accepts it for the team. Until one of them does, the actions that need the terms accepted are refused for every member and key, and endpoints start no new workers (section 12A).</p>
+<p>4A.5 Owners and admins invite people by e-mail. An invitation is a link that works once and for 7 days; a team can send 20 a day, and whoever sends one needs a verified e-mail address. The person who accepts joins with the role the invitation names. Invite only people you mean to give that access to: section 4A.2 applies to everything they then do.</p>
+<p>4A.6 Owners, admins and billing members can set spending limits for a day or a calendar month (UTC), for the whole team, for one member or for one API key. A charge that would pass a limit is refused, and a rental that a limit no longer lets us charge is stopped as section 7.6 describes. Limits are a tool for you. They do not reduce what the team owes for what was used within them, and we are not liable if a limit does not stop a charge.</p>
+<p>4A.7 The owner can make another member the owner in the Service, and then becomes an admin. If the owner has left or can't be reached, an admin can ask us to do it for a member who agrees. We decide on what we can verify, at our discretion, and e-mail everyone concerned. A member who has just gained a role that can have earnings paid out can't do so for 24 hours. We are not a party to disputes inside a team about who should control it, and we may wait for the people concerned to agree, or for a court's decision, before we change an owner.</p>
+<p>4A.8 A member can leave, and owners and admins can remove any member but the owner. The API keys that member made stop working at once and the invitations they sent are withdrawn. What they made (rentals, volumes, endpoints, apps) stays with the team, with one exception: a Flux Cloud app that the member registered with their own Flux sign-in or wallet is owned on the Flux network by that member. It stays in the team's list, and the team can keep paying for its renewals or stop, but only that person can change it or hand it to another owner, also after they have left. We show the apps concerned before a member leaves or is removed, ask for confirmation, and then switch their automatic renewal off unless whoever removes the member keeps it on. What ran automatically under that member's limits (the automatic renewal of a Flux Cloud app, section 12.8, and the workers of an endpoint, section 12A.3) stops until another member takes it over.</p>
+<p>4A.9 The owner can close a shared team in the Service. It must first hold no money and no earnings, no rental (running or stopped), no volume, no machine that is rented, no open withdrawal or payment, no payment dispute and no freeze. Closing takes effect at once and can't be undone: the team's records are erased as section 8 of the Privacy Notice describes for a deleted account, and its Flux Cloud apps are released (section 12.11). A person who owns a shared team can't delete their own account until they have handed the team to another member or closed it.</p>
+<p>4A.10 We send a team's notices to the members they concern: money matters to the owner, admins and billing members; rentals and machines to the owner, admins and developers; Flux Cloud apps and volumes to all of those; security and changes to the members and the owner to the owner and admins. A member can switch off a team's mail for themselves, apart from the messages section 19.3 says can't be switched off. A notice sent this way is notice to the team (section 19.1), whether or not every member reads it.</p>
+<p>4A.11 If we freeze or suspend a team, every member sees that and the reason in the Service, unless the law or an investigation requires otherwise. Freezing a person's own account does not by itself freeze the teams that person belongs to, but nobody whose own account is frozen can make or join a team. A person can make at most 3 teams a day and own at most 10, and must not use teams to get around limits, verification, promotions or a suspension (section 4.5). Nobody can rent a machine of a team they belong to.</p>
+<p>4A.12 Every team has an audit log that its members can read: which member or API key did what and when, and what our staff did to its account (shown as "Flux support").</p>
+<h2>5. Your balance</h2>
+<p>5.1 The Service is prepaid. You add US dollars to your balance, and the Service charges it as you use it.</p>
+<p>5.2 You can top up by card through our payment processor Stripe (your bank may ask you to confirm the payment with 3-D Secure), with FLUX, with USDT or USDC on the networks the Service shows, or with a voucher. Limits per top-up and per 30 days depend on your account's level and on how long you have had your account, and the Service shows your current limits. We may refuse or pause any top-up method, or any top-up, at any time.</p>
+<p>5.3 Your account has its own FLUX deposit address. We credit a FLUX payment once it has the number of confirmations shown in the Service, converted into US dollars at our FLUX exchange rate at that moment. We credit USDT and USDC at USD 1.00 per token once the payment is final on its network. The Service tells you exactly how much to send for a stablecoin top-up so that we can match it to your account, and how long that request stays valid. We may pause stablecoin top-ups, and hold payments for review, if a token trades below its peg. We check every payment on the blockchain ourselves and screen sending addresses against sanctions lists; a payment from a listed address is held and your account frozen. If you send a different token or amount, or use the wrong network or address, we may credit what arrives where we can match it to your account, but a payment we cannot match, or do not receive, may be lost, and we are not responsible for it.</p>
+<p>5.4 FLUX top-ups currently come with a bonus of 5%, credited with the top-up as paid balance; stablecoin top-ups get none. A refund of the top-up takes its bonus back first. Promotional credit has no cash value. It cannot be withdrawn, refunded or transferred, it expires as section 5A.1 says, and we may remove it at any time if it was obtained or used in breach of these terms. You can redeem each voucher only once for each team and each person. Promotional credit pays only for Flux Cloud apps (section 12), rental time, tunnel traffic and the storage of stopped rentals and volumes; for those it is used before paid balance, the credit that expires soonest first. It never pays for reservations (section 7B), virtual machines with GPUs, or anything else: those take paid balance only and are refused when the paid balance is short, whatever promotional credit there is.</p>
+<p>5.5 Your balance is a prepayment for the Service. It is not a bank account, deposit, e-money or a store of value, it earns no interest, and it cannot be transferred, except as section 4A.1 allows. Paid balance does not expire while your account is open (section 14.4 covers dormant accounts).</p>
+<p>5.6 Refunds of unused paid balance. You can ask for a refund of your unused paid balance at any time by writing to support@runonflux.io. We refund:</p>
+<ul>
+<li>(a) card top-ups to the card used, through Stripe, where Stripe still allows a refund to it;</li>
+<li>(b) FLUX top-ups in FLUX, and stablecoin top-ups in the same token, to the address that sent them (or to another address once we are satisfied it is yours): the bonus is removed first, and you get the lower of the unused US dollar value converted at our exchange rate on the day of the refund and the same share of the tokens you deposited. We do not deduct the network fee.</li>
+</ul>
+<p>Refunds are made by our staff, are checked and approved like provider payouts, and may take some time. We may ask you to verify your identity first, and we may hold or refuse a refund while your account is frozen or a payment dispute, a fraud check, a sanctions check or an investigation is open. We do not refund money that came from fraud or that you owe us (section 5.7). Promotional credit is not refunded. If you are a consumer in the EU or the UK, section 16 also applies.</p>
+<p>5.7 Chargebacks. If you think a card payment is wrong, contact us before your bank. If you or the cardholder dispute a payment with the bank (a chargeback), or our payment processor warns us of fraud, we may freeze your account, the account of the person who paid and any team that holds the money, and stop your running rentals (section 14.5 says what happens to them). If the payment is reversed, we remove the amount from your balance, which may go below zero, and if it is larger than the paid balance left you also lose your promotional credit. You owe us whatever the reversal leaves unpaid, and we may also recover the dispute fee our payment processor charges us. We may take what you owe from any later top-up or from your earnings as a provider.</p>
+<p>5.8 Apart from section 5.7, you can't spend more than your balance: if it runs out during a rental, section 7.5 applies.</p>
+<p>5.9 Prices do not include VAT, GST or sales tax. Where the law requires us to charge tax, this is how it works:</p>
+<ul>
+<li>(a) A top-up carries no tax. We charge tax when you spend balance you paid for: it is added to each charge at the rate of your country and taken from your balance with that charge.</li>
+<li>(b) Before you start a rental or buy anything else, the Service shows the price with the tax that will be added. A balance that covers a price but not its tax is too low for it (sections 5.8 and 7.5).</li>
+<li>(c) We take your country from the billing country you give us (section 3.3) and compare it with where you use the Service from. If they differ, we ask you to confirm your billing country. We keep both as the evidence of your location that tax law asks for.</li>
+<li>(d) Promotional credit and the bonus on a FLUX top-up carry no tax.</li>
+<li>(e) If you are a business in the EU and we have confirmed your VAT number, we charge no VAT and you account for it yourself under the reverse charge. In the UK the same applies once HMRC confirms your UK VAT number; until we can check UK VAT numbers, and for a business in the Isle of Man, we charge UK VAT to businesses too.</li>
+<li>(f) When we refund a charge, we return the tax on it. Unused paid balance is refunded as it stands (section 5.6), because no tax was charged on it.</li>
+<li>(g) Your monthly statement shows the tax charged, by country and rate. Invoices for top-ups and monthly statements are available in the Service. A statement is not a tax invoice.</li>
+<li>(h) We may start charging tax in further countries or states when their law requires it.</li>
+</ul>
+<p>5.10 Automatic top-ups. You may save a card when you top up by card; a card is saved only when you tick the box that says so. If you then switch automatic top-ups on, you authorise us to charge that card, without you being present, the amount you chose each time your balance falls below the amount you set, or would last fewer days than you set at your current spend, or would not cover the automatic renewals of your Flux Cloud apps and Flux Drive plans due in the next few days, until you switch automatic top-ups off or remove the card. We charge at most once an hour and three times in 24 hours, within your card limits (section 5.2). Each charge is a card top-up: we e-mail you a receipt and issue an invoice. We pause automatic top-ups if your bank asks you to confirm a charge, after three declined charges in a row, or if the person who saved the card leaves your team, and we tell you when we do. You can switch them off or remove the card at any time on the Billing page.</p>
+<p>5.11 Mistakes. If we show a wrong price or exchange rate, or credit a balance, a bonus, a refund or promotional credit by mistake, we may correct it. We may cancel or re-price what was bought at the wrong price and not yet used, and take back what was credited in error, also if your balance then goes below zero. For what you already used, we charge the difference only if the mistake was obvious. We tell you what we corrected.</p>
+<h2>5A. Promotional credit and referrals</h2>
+<p>5A.1 Promotional credit is credit we give for free: a voucher you redeem, a referral reward, or goodwill credit from our staff. The Service shows it apart from your paid balance, with the day each credit expires. Unless we say otherwise when we give it, a credit expires 90 days after it is added. We e-mail you a week before credit expires, and what is left on the expiry day is removed.</p>
+<p>5A.2 If a charge that promotional credit paid is refunded, the credit comes back as promotional credit with the expiry it had. Section 5.4 says what promotional credit can pay for.</p>
+<p>5A.3 We may run a referral programme, and we may switch it on and off and change it at any time. While it is on, a team that has paid for a top-up or has earned on its machines can get a referral code in the Service (its owner, an admin or a billing member asks for it, signed in, not with an API key). A new person can enter one code, once ever, for their own account, within the period the Service shows after signing up and before they have paid for anything. You can't enter the code of your own team or of one you belong to.</p>
+<p>5A.4 A referral qualifies when the new account's paid top-ups (by card, FLUX or stablecoin; not vouchers, bonuses or other credit) made after the code was entered reach the amount the programme sets within the period it sets. Both sides then get the rewards the programme showed when the code was entered, as promotional credit: a fixed amount, or for the referrer a share of what the new account pays from its paid balance for a set number of months, up to a cap. The Service shows the current figures. A referral keeps the terms that applied when its code was entered, also if we later change the programme or switch it off. A referral that does not qualify in time lapses, and nothing is owed for it.</p>
+<p>5A.5 Before a reward is added we check the referral for signs that both sides are the same person or that the programme is being farmed (for example the same network address, browser, card or sending wallet on both sides), and such a referral waits for our staff, who add the reward or refuse it at their discretion. For these checks we keep the network addresses and browser identifiers involved only as keyed hashes, as the Privacy Notice explains.</p>
+<p>5A.6 Top-ups that are disputed or refunded do not count towards qualifying. If a top-up that made a referral qualify is disputed or refunded within 120 days, the referral is reversed: what is left of both sides' reward is removed, and a percentage reward stops. We may also refuse or reverse any reward that was obtained in breach of these terms or the Acceptable Use Policy (section 8.3 there), and switch off a code that is being abused.</p>
+<p>5A.7 Rewards are promotional credit: they have no cash value and can't be paid out (section 5.4). If you share your referral code publicly or recommend us to others, say clearly that you get a reward for it.</p>
+<h2>6. Prices and fees</h2>
+<p>6.1 Rental time is priced per hour, for a whole machine or for the part of a machine you rent, and the price is shown before you start. A machine's price can change at any time for new rentals, but the price of a running rental does not change while it runs.</p>
+<p>6.2 These charges are added to rental time where they apply, and the Service shows them before you start:</p>
+<ul>
+<li>(a) tunnel traffic, per GB, for rentals on machines that connect through our tunnel (the listing says which machines do), except for a VPS, whose traffic is included (section 7D.3);</li>
+<li>(b) storage, per GB-hour, for stopped rentals whose disk is kept and for volumes (section 8A), at the price that applied when the rental or the volume was made;</li>
+<li>(c) any other fee published on the pricing page.</li>
+</ul>
+<p>6.3 We publish our fee. Providers receive 80% of the price of rental time and we keep 20%. Tunnel traffic and storage charges are ours, and so is the whole price of a VPS, which runs on our own servers (section 7D).</p>
+<p>6.4 We may change our prices and fees, or add new ones, at any time by publishing them on the pricing page or in the Service. A change applies only to use that starts after it takes effect.</p>
+<h2>7. How rentals are charged</h2>
+<p>7.1 Charging starts when your rental is running. Nothing is charged while the machine prepares or downloads your image, except for a cloud instance, whose first hour is paid when you rent it (section 7A), and a reservation, which is paid in advance for its whole term (section 7B). A rental on a reservation is charged nothing per hour while the reservation lasts.</p>
+<p>7.2 To start a rental, your balance must cover at least one hour of its price, together with one hour of each rental you already have running, and the storage of your stopped rentals and volumes for the keep period in section 8A.3.</p>
+<p>7.3 We measure the time a rental runs and charge your balance about every minute for the time used since the previous charge, as the exact fraction of the hourly price.</p>
+<p>7.4 You can end a rental at any time, and charging stops when it ends, except that when you end a rental of a cloud instance, you pay each hour the instance has started (section 7A). Every charge appears in your account history with the rental it belongs to. Tell us within 60 days if you think a charge is wrong; after that, the charge is final unless the law says otherwise.</p>
+<p>7.5 If your balance cannot pay for the next charge, the rental keeps running for a short grace period (currently 15 minutes). If you top up during the grace period, the time is charged as usual. If you don't, we charge what your balance still covers, do not charge the rest, and stop the rental with its disk kept where its machine can keep it (section 8A); where the machine can't, the rental ends and its data is deleted. There is no grace period for a cloud instance (section 7A.3), or for the tunnel traffic of a rental on a reservation: if your balance can't pay it, the rental stops. Low-balance e-mails and alerts are a courtesy; we are not liable if one does not reach you.</p>
+<p>7.6 If a charge would pass a spending limit of your team (section 4A.6) or the daily limit of the API key that started the rental, the rental is stopped with its disk kept where its machine can keep it, as section 7.5 describes for an empty balance.</p>
+<p>7.7 If a rental ends without you choosing it, you are not charged for any time after it ends, and:</p>
+<ul>
+<li>(a) if the machine is offline for longer than a set time (currently 10 minutes), we end the rental and do not charge for the offline time; on a Windows PC machine (section 7C) and for a VPS (section 7D.7) the rental is stopped with its disk kept instead;</li>
+<li>(b) if the agent reports that a GPU failed during the rental (for example it disappeared from the system or reported a hardware error), we end the rental and refund the time since the last charge before the failure (as far as the provider's earnings from the rental still cover the provider's share; our staff decide on any rest);</li>
+<li>(c) if the provider ends the rental early with a force-stop, we credit you half of the penalty the provider pays (section 10.7 of the Provider Agreement);</li>
+<li>(d) if we end the rental for maintenance, security or a legal reason and you did not break these terms, you pay only until it ended.</li>
+</ul>
+<p>7.8 The refunds and credits in section 7.7 are your only remedy when a rental fails, stops or ends early, whatever the reason, unless the law gives you more. We do not offer any uptime or availability guarantee.</p>
+<p>7.9 Interruptible rentals. An interruptible rental costs less than the same rental at the normal ("on-demand") price, at the discount the Service shows before you rent (currently 40%; Windows PC machines have their own, section 7C). The price is fixed when the rental is made. In exchange, the rental may be interrupted at any time, however short a time it has run, when someone rents or starts a rental at the on-demand price that needs the resources it holds. Your containers then get a stop signal and a short time to finish (currently 30 seconds), after which the rental is stopped with its disk and its volumes kept. Rental time is charged up to the interruption, without the grace period of section 7.5, and storage from then (section 8A). We e-mail you and send a webhook event if you subscribed to it. An interrupted rental is not started again automatically unless you turn on "start when there is room" for it: we then try to start it for you, as if you had started it yourself, but a rental with secret values of your own can't use this, and we promise nothing about when or whether it starts. The room is not kept for you. If the machine can no longer keep the disk of an interrupted rental, the rental ends and its data is deleted. Interruptible rentals are offered only on machines whose provider takes them and that can keep a stopped rental's disk.</p>
+<h2>7A. Cloud instances</h2>
+<p>7A.1 Where we offer them, some machines in the Service are instances that we rent from a cloud supplier at the moment you rent them. The Service shows them as verified cloud machines, with the supplier's name and the minimum charge. We install our agent on the instance, run your rental on it like on any other machine, and have the supplier delete the instance when your rental ends. The instance runs in the supplier's data centre, in the country the listing shows, under the supplier's own security and deletion practices, which we do not control.</p>
+<p>7A.2 The supplier charges us for each hour an instance has started, from when we ask for it, including the time it takes to start. So: when you rent a cloud instance, its first hour is charged at once; while it runs, rental time is charged as section 7.3 says once that hour is used; and when the rental ends, you pay each hour the instance has started, at the rental's hourly price, less what you were already charged. If the instance never started, was not the machine offered, was lost, or the supplier's price rose, you pay only for the time the rental ran, and the rest of the first hour comes back to your balance.</p>
+<p>7A.3 There is no grace period: before the instance starts an hour that your balance, your API key's daily limit or your spending limits can't pay, the rental stops and its instance is deleted, with everything on it.</p>
+<p>7A.4 If the supplier's price for an instance rises above what your rental pays, we e-mail you and end the rental after the notice the e-mail gives (currently 15 minutes), unless the price comes back down first. You then pay only for the time it ran.</p>
+<p>7A.5 A cloud instance can't be stopped with its disk kept, can't hold volumes, and is not offered as an interruptible rental or for reservations. If you end three rentals of cloud instances before they run within an hour, you can't rent another cloud instance for the rest of that hour.</p>
+<p>7A.6 Using a cloud instance does not make you a customer of the supplier, and the supplier has no obligations to you.</p>
+<h2>7B. Reservations</h2>
+<p>7B.1 Where offered, a machine's provider may give a discount for reserving all or part of the machine for a week, a month or three months. The Service shows each term's discount, the total price and the cancellation rule before you buy, and you pay the whole term at once from your paid balance (promotional credit can't pay for a reservation). The price does not change during the term.</p>
+<p>7B.2 During the term, the GPUs, processors, memory and disk you reserved are yours: nobody else can rent them, and you run rentals on them, starting and stopping them as you like, at no charge per hour. Tunnel traffic is charged as usual (section 6.2).</p>
+<p>7B.3 You can cancel a reservation at any time. The time already used is then charged at the discount of the longest shorter term it covered (under a week, at the machine's normal price, without a discount), we keep a cancellation fee of 10% of what is left unused, and the rest comes back to your paid balance. The Service shows what you would get back before you cancel. Section 16.2 applies instead if you are a consumer in the EU or the UK and cancel within 14 days of buying.</p>
+<p>7B.4 If the reserved machine fails (it is offline or unusable for longer than one hour, a reserved GPU fails, its provider stops providing it or is suspended, or it is found in a sanctioned place), if it loses the verification it had when you bought the reservation, or if we end the reservation, everything not yet used comes back to your paid balance, and the time the machine was offline or unusable is not charged. That refund is your only remedy.</p>
+<p>7B.5 When a reservation ends, its rentals stop with their disks kept, storage is charged from then (section 6.2(b)), and you can start them again at the machine's normal price or delete them. We e-mail you a day before a reservation ends, when it ends and if it ends early.</p>
+<p>7B.6 A reservation bought with card money is card-funded for the purposes of the Acceptable Use Policy (section 7.2 there, mining).</p>
+<h2>7C. Windows PC machines</h2>
+<p>7C.1 Where offered, Windows PC machines are providers' Windows computers that run our agent in the Windows Subsystem for Linux. They are cheaper, and they are rented only as interruptible rentals (section 7.9), at the discount the Service shows (currently 50% off the normal price).</p>
+<p>7C.2 They protect your rental much less than other machines, and the Service says so in a note before you rent one. By renting one you accept all of this:</p>
+<ul>
+<li>(a) the provider's Windows account can read the rental's disk at any time;</li>
+<li>(b) the provider can take the computer back at any time. The rental then gets a short notice (currently 30 seconds) and is stopped with its disk kept on the provider's computer, which the provider can read, until the provider shares the computer again; it can be started again only then. A computer that goes offline stops the rental the same way, without notice. Storage is charged only while the computer is online. You may destroy the rental instead; its disk is then wiped the next time the computer is online. If the computer is not shared again within the period in section 8A.4(d), the rental and your volumes on it are given up and deleted;</li>
+<li>(c) the provider's own Windows programs may use the GPU at the same time as your rental, so your work may run slower or run out of GPU memory. That time is billed like any other, and no credit is owed for it;</li>
+<li>(d) GPU faults are not detected on these computers as they are on Linux machines, so a rental that a fault disturbs is not ended and refunded automatically under section 7.7(b);</li>
+<li>(e) GPUs are not reset between renters, so a later renter's program may find traces of your work in GPU memory;</li>
+<li>(f) their disks are never encrypted as section 8.6(a) describes, and they are usually reached through our tunnel.</li>
+</ul>
+<p>7C.3 Use Windows PC machines only for work you can repeat and for data you don't mind others seeing. Never put secrets or personal data on them (section 10.4 of the Acceptable Use Policy).</p>
+<h2>7D. Flux VPS</h2>
+<p>7D.1 What a VPS is. Where offered, you can rent a VPS: a virtual server (KVM) with the plan or custom size, the region (currently Germany or Finland) and the operating system image you choose, with administrator ("root") access over SSH. The Service shows the plans, the limits of custom sizes, and the regions and images on offer. A VPS runs on one server in the region you choose, on servers we operate ourselves, so the parts of these terms about providers do not apply to it. It stays on that server for its whole life: stopping, starting, resizing and reinstalling it keep it there, and it can't be moved to another server. A resize needs room on that server; a disk can grow but never shrink, and a resize restarts a running VPS once. A VPS can't hold volumes, can't be reserved and is never an interruptible rental.</p>
+<p>7D.2 Shared processors. The vCPUs of a VPS are shared: a server's vCPUs are sold beyond its processor threads (currently twice over). A VPS gets at most its vCPUs' worth of processor time, and when the server is busy, processor time is shared among its VPS in proportion to their vCPUs. Its speed can therefore vary with what other customers run, and we promise no particular performance. Its memory and disk are kept for it alone.</p>
+<p>7D.3 Price and billing. Each plan and custom size has a monthly price, shown before you order. A VPS is billed by the hour, at one 730th of its monthly price (rounded up), charged about every minute as section 7.3 describes, and never more than its monthly price in one calendar month (UTC). A stopped VPS is billed in full in the same way, because it keeps its vCPUs, memory and disk on its server: delete it to stop paying. A VPS keeps the price it had when you ordered or last resized it, also if our prices change. A resize, and adding or removing a dedicated IPv4 address (section 7D.9), changes its price from that moment, and for the rest of that month the cap is the new monthly price, counting what the month has already been charged. Traffic is included in the price, through our tunnel and on the VPS's own addresses alike: the per-GB tunnel charge in section 6.2(a) does not apply to a VPS. Promotional credit can pay for a VPS (section 5.4). Prices exclude tax (section 5.9).</p>
+<p>7D.4 Ordering. To order a VPS, your balance must cover at least a day (currently 24 hours) of its price, together with the same number of hours of the rentals you already run and the keep in section 8A.3. Starting a stopped VPS needs the balance section 7.2 describes. An order is refused if no server in the region has room for it. Charging starts once its server has started the VPS, which may be shortly before it answers SSH.</p>
+<p>7D.5 You are its administrator. You alone are responsible for the security of your VPS (its firewall, software updates, passwords and SSH keys) and for everything that runs on it or is sent from its addresses, also if someone else gets into it. We do not filter connections to its public addresses: set up a firewall. The SSH public keys you give when you order or reinstall a VPS are written into it at its first boot. After that you manage access inside the VPS yourself. We hold no password or key that opens your VPS and can't restore your access to it: if you lose access, reinstalling it, which deletes everything on it, is the only way back.</p>
+<p>7D.6 Disks and backups. A VPS's disk exists only on its server, on disks that are not redundant: one failed disk can lose every VPS on that server. We make no backup or copy of a VPS. If a disk of its server fails, the VPS and everything on it are lost, and we tell you and delete the VPS. Reinstalling a VPS wipes its disk, as deleting it does (section 8.6). Keep your own copy, outside the Service, of anything you can't afford to lose (sections 8A.6 and 15.3).</p>
+<p>7D.7 When its server is offline. Section 7.7(a) never ends a VPS. If its server is offline for longer than the time in section 7.7(a), the VPS is stopped with its disk kept and keeps its place on the server. Shorter interruptions are charged as usual. From the moment it is stopped this way, nothing is charged while its server is offline, and a stopped VPS is not charged while we have taken its server out of service. We e-mail you when the server goes offline and when it is back. Once it is back, the Service tries to start the VPS for you (it can't while the terms in force are not accepted for your team, section 4A.4), and from then the VPS is charged again, running or stopped, whether or not it started. If the server does not come back within the period in section 8A.4(d) (currently 30 days), the VPS ends and its data is lost.</p>
+<p>7D.8 When your balance runs out. Section 7.5 applies: after the grace period the VPS is stopped with its disk kept. A stopped VPS is still billed in full (section 7D.3), so when your balance can't pay it we e-mail you, and if it stays unpaid for 48 hours (the period in section 8A.3) the VPS is deleted with everything on it. We e-mail you again a day before. A top-up before then keeps it. A spending limit or an API key's daily limit can stop a VPS (section 7.6), but never deletes it: what it leaves unpaid stays owed.</p>
+<p>7D.9 Addresses. Where its server supports it, which the Service shows, a VPS gets a public IPv6 range (a /80) at no charge, and its outgoing IPv4 traffic leaves from an address it shares with the other VPS on its server. Every VPS can also be reached through our tunnel for SSH and up to 8 other ports (section 8.5). Where offered, you can ask for a dedicated public IPv4 address for a VPS at the price the Service shows. If one is free, it is attached at once; otherwise we aim to have it ready within 48 hours. You pay nothing for it until it is attached and can cancel the request free of charge at any time, which is your only remedy if it takes longer. We may refuse a request and tell you why. Attaching or removing an address restarts a running VPS once. Addresses remain ours and are lent to a VPS while it holds them: you get no right to keep, move or transfer one. We may change or remove an address of a VPS where we need to, for example after an abuse case, a listing on a blocklist or a change to our network, and we tell you where we can. A dedicated IPv4 address we remove stops being charged at once. An address a VPS gives up may be given to someone else after a rest period (currently 7 days).</p>
+<p>7D.10 Network limits. To protect our servers, other customers and other internet users, a VPS can't reach the server it runs on, our private networks or cloud metadata services, and can't send traffic from addresses that are not its own. Other VPS can be reached only over their public addresses, like any other computer on the internet. Outgoing connections to ports 25 and 465 (e-mail) are blocked for every VPS; port 587 stays open for sending through an authenticated mail service. We may unblock ports 25 and 465 for a VPS on request, at our discretion (for example for an established customer whose identity we have checked), and block them again at any time. We may limit the bandwidth and the rate of new connections of any VPS. Section 8.4 also applies.</p>
+<p>7D.11 Our access. We operate the servers that run VPS, so section 8.3 applies to a VPS with us in the place of the provider, and so do sections 9.2 and 15.6: whoever controls a server, or the data centre it stands in, can technically see what runs on it. We do not log in to a VPS or look into its disk or memory in normal operation. Our staff can see a VPS's settings, state and addresses. They open the output of its serial console (what its system prints there, such as boot messages) only with your permission. They can start, stop, restart, suspend or delete it. Each staff action is in your team's audit log (section 4A.12).</p>
+<p>7D.12 Abuse and suspension. If we receive an abuse report about a VPS or its addresses, section 10.2 applies: you get a notice first, except in urgent cases. The hosting companies of our servers often give us 24 hours or less, so the notice may be shorter than 18 hours. A suspended VPS is stopped with its disk kept and is charged like any other stopped VPS (section 7D.3), because its resources stay reserved for you. If the suspension was wrong, we refund that. You can't start it, but you can delete it. As long as your balance pays for it, we keep it for the time the Service shows (currently 14 days). If your balance can't pay for it, section 7D.8 applies, and you can still top up while the VPS is suspended. We e-mail you when it is suspended and at least a day before it is deleted. The same 14 days apply to a VPS kept stopped because its account is frozen (section 14.5) or for a mining review. If we lift a suspension, the VPS stays stopped until you start or delete it.</p>
+<p>7D.13 No promises. Section 15 applies to VPS in full: we promise no uptime, availability or performance, and the 48 hours in section 7D.9 are an aim that gives you no right beyond cancelling the request. Not paying for the time its server is offline (section 7D.7) is your only remedy when a VPS or its server fails, stops or can't be reached, unless the law gives you more.</p>
+<h2>8. What a rental gives you, and its limits</h2>
+<p>8.1 A rental gives you the whole machine (all its GPUs, processors, memory and disk) or the part you chose. Your workload runs inside a container, in which you have administrator ("root") access, or, where offered, in a virtual machine. You connect over SSH with the public keys you provide, and through the ports you declare, either directly on the machine's public address or through our tunnel.</p>
+<p>8.2 Before you rent, the Service shows whether the machine is verified and whether it is a Windows PC machine, its country and region, whether it connects directly or through the tunnel, its hardware and benchmark results, and its reliability record. This information comes largely from the provider and from automated checks. We do not guarantee that it is accurate or complete, or that a machine will perform as listed. Machines not shown as verified are run by independent providers. Verified machines are run by datacentres we have checked, by us, or are cloud instances (section 7A). Windows PC machines are providers' Windows computers (section 7C).</p>
+<p>8.3 How isolation works, and its limits. Each rental gets its own container, network, firewall rules and disk, and GPUs are reset and disks removed between rentals, except on Windows PC machines (section 7C). A rental is blocked from reaching the provider's private network, cloud metadata services and other rentals. These measures are meant to separate renters from each other. They do not protect you from the provider, who controls the physical machine and has administrator access to it, or from anyone who gets control of it. A provider, or an attacker who controls a machine, can see and copy what runs on it, including files, environment variables and secret values, SSH public keys (and any name or e-mail address in their comment), memory, GPU memory and network traffic. The Provider Agreement forbids providers from looking into rentals, but we do not and cannot monitor or prevent it, and we are not responsible if a provider or anyone else accesses, copies, changes or publishes your content. On a machine the Service shows as encrypting its disks, your rental's disk and your volumes are each encrypted with a key of their own, which the machine holds only while the disk is in use (section 8.6). That protects what they held once they are deleted, not what a provider or attacker sees while your rental runs. Choose machines with this in mind, encrypt what you can and use short-lived credentials.</p>
+<p>8.4 To protect providers and other internet users, rentals cannot send e-mail directly on port 25 (a VPS on ports 25 and 465, section 7D.10) and cannot reach private, link-local, carrier-grade NAT or cloud metadata addresses. We may add similar restrictions at any time.</p>
+<p>8.5 If you declare a port as http and the machine uses our tunnel, the rental gets a web address under eu.tunnel.runonflux.io. Encryption (TLS) for that address ends on our tunnel server, which passes the traffic on to your rental. We do not record the content, but we do record connection details (time, client address, address requested and amount of data) for billing and abuse handling. If you need encryption to end inside your rental, declare the port as https instead. TCP and UDP ports get a port number on eu.tunnel.runonflux.io. Addresses and port numbers belong to a rental only while it runs, and are reused later. We may block an address at any time.</p>
+<p>8.6 When a rental ends, for any reason, its containers, network and disk are removed and their disk space is freed. What can still be read from the machine's own disks afterwards depends on the machine:</p>
+<ul>
+<li>(a) On a machine the Service shows as encrypting its disks, the rental's disk (in a container rental the /workspace folder, in a virtual machine its whole disk) and each volume are encrypted with a key of their own, which we make and give the machine only while the disk is in use. When the rental ends we delete its disk's key from our live systems at once, and the machine discards its copy as it removes the disk (if the machine is offline then, when it reconnects or restarts). From then the disk's contents can't be read with that key, unless someone copied the key or the data while the rental ran (section 8.3). An encrypted copy of the key stays in our backups until they expire (section 7 of the Privacy Notice). The same applies to a volume when it is deleted. This describes how the Service works. It is not a promise that your data can never be recovered.</li>
+<li>(b) Files a container rental writes elsewhere than /workspace and its volumes, its container logs and the images it runs are deleted with it, but are not encrypted this way: for them, (c) applies.</li>
+<li>(c) On other machines the space is freed but not overwritten, so until it is reused the data may stay readable to someone with administrator access to the machine's own disks, such as its provider or a later owner of the hardware; the same applies to a volume you delete. Windows PC machines never encrypt their disks this way (section 7C). A cloud instance is deleted at the supplier under the supplier's own deletion practices (section 7A).</li>
+</ul>
+<p>Encrypt sensitive data yourself rather than relying on a deletion to erase it. Keep your own backups, and copy results out before the rental ends (section 15.3).</p>
+<p>8.7 The software that runs rentals on each machine (the agent) reports how the machine's resources are used, for example GPU use, memory, temperature and power, and processor and memory use per rental. We use these reports to charge, find faulty machines and detect abuse, such as mining on card-funded rentals. They do not include the content of your files or traffic. Container logs are fetched from the machine when you ask for them and kept for 30 days. The Privacy Notice explains what we keep and for how long.</p>
+<p>8.8 You choose what runs in your rental, and you must have the rights and licences for it, including licences for NVIDIA and other third-party software in your image. Templates and images we offer are provided as they are, under the licences of the software in them, without any warranty, and you use them at your own risk.</p>
+<p>8.9 We may change or withdraw a feature, product, machine or payment method. If you are paying for what we withdraw, we tell you at least 30 days before. We may pause top-ups, rentals, withdrawals or payments at once when that is needed for safety, for repairs or because the law requires it. We report incidents we know of at <a href="https://cloud.runonflux.com/status" target="_blank" rel="noopener noreferrer">https://cloud.runonflux.com/status</a>, but outages, interruptions and errors can happen at any time and last any length of time.</p>
+<h2>8A. Disks you keep: stopped rentals and volumes</h2>
+<p>8A.1 Stopped rentals. You can stop a rental instead of ending it. Its containers stop, rental time is no longer charged, and its disk (the /workspace folder) is kept on the machine at the storage price (section 6.2(b)) until you start the rental again or destroy it. Files written elsewhere in a container are not kept. Starting again needs the machine to have the rental's resources free: if they are rented to someone else meanwhile, you wait for them or destroy the rental. Secret values you gave when you rented are not kept by us: you give them again at each start. Cloud instances can't be stopped this way (section 7A.5).</p>
+<p>8A.2 Volumes. A volume is a disk of a size you choose on one machine. It belongs to your team, is mounted by your rentals on that machine, one rental at a time, at the path you choose, and keeps its data when those rentals stop or end: only deleting the volume removes it. You attach a volume when you rent, or to a rental while it is stopped. A volume can't be moved to another machine or attached to a rental on another machine. A team can keep up to 50 volumes and attach up to 8 to one rental.</p>
+<p>8A.3 Storage charges and the keep. Storage is charged per GB-hour, about every minute, at the storage price that applied when the rental or the volume was made, and only for time during which its machine is online and in service. From the moment a stopped rental's disk or a volume exists, your balance must hold its storage for a keep period (currently 48 hours). If your balance can no longer pay the storage beyond that keep, we e-mail you, the keep pays for that period, and when it runs out the stopped rental is destroyed and the volume deleted, with everything on them; we e-mail you again a day before. A volume that a running rental has mounted is deleted only once that rental stops. A spending limit or an API key's daily limit never deletes a stopped rental or a volume: only an unpaid balance does.</p>
+<p>8A.4 One machine, no copy. A stopped rental's disk and a volume exist only on the provider's machine they were made on (section 8.3). We keep no copy and can't move them. So:</p>
+<ul>
+<li>(a) while the machine is offline, the data can't be reached, no rental can start with it and no storage is charged. The Service shows whether the machine of a stopped rental or of a volume is online and when it was last connected. We e-mail you once that machine has been offline for a day, and again when it is back;</li>
+<li>(b) a provider can't withdraw a machine from the Service while a rental on it is running or stopped. A provider can withdraw a machine that holds volumes: we then e-mail you at once with the date, 7 days later, on which the volumes still on it are deleted (one that a running rental has mounted, when that rental stops). Until that date the machine takes no new volumes, and while its provider keeps it offered you can rent it with your volume attached and copy your data out. We do not guarantee that the provider keeps it online or offered;</li>
+<li>(c) if we take a machine out of service (for a fault, for abuse or because the law requires it), nobody can rent it until we put it back, and no storage is charged meanwhile. We e-mail you if you keep a stopped rental or a volume on it, and again when it is back;</li>
+<li>(d) if the machine fails, or its provider turns it off and never brings it back, the data is lost. A stopped rental whose machine has been away for 30 days ends and a volume on it is deleted, never sooner than a day after we told you the machine is offline, and we e-mail you. Storage is charged only up to when the machine was last connected.</li>
+</ul>
+<p>8A.5 Deleting. Destroying a stopped rental or deleting a volume stops its storage charges at once and removes its data from the machine as section 8.6 describes. If the machine is offline at that moment, the data is removed when the machine reconnects. A volume can't be deleted while it is attached to a rental that could still start with it: detach it or destroy the rental first. You can't close your account while it keeps volumes.</p>
+<p>8A.6 Not a storage service. A stopped rental's disk and a volume are a convenience between rentals, not a storage or backup service. They can be lost at any time. Keep a copy elsewhere of anything you can't afford to lose (section 15.3).</p>
+<h2>9. Your content</h2>
+<p>9.1 Your content remains yours. You allow us, the provider of the machine you rent and the cloud supplier of a cloud instance to store, copy, process and transmit it as needed to run the Service for you.</p>
+<p>9.2 We do not look at your content, sell it or use it to train models. This covers what is inside your rentals, VPS and apps: files, environment variables, logs, databases and the content of traffic. Our staff look only when you ask for help and give permission, for that one rental or app and that problem, for at most 24 hours at a time. We do not look inside to investigate abuse: we use reports, the usage reports in section 8.7 and what anyone can see from outside. We preserve or disclose what we hold when the law requires it, or allows it to prevent death or serious harm. We have no duty to monitor or review your content, and we do not.</p>
+<p>9.3 You are solely responsible for your content, for its legality, and for having the rights and permissions to run, store and send it. The Service is not designed for personal data of other people, health or financial data, or any other data that the law requires to be specially protected, and we make no promise that it meets any law or standard for such data. If you put such data on the Service anyway, you do so at your own risk and you are responsible for complying with the law, including having a lawful basis, informing the people concerned and covering transfers to the country of the machine you choose.</p>
+<p>9.4 Where data protection law nevertheless treats us as your processor for personal data in your content, these terms are your instructions to us and this section is our processor agreement: we process that data only to run the Service as these terms describe; our staff who can reach it are bound to confidentiality; you authorise, generally, the independent providers whose machines you choose (anywhere in the world, as each listing shows) the cloud suppliers of cloud instances, and the independent operators of the nodes that run your Flux Cloud apps, as our sub-processors, and the Service shows who they are before you rent, or for apps which nodes run them, which is our notice of any change; we keep to the security measures section 8 describes and you accept that, given sections 8.3 and 15.6, they are appropriate for what you choose to put on the Service; we tell you without undue delay if we become aware of a breach affecting your content; we give you reasonable help, at your cost, with requests from the people concerned and with your other duties, as far as we can given that we cannot see into rentals; the data is deleted when your rentals end as section 8.6 describes; and we give you the information needed to show this, which is in these terms and the Privacy Notice. We do not sign other data processing agreements.</p>
+<h2>10. Acceptable use, and when we may stop something</h2>
+<p>10.1 You must follow the Acceptable Use Policy, and make sure that anyone you let use your account, team, API keys, endpoints or rentals does too.</p>
+<p>10.2 If a rental, app or account breaks these terms, the Acceptable Use Policy or the law, we may pause or stop it, block a tunnel address, revoke API keys, freeze balances and earnings linked to the breach, or suspend the account. We follow sections 13 and 14 of the Acceptable Use Policy: a written rule, evidence checked by a person, a notice with 18 hours to answer, two people for the decision, and the smallest step that works. Only the urgent cases listed there may be stopped first and explained afterwards. A rental we stop is kept stopped with its disk where its machine can keep it, and is charged like any other stopped rental, because its space stays reserved for you (section 14.5; for a VPS, section 7D.12). If we were wrong, we refund that.</p>
+<p>10.3 We tell you what we did and why, and you can ask for a review within 6 months, as sections 13.5 and 13.6 of the Acceptable Use Policy describe. If we were wrong, we lift the restrictions, correct our records, and refund or make up for the time you lost. The limits in section 15 apply to any other claim, as far as the law allows.</p>
+<p>10.4 Costs caused by a breach. If your breach of these terms or the Acceptable Use Policy makes someone charge us, for example a fee or penalty of a hosting or network company, a payment processor or a blocklist, you owe us that amount. We show you what we were charged, and we may take it from your balance.</p>
+<p>10.5 Information. If we ask you for information we reasonably need to check a report or whether you follow these terms, answer within the time we give. If you don't, we decide on what we have.</p>
+<h2>11. Providers and the Flux network</h2>
+<p>11.1 Providers make machines available under the Provider Agreement. Providers supply machine capacity to us and we sell rentals to you, so you deal with us for billing, refunds and complaints. That does not make us responsible for what providers do (section 15.4).</p>
+<p>11.2 Providers are independent third parties, not our employees, agents or partners. We check machines' hardware with automated benchmarks and act on problems we find, but we do not control, inspect, monitor or vouch for providers, their machines, their networks or their conduct.</p>
+<p>11.3 The Flux network is decentralised. Independent operators run its nodes on their own machines and choose the software they run, and nobody, including us, controls them, the blockchain, the price of FLUX or whether a node stays online. FluxOS is open source. A signed network policy is published with it, which includes a list of apps the network refuses. We add an app to that list only as sections 13 and 14 of the Acceptable Use Policy allow, and never alone (two people must agree).</p>
+<h2>12. Flux Cloud apps paid from your balance</h2>
+<p>12.1 You can register, update and renew Flux Cloud apps and pay for them from your balance instead of sending FLUX yourself. Apps run on FluxOS nodes operated by independent node operators under the rules of the Flux network. We do not run the nodes. Sections 12C.4 to 12C.8 also apply to apps paid from your balance. This section covers how you pay for apps through us.</p>
+<p>12.2 The price. Before anything is signed, the Service shows the price in US dollars for the app and the term you chose. It is the price the Flux network's own price service gives. We charge it to your balance (paid balance, or promotional credit as section 5.4 allows), and we pay the network in FLUX from a wallet of ours. The charge counts against your spending limits and an API key's daily limit like any other. We do not send a message above the price limit the Service applies (currently USD 2,000), or one whose FLUX price we can't check against our own FLUX rate. Marketplace templates priced above the network's price can't be paid from the balance.</p>
+<p>12.3 The order of events. Every change to an app is a message that the app's owner signs (section 12.6). We charge your balance once the message is signed and before we send it to the network. We then refund the charge in full, without your asking, if the network refuses the message, if our payment can't be made in time, if the payment is never included in the chain, or if the network stores the message without applying it. Once the network has applied the message, the charge is final (section 12.10). A team can have at most 20 messages on their way at one time.</p>
+<p>12.4 Updates the network does not charge for. The network makes some updates free. Our wallet still pays the network a small amount of FLUX to carry such a message (currently 0.1 FLUX), so we charge a fee for it: what that FLUX costs at our rate, rounded up to the cent, and at least USD 0.01. The Service shows the fee as the price before you sign. Handing an app over (section 12.7) is such an update.</p>
+<p>12.5 Messages held for review. Rarely, we pay for a message and the network holds it, but the app in force is a different message. We then can't tell automatically whether our payment took effect. The message waits for our staff, the charge stands meanwhile, and automatic renewal of that app is switched off. Our staff either refund the charge or confirm it, at their discretion, and you see their decision in the Service. While 3 of a team's messages wait this way, it can't send further paid messages.</p>
+<p>12.6 Who owns and signs. On the Flux network an app is owned by an identity, and every change is signed by its owner:</p>
+<ul>
+<li>(a) if you sign in with a wallet, your wallet owns the app and you sign each message yourself. An API key can prepare a message and send your signature, but a person signs it, within the time the Service shows;</li>
+<li>(b) if you sign in with e-mail, Google or Apple, the app is owned by the Flux identity that Flux sign-in keeps for you. It signs when you ask in a signed-in session, never for an API key;</li>
+<li>(c) where offered, a team's app can be owned by the Flux identity that Flux sign-in keeps for the team. Its members then change the app within their roles, with API keys too, and every change is in the team's audit log.</li>
+</ul>
+<p>12.7 Custody. The identities in section 12.6(b) and (c) are custodial: Flux sign-in, which we run, holds their keys, not you. That lets you, or a team's members and keys, change an app without a wallet. It also means that whoever controls your sign-in, or the team's owner and admins, controls the app, and that you depend on Flux sign-in to change it. If you want control that does not depend on us, use a wallet you hold. The owner of an app, or an owner or admin of the team, can hand a wallet-owned app over to the team's identity (its current owner signs once) and can hand it back to a wallet address at any time. A hand-over keeps the app's term and costs the fee in section 12.4. We e-mail the team's owner and admins whenever one of its apps gets a new owner, including by a change made outside the Service. We are not liable for the loss or misuse of a custodial identity, except as section 15.9 requires.</p>
+<p>12.8 Renewing. You can renew an app for a further period (currently about a week, two weeks, a month, three months, six months or a year, counted in blocks of the Flux chain) while it is active, up to the network's longest term. Automatic renewal is on by default for a new app paid from the balance, and the Service shows that before you pay; you can switch it off at any time, before or after paying. While it is on, you authorise us to renew the app for the period you chose shortly before its term ends (currently about 3 days before) and to charge your balance the price that applies then, each time, until you switch it off. Where automatic renewal from the balance is not yet available for an app, the Service says so, and you renew by hand. A renewal is signed with a key of ours that the network accepts only for extending an app's term: it changes nothing else in the app. Automatic renewal runs under the spending limits of the member, and the daily limit of the API key, that switched it on. It switches itself off, with an e-mail to you, if that member can no longer deploy for the team or that key is revoked, if the app gets a new owner outside the Service, if its owner cancels it on the network, if a card subscription renews the same app, or if a renewal's FLUX was spent without the network applying it. We do not ask you to accept the terms again for each automatic renewal.</p>
+<p>12.9 When a renewal can't be made. From about 9 days before an app's term ends, if automatic renewal is on and your balance is short of the expected price, we e-mail you. If an automatic renewal fails, any charge for it is refunded, we e-mail you, and we try again at growing intervals until the term ends. If automatic renewal is off, we e-mail you about 9 days before its term ends and once more about a day before. These reminders are a courtesy: an app whose term ends is removed whether or not a reminder reached you. When the term ends without a renewal, the app expires and the network removes it, and neither we nor the network can bring the app or its data back.</p>
+<p>12.10 What is final. A payment made on the Flux network can't be reversed. Once the network has applied a message, its charge is not refunded, also if you then change or cancel the app, or if the nodes running it fail, lose its data or stop. Cancelling an app on the network returns nothing for the unused term, from the network or from us. Sections 12.3 and 12.5 say when a charge is refunded. We also refund the unused part of a term when section 13.7 of the Acceptable Use Policy says so.</p>
+<p>12.11 What we don't control. The Flux network sets its own prices and rules and can change them, and independent operators run its nodes. We do not promise that an app will run, perform, keep its data or stay available, that the network will keep accepting messages the way it does today, or that payment from the balance will always be offered. If we stop offering it, apps already paid for keep the term the network gave them. When you close your account or a team, we stop paying for its apps and release them from the balance: they run until the term already paid for ends, and their owner on the network can still change them, so hand an app to a wallet you control (section 12.7) before closing if a custodial identity owns it.</p>
+<h2>12A. Serverless endpoints</h2>
+<p>12A.1 Where offered, an endpoint is a queue of jobs and the workers that run them. You say what the workers run (one of our worker templates or your own image), what they rent (GPUs or processors, and filters such as GPU model, region, whether the machine is verified, Windows PC machines and a highest price per hour), and how many there may be at once. Your clients queue jobs through the API, and the Service starts and stops workers as jobs arrive.</p>
+<p>12A.2 Workers are rentals. Each worker is a rental of your team, started and destroyed by the Service for you on a machine the Service picks within your filters. Everything these terms say about rentals applies to it: its price is fixed when it starts, and it is charged about every minute from when it runs until it is destroyed. That includes the time a worker waits for the next job, until the idle time you set (60 seconds unless you change it). Nothing is added for the endpoint, and queueing a job costs nothing. Interruptible workers cost the interruptible price and may be interrupted (section 7.9); the job of an interrupted worker goes back to the queue.</p>
+<p>12A.3 Your authority to us. By making or changing an endpoint you authorise the Service to rent workers for it, up to the number you set, without asking you each time, until you delete the endpoint. Workers run for the member who made or last changed the endpoint, with the API key that member used: your team's balance and spending limits, that member's limits and that key's daily limit apply to every worker, and each start needs the balance that a rental needs (section 7.2). If that member leaves or may no longer rent, if the key is revoked, if the terms in force are not accepted for the team, or if the balance or a limit can't pay, no worker starts and jobs wait.</p>
+<p>12A.4 Limits. The Service shows the current limits on endpoints, workers, job sizes, queue lengths, run times and attempts (currently, for example, 10 endpoints a team, 10 workers an endpoint and 20 a team, inputs and results of at most 1 MiB, and a job that runs for at most the time you set, never more than 7 days).</p>
+<p>12A.5 Job data. The inputs and results of jobs are your content (section 9). We delete a job's input when the job ends, and its result one day after it ends, so read results in time or have your worker store them elsewhere. We keep the job's record (its status, times, attempts and errors) for 30 days. Jobs run on providers' machines like any rental: sections 8.3 and 15.6 apply to everything you send them.</p>
+<p>12A.6 No promise that a job runs. Machines that match your filters may not be free, workers can fail, and a job that no worker takes or finishes in time expires, times out or fails. You pay for workers' time, not per job, whether or not jobs succeed.</p>
+<p>12A.7 Callers. Anyone who holds an API key that reaches an endpoint can queue jobs on it, which makes the Service rent workers at your cost. Give callers a key limited to that endpoint, with a daily limit. You are responsible for the jobs your callers send, and the Acceptable Use Policy applies to them.</p>
+<h2>12B. Flux Drive plans paid from your balance</h2>
+<p>12B.1 Where offered, you can pay for a Flux Drive plan (storage for the period the Service shows, currently 30 days) from your balance. We charge your balance the plan's price when you pay, with VAT where we charge it, and the plan starts once Flux Drive confirms it. If Flux Drive refuses the payment, we give the charge back to your balance.</p>
+<p>12B.2 Automatic renewal. Automatic renewal is on by default when you pay for a Flux Drive plan from your balance, and the checkout shows that before you pay; you can untick it there, or switch it off or on at any time on the Drive page. While it is on, you authorise us to renew the same plan for a further period shortly before it ends (currently about 3 days before) and to charge your balance the price that applies then, with VAT where we charge it, each time, until you switch it off. The new period starts when the current one ends. Renewals are charged to the team that pays for the plan, under its balance and spending limits. If the balance is short or a charge is refused, we use an automatic top-up where you have them on, e-mail you and try again about every 24 hours. Automatic renewal switches itself off if the plan is still not renewed 7 days after its period ended, if the plan is paid another way, or if your team is closed or frozen. We do not ask you to accept the terms again for each automatic renewal.</p>
+<h2>12C. Flux Cloud apps paid from your own wallet</h2>
+<p>12C.1 You can register, update and renew an app by signing with a wallet and paying the network directly, without an account or a balance. Sections 4 to 8A, 12 and 12B (apart from section 4.2) then do not apply, except where this section says so.</p>
+<p>12C.2 You alone hold the keys of your wallet. We can't recover them, sign for you, or change or cancel your payment. We never ask for your password, seed phrase or private key.</p>
+<p>12C.3 The network sets the price, and the Service shows it before you sign. A payment on the blockchain can't be reversed. If the network does not accept a message you paid for because of a fault in our software, write to us and we refund it. You pay any network fees.</p>
+<p>12C.4 An app runs for the term you paid for, on nodes the network chooses within your settings. It is removed with its data when the term ends, unless you renew it. Nodes leave, fail and get replaced, so an app can move at any time and data on one node can be lost. Use several instances and keep your own backups.</p>
+<p>12C.5 We do not change your app, its settings or its owner. We do so only if you ask us to and approve that exact change. This includes apps from our marketplace: if a template needs an important update, we tell you and you decide.</p>
+<p>12C.6 Your app's specification is public on the network unless you encrypt it, and so are its owner's address and its payments. Don't put secrets in a public specification. Operators must not look into apps, but someone who controls a node may be technically able to.</p>
+<p>12C.7 Keep a contact in the specification that reaches you. We send notices there (section 13.3 of the Acceptable Use Policy).</p>
+<p>12C.8 Refunds. If we have an app removed, section 13.7 of the Acceptable Use Policy says when we refund the unused part of its term. We pay in FLUX to the wallet that paid: the unused share of the FLUX you paid. Apps paid from a balance are refunded to that balance. If you end an app yourself, nothing is refunded, unless the law gives you that right (section 16).</p>
+<p>12C.9 The network may slow an app that keeps using more bandwidth or processor time than its share, so that the other apps on a node work. This is not a penalty.</p>
+<p>12C.10 You accept these terms by signing in with your wallet and confirming them. A new version applies as section 18 says.</p>
+<h2>12D. Flux AI</h2>
+<p>12D.1 The Service includes an AI assistant, Flux AI. We store your conversations with it (your messages, its replies, the tools it used for you and your ratings) for up to 12 months to run, check and improve it, including to evaluate and train its models, and then delete them automatically. Before storing them we mask e-mail addresses, keys, seed phrases, passwords, tokens, and wallet and IP addresses, but masking can miss something: do not enter secrets. This is separate from the content of your apps, which section 9.2 protects.</p>
+<p>12D.2 Flux AI can't sign or spend for you. A specification it prepares takes effect only when you check, sign and pay for it. Its answers can be wrong and are not financial, legal or technical advice.</p>
+<h2>13. Our software and names</h2>
+<p>13.1 While you have an account, you may use the Service and our software (the console, API, command-line tools and SDKs) for your own purposes, under these terms. Software we publish under an open-source licence is governed by that licence.</p>
+<p>13.2 You must not copy, change or reverse engineer our software except as the law or an open-source licence allows, try to get around metering, limits or security controls, or use the Service other than through the interfaces we publish.</p>
+<p>13.3 You may build and sell services that run on rentals, including access to machines you rent, provided you and your customers follow the Acceptable Use Policy. You are responsible for your customers and answer to us for everything they do, and they have no rights against us. You may not resell or transfer your balance.</p>
+<p>13.4 If you send us ideas or suggestions, we may use them freely, without paying you.</p>
+<p>13.5 Flux, Flux Cloud, Flux Compute and the Flux logos are trade marks of InFlux Technologies USA LLC or its licensors. Do not use them in a way that suggests we endorse or work with you.</p>
+<p>13.6 We and our licensors keep all rights in the Service and our software that these terms do not expressly give you.</p>
+<h2>14. Suspension and closing your account</h2>
+<p>14.1 You can close your account by writing to support@runonflux.io or, where the Service offers it, in the Service. Before it is closed, your rentals (your VPS included) must be ended and your volumes deleted (by you, or by our support at your request), your available money refunded or withdrawn, and any dispute or freeze settled. Closing revokes your API keys, releases your Flux Cloud apps (section 12.11) and cancels your promotional credit. Section 4A.9 says how a shared team is closed.</p>
+<p>14.2 When we may end or limit the agreement. We may suspend, limit or close your account or team, or stop a rental, reservation, endpoint or app payment:</p>
+<ul>
+<li>(a) if you break these terms, the Acceptable Use Policy or the law, as section 10.2 says;</li>
+<li>(b) if you do not pay what you owe, after we have told you and given you 7 days, unless another section sets a time (such as sections 7.5 and 7D.8);</li>
+<li>(c) if the law, a court or an authority requires it, or your account is linked to fraud or sanctions;</li>
+<li>(d) when we stop offering a service to all customers or to a whole group of them, such as a country. We tell you at least 30 days before, and we refund the unused part of what you paid; or</li>
+<li>(e) for any other reason, at our discretion. We may refuse to serve anyone. Two people decide this, we tell you at least 7 days before where we can, and we refund the unused part of what you paid. This is not a penalty and needs no breach, so sections 13 and 14 of the Acceptable Use Policy do not limit it.</li>
+</ul>
+<p>You can end the agreement at any time without a reason.</p>
+<p>14.3 If we close your account, or stop offering the Service, we refund your unused paid balance under section 5.6, unless the law forbids it. We may first keep what you owe us, including reversed payments and fees, and we do not refund money that came from fraud or that the law requires us to block or hand over.</p>
+<p>14.4 If you have not signed in for 24 months, we may close your account after e-mailing you at least 30 days before. We refund your unused paid balance where we can (section 5.6); what we cannot refund we keep and deal with as unclaimed property law requires.</p>
+<p>14.5 Frozen accounts. When we freeze an account or team (for example for a payment dispute, a fraud warning, a sanctions match, an abuse case or a mining review), its running rentals are stopped with their disks kept, and its volumes kept, while we decide. We do not charge for them while the account is frozen, because a frozen account can't top up. A rental we pause for abuse without freezing the account is charged as section 10.2 says. If we have not lifted the freeze within the keep period the Service shows (currently 3 days; for a VPS, 14 days, section 7D.12), they are destroyed with everything on them. We destroy nothing earlier, unless the machine fails or the law requires it. If you ask for a review, do it early in that time, so that we can answer before it ends. We e-mail you when the freeze starts and a day before anything is destroyed. Reservations end when an account is frozen, and what is unused comes back as section 7B.3 says; if we lift the freeze, we also give back the cancellation fee. Apart from that fee, lifting a freeze does not bring back what it ended or destroyed.</p>
+<p>14.6 Sections 5.6, 5.7, 9, 13, 15, 16, 17, 20 and 21, and anything else that by its nature should survive, continue to apply after the agreement ends.</p>
+<h2>15. Disclaimers, risks and limits on our liability</h2>
+<p>15.1 NO WARRANTIES. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SERVICE, ALL MACHINES, RENTALS, TEMPLATES, IMAGES, SOFTWARE, THE AGENT, THE TUNNEL, FLUX CLOUD APPS AND EVERYTHING ELSE WE PROVIDE OR MAKE AVAILABLE ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. WE DISCLAIM ALL WARRANTIES AND CONDITIONS, EXPRESS, IMPLIED OR STATUTORY, INCLUDING ANY WARRANTY OF MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, QUIET ENJOYMENT, SECURITY, AND ANY WARRANTY ARISING FROM A COURSE OF DEALING OR USAGE OF TRADE. WE DO NOT PROMISE THAT THE SERVICE OR ANY MACHINE WILL BE AVAILABLE, UNINTERRUPTED, TIMELY, SECURE, ERROR-FREE OR FREE OF HARMFUL COMPONENTS, THAT ANY MACHINE WILL PERFORM AS LISTED, THAT DATA WILL BE KEPT, RETURNED OR DELETED, OR THAT ANY INFORMATION IN THE SERVICE IS ACCURATE. THERE IS NO SERVICE LEVEL AGREEMENT AND NO UPTIME COMMITMENT UNLESS A FEATURE'S OWN TERMS EXPRESSLY STATE ONE.</p>
+<p>15.2 High-risk uses. Do not use the Service where a failure, delay or exposure could cause death, injury, environmental damage or serious harm, such as controlling medical devices, vehicles, aircraft, weapons or critical infrastructure. You do so entirely at your own risk.</p>
+<p>15.3 DATA LOSS. DATA ON THE SERVICE CAN BE LOST AT ANY TIME AND FOR ANY REASON, WITH OR WITHOUT NOTICE: FOR EXAMPLE WHEN A RENTAL ENDS (EVERYTHING ON IT IS THEN DELETED BY DESIGN), WHEN A PROVIDER'S MACHINE FAILS, GOES OFFLINE OR LEAVES THE SERVICE, WHEN A DISK FAILS (THE DISKS OF THE SERVERS THAT RUN VPS ARE NOT REDUNDANT, AND WE DO NOT BACK THEM UP), WHEN STORAGE GOES UNPAID, WHEN WE STOP OR SUSPEND A RENTAL OR ACCOUNT, WHEN AN APP'S TERM ENDS ON THE FLUX NETWORK, OR BECAUSE OF A BUG, AN ATTACK OR AN ERROR BY US OR ANYONE ELSE. WE KEEP NO COPY OF YOUR CONTENT AND CANNOT RECOVER IT. YOU ALONE ARE RESPONSIBLE FOR BACKING UP YOUR CONTENT OUTSIDE THE SERVICE. TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE ARE NOT LIABLE FOR ANY LOSS, CORRUPTION, EXPOSURE OR DELETION OF DATA.</p>
+<p>15.4 Providers, the Flux network and other third parties. Most machines are run by independent providers, cloud instances by cloud suppliers, the servers that run VPS in data centres of hosting companies, and Flux Cloud apps by independent node operators on the Flux network. Payments run through Stripe and public blockchains, and the Service relies on hosting and network companies such as OVH, Hetzner, Cloudflare and Google. We do not control, monitor or vouch for any of them, and, to the maximum extent permitted by law, we are not responsible or liable for their acts, omissions, availability, security, conduct or content. A provider's breach of the Provider Agreement does not give you a claim against us.</p>
+<p>15.5 CONTENT ON THE SERVICE. WE DO NOT CREATE, CONTROL, REVIEW OR ENDORSE THE CONTENT THAT RUNS ON OR PASSES THROUGH THE SERVICE. CONTENT, SOFTWARE, IMAGES, TEMPLATES, MODELS, APPS AND DATA ON ANY MACHINE, NODE OR TUNNEL ADDRESS, OR SENT TO YOU THROUGH THE SERVICE, MAY BE MALICIOUS, HARMFUL, INFRINGING, INACCURATE, OFFENSIVE OR UNLAWFUL, AND A MACHINE MAY ITSELF BE COMPROMISED. TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE ARE NOT RESPONSIBLE OR LIABLE FOR ANY CONTENT, WHETHER IT IS YOURS, A PROVIDER'S, ANOTHER USER'S OR ANYONE ELSE'S, OR FOR ANY HARM IT CAUSES. YOU USE AND RELY ON ANY CONTENT AT YOUR OWN RISK.</p>
+<p>15.6 NO PRIVACY OR CONFIDENTIALITY FOR WHAT YOU PUT ON THE SERVICE. WE GIVE NO PROMISE OF PRIVACY, CONFIDENTIALITY OR SECURITY FOR YOUR CONTENT. ANYTHING YOU RUN, STORE OR SEND THROUGH THE SERVICE MAY BE ACCESSED, COPIED, CHANGED, EXPOSED, SHARED OR MADE PUBLIC BY PROVIDERS, CLOUD SUPPLIERS, NODE OPERATORS, OTHER USERS OR ATTACKERS, AT ANY TIME. TREAT EVERYTHING YOU PUT ON THE SERVICE AS POTENTIALLY PUBLIC. DO NOT STORE SECRETS, CREDENTIALS, OTHER PEOPLE'S PERSONAL DATA OR REGULATED DATA ON IT UNLESS YOU ACCEPT THAT RISK. TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE ARE NOT LIABLE FOR ANY ACCESS TO, OR DISCLOSURE, COPYING OR PUBLICATION OF, YOUR CONTENT. This section does not weaken what we promise about our own staff in section 9.2. It is about the content of your rentals, endpoints and apps. How we handle the personal data we hold about you as our customer is in the Privacy Notice.</p>
+<p>15.7 EXCLUDED LOSSES. TO THE MAXIMUM EXTENT PERMITTED BY LAW, NEITHER WE NOR OUR AFFILIATES, OFFICERS, EMPLOYEES, AGENTS OR SUPPLIERS WILL BE LIABLE TO YOU FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, BUSINESS, CONTRACTS, GOODWILL, ANTICIPATED SAVINGS, DATA OR USE, OR COST OF SUBSTITUTE SERVICES, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY (CONTRACT, TORT INCLUDING NEGLIGENCE, STRICT LIABILITY OR OTHERWISE), EVEN IF WE WERE TOLD THEY WERE POSSIBLE.</p>
+<p>15.8 LIABILITY CAP. TO THE MAXIMUM EXTENT PERMITTED BY LAW, OUR TOTAL LIABILITY, AND THAT OF OUR AFFILIATES, OFFICERS, EMPLOYEES, AGENTS AND SUPPLIERS, FOR ALL CLAIMS TOGETHER ARISING OUT OF OR RELATING TO THESE TERMS OR THE SERVICE IS LIMITED TO THE LESSER OF (A) THE FEES YOU PAID US FOR THE SERVICE IN THE 3 MONTHS BEFORE THE EVENT THAT GAVE RISE TO THE FIRST CLAIM AND (B) USD 100. THIS CAP DOES NOT REDUCE OUR DUTY TO REFUND UNUSED PAID BALANCE UNDER SECTION 5.6. THE LIMITS IN THIS SECTION 15 APPLY EVEN IF A REMEDY FAILS OF ITS ESSENTIAL PURPOSE, AND THEY ARE AN ESSENTIAL PART OF THE BARGAIN: WITHOUT THEM OUR PRICES WOULD BE HIGHER.</p>
+<p>15.9 What we don't limit. Nothing in these terms limits or excludes liability that cannot be limited or excluded by law, or your mandatory rights as a consumer where you live. This includes, where the applicable law says so, liability for death or personal injury caused by negligence, for fraud or fraudulent misrepresentation, for harm caused intentionally or by gross negligence, and the statutory rights of consumers to digital services that conform to the contract. Where the law does not allow a disclaimer or limit in this section 15, it applies to the greatest extent the law allows.</p>
+<p>15.10 Your indemnity. To the maximum extent permitted by law, you will defend, indemnify and hold harmless us and our affiliates, officers, employees and agents from and against all claims, demands, losses, damages, fines, penalties, costs and expenses (including reasonable legal fees) arising out of or relating to: your content; your use of the Service, and that of your team's members, API keys, callers and customers; your breach of these terms, the Acceptable Use Policy or the law; your infringement of anyone's rights; and any claim by a provider, a node operator, a cloud supplier, an authority or any other third party connected with any of these. We may take over the defence of any such claim at your expense, and you will cooperate with us. You may not settle a claim that affects us without our written consent.</p>
+<p>15.11 Some places do not allow certain disclaimers or limits, so some of section 15 may not apply to you. In that case they apply to the greatest extent the law of that place allows.</p>
+<h2>16. Consumers</h2>
+<p>16.1 If you use the Service as a consumer, the laws of the country where you live may give you rights that a contract cannot take away. Nothing in these terms affects them.</p>
+<p>16.2 Right of withdrawal in the EU and the UK. If you are a consumer in the EU or the UK, you may cancel a top-up or a reservation within 14 days of buying it, without giving a reason, by writing to support@runonflux.io (you may use the model withdrawal form of your country's consumer law, but you don't have to). When you start a rental, buy a reservation or ask us to send a Flux Cloud app message, you ask us to start providing the Service at once, within the 14 days. So, if you cancel:</p>
+<ul>
+<li>(a) a top-up: we refund the part of it you have not spent, as section 5.6 says;</li>
+<li>(b) a reservation: we refund what you paid less a proportionate amount for the time already provided at the reservation's price, without the cancellation fee or the discount adjustment of section 7B.3;</li>
+<li>(c) a rental, a cloud instance's first hour or a Flux Cloud app message that has been fully provided (the rental has ended, the hour has started, or the network has applied the message) can't be cancelled, because you asked us to provide it at once and accepted that you would then lose the right to cancel it.</li>
+</ul>
+<p>We refund within 14 days of receiving your cancellation, by the method you paid with where possible.</p>
+<p>16.3 If you are a consumer living in the EU, the UK, or another country whose law gives you the right to bring a claim in the courts where you live, or protects you from a choice of law or an arbitration agreement, you keep those rights: you may bring a claim in your local courts, and the mandatory consumer protection rules of your country apply alongside section 17.2.</p>
+<h2>16A. Moving to another provider</h2>
+<p>16A.1 You can move your data and apps to another provider or to your own servers at any time. Tell us at support@runonflux.io. No notice longer than 2 months applies.</p>
+<p>16A.2 For up to 30 days after that, we keep the service running at its normal price, help you as far as is reasonable, and keep it secure. You can ask for more time. If 30 days is technically not possible, we tell you within 14 working days, say why, and give a date no later than 7 months away.</p>
+<p>16A.3 You can take your content, images, configuration and settings with you, through SSH, the API, the console or your app's own tools. Fetch it before you end the service, because ending it deletes the data. If you are switching to another provider and need more time, write to support@runonflux.io before you end it, and we agree with you how long we keep it: at least 30 days where the law gives you that right. While we keep it, you pay the normal price of a stopped rental or VPS and nothing extra. Your balance must cover it: if it runs out, the usual rules for unpaid services apply (section 8A.3; for a VPS, section 7D.8). This does not limit rights the law gives you.</p>
+<p>16A.4 We charge nothing for moving away, and nothing extra for the data you take out. Fixed-term purchases (a reservation or an app's term) follow their own rules on what is refunded.</p>
+<p>16A.5 This section gives customers in the EU the rights in Regulation (EU) 2023/2854 (the Data Act). We offer it to everyone. It does not apply to test versions, or where the law forbids it.</p>
+<h2>17. Disputes and the law that applies</h2>
+<p>17.1 Tell us first. If you have a complaint or a claim, write to support@runonflux.io with your account details, the problem and what you want us to do. You and we agree to try to resolve it informally for at least 30 days before starting arbitration or a court case.</p>
+<p>17.2 Governing law. These terms, and every dispute arising out of or relating to them or the Service, are governed by the laws of the State of Delaware, USA, and the US Federal Arbitration Act, without regard to conflict-of-law rules, except as section 16.3 provides.</p>
+<p>17.3 BINDING INDIVIDUAL ARBITRATION. EXCEPT AS SECTIONS 16.3, 17.5 AND 17.7 PROVIDE, ANY DISPUTE, CLAIM OR CONTROVERSY BETWEEN YOU AND US ARISING OUT OF OR RELATING TO THESE TERMS, THE SERVICE OR OUR RELATIONSHIP, INCLUDING ITS EXISTENCE, VALIDITY, SCOPE OR ENFORCEABILITY (A "DISPUTE"), WILL BE RESOLVED ONLY BY FINAL AND BINDING ARBITRATION OF YOUR INDIVIDUAL CLAIM, ADMINISTERED BY JAMS UNDER ITS STREAMLINED ARBITRATION RULES AND PROCEDURES (FOR CLAIMS UP TO USD 250,000) OR ITS COMPREHENSIVE ARBITRATION RULES AND PROCEDURES (FOR LARGER CLAIMS), AND, IF YOU ARE A CONSUMER, ITS CONSUMER ARBITRATION MINIMUM STANDARDS. The seat of arbitration is Wilmington, Delaware. Hearings are held by video or telephone unless the arbitrator decides an in-person hearing is needed. The arbitrator decides all Disputes, including whether a Dispute must be arbitrated, except that a court decides any question about sections 17.4 and 17.6. The arbitrator's award is final and may be entered in any court with jurisdiction. Fees are paid as the JAMS rules provide; where you are a consumer, we pay the fees the Consumer Minimum Standards place on the business.</p>
+<p>17.4 CLASS ACTION AND JURY TRIAL WAIVER. YOU AND WE MAY BRING CLAIMS AGAINST EACH OTHER ONLY IN AN INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY CLASS, COLLECTIVE, CONSOLIDATED OR REPRESENTATIVE ACTION OR ARBITRATION. THE ARBITRATOR MAY NOT CONSOLIDATE CLAIMS OF MORE THAN ONE PERSON OR AWARD RELIEF FOR ANYONE BUT THE INDIVIDUAL CLAIMANT. YOU AND WE EACH WAIVE THE RIGHT TO A TRIAL BY JURY.</p>
+<p>17.5 Exceptions. Either of us may bring an individual claim in a small-claims court that has jurisdiction, for as long as it stays there. Either of us may ask a court for an injunction or other urgent relief to stop the infringement or misuse of intellectual property, the misuse of the Service, or the unauthorised access to systems or data, without first going to arbitration.</p>
+<p>17.6 Mass filings. If 25 or more similar demands for arbitration are filed against us by or with the help of the same or coordinated counsel or organisations, they are administered under the JAMS Mass Arbitration Procedures and Guidelines, and the parties agree to have them decided in batches as those procedures allow. If this section 17.6 or the class action waiver in section 17.4 is found unenforceable for a claim, that claim (and only that claim) goes to the courts named in section 17.9, and it may not proceed in arbitration on a class or mass basis.</p>
+<p>17.7 YOUR RIGHT TO OPT OUT. YOU CAN OPT OUT OF ARBITRATION (SECTIONS 17.3 AND 17.6) BY E-MAILING support@runonflux.io WITH THE SUBJECT "Arbitration opt-out", YOUR NAME AND THE E-MAIL ADDRESS OF YOUR ACCOUNT, WITHIN 30 DAYS OF FIRST ACCEPTING THESE TERMS. If you opt out, Disputes go to the courts named in section 17.9, and the class action and jury trial waiver in section 17.4 still applies to the extent the law allows. Opting out does not affect anything else in these terms.</p>
+<p>17.8 ONE YEAR TO BRING A CLAIM. TO THE MAXIMUM EXTENT PERMITTED BY LAW, ANY CLAIM ARISING OUT OF OR RELATING TO THESE TERMS OR THE SERVICE MUST BE BROUGHT (IN ARBITRATION OR, WHERE ALLOWED, IN COURT) WITHIN ONE YEAR AFTER IT AROSE. OTHERWISE IT IS PERMANENTLY BARRED.</p>
+<p>17.9 Courts. Any Dispute that is not arbitrated (because of section 16.3, 17.5, 17.6 or 17.7, or because the arbitration agreement does not apply) is brought only in the state or federal courts located in New Castle County, Delaware, and you and we submit to their jurisdiction and venue, except as section 16.3 provides.</p>
+<p>17.10 Changes to this section. If we make a material change to sections 17.3 to 17.8, we tell you at least 30 days before it takes effect. The change does not apply to a Dispute that either of us notified to the other before it took effect, and you may reject it by opting out as section 17.7 describes within those 30 days, in which case the version you last accepted continues to apply to you.</p>
+<h2>18. Changes to these terms</h2>
+<p>18.1 We may change these terms at any time by publishing a new version with a new date at the top. A new version applies from the date it shows. If a change materially reduces your rights or adds costs to services you already use, we will try to tell you by e-mail or in the Service before it takes effect. Where the law gives you a longer notice or a right to leave, you have it.</p>
+<p>18.2 When a new version takes effect, the Service asks you (for a team, its owner or an admin) to accept it before the next top-up, rental, withdrawal or pairing code, and refuses those actions until you do. What already runs carries on. Using the Service after a new version takes effect also means you accept it. If you do not accept a change, stop using the Service and close your account; you can ask for a refund of your unused paid balance under section 5.6.</p>
+<h2>19. Notices</h2>
+<p>19.1 We send notices to the e-mail addresses on your account or your team, or show them in the Service. Keep your addresses up to date. A notice is given when we send or show it, whether or not you read it.</p>
+<p>19.2 Send notices to us at support@runonflux.io and, for formal legal notices, also by post to InFlux Technologies USA LLC, 8 The Green, Suite B, Dover, Delaware 19901, United States.</p>
+<p>19.3 Messages about security, payments, your balance, your rentals, your VPS, your volumes, your reservations, the renewal and expiry of your Flux Cloud apps and Flux Drive plans and changes to these terms are part of the Service and cannot be switched off. You can switch off product news at any time.</p>
+<h2>20. General</h2>
+<p>20.1 Entire agreement. These terms and the documents listed in section 1.3 are the whole agreement between us about the Service and replace anything said or written before about it.</p>
+<p>20.2 Assignment. We may transfer or assign this agreement, or any of our rights and duties under it, to any company in our group or to anyone who takes over the Service or our business, without your consent; we will tell you if we do. You may not transfer it without our written consent.</p>
+<p>20.3 Force majeure. We are not liable for any failure or delay caused by events outside our reasonable control, including: failures, departures or misconduct of providers, cloud suppliers or Flux network node operators; forks, halts, reorganisations, congestion, attacks or rule changes of the Flux network or any other blockchain; outages or failures of our hosting, network and service suppliers (such as OVH, Hetzner, Cloudflare, Google and Stripe); internet and power failures; cyber attacks; sanctions, export controls and other acts of governments, regulators or courts; changes in law; war, terrorism, civil unrest, epidemics, natural disasters, fires, floods and labour disputes.</p>
+<p>20.4 Severability and waiver. If a court or arbitrator finds part of these terms invalid or unenforceable, that part is changed as little as needed to make it enforceable (or removed, if that is not possible), and the rest stays in force, except as section 17.6 provides. If we do not enforce a right straight away, we do not waive it and can still enforce it later.</p>
+<p>20.5 Independent parties. We and you are independent parties. Nothing in these terms creates a partnership, employment, agency or fiduciary relationship. Nobody else has rights under these terms, except our affiliates, officers, employees, agents and suppliers, who may rely on sections 15 and 17.</p>
+<p>20.6 Language. These terms are written in English. If we translate them, the English version applies.</p>
+<p>20.7 Electronic communications. You agree to receive these terms, notices, invoices and statements electronically, and that accepting them by clicking in the Service is your signature.</p>
+<p>20.8 Export and sanctions. You must comply with all export control and sanctions laws that apply to your use of the Service. We may refuse, freeze, block or report anything, including money, as those laws require.</p>
+<p>20.9 Parental controls. Tools such as computer hardware, software and filtering services that can help you limit children's access to harmful material are commercially available. You can find current providers by searching for "parental control software".</p>
+<p>20.10 Contact for authorities. Authorities and customers can reach us at support@runonflux.io, in English.</p>
+<h2>21. Contact</h2>
+<p>InFlux Technologies USA LLC, 8 The Green, Suite B, Dover, Delaware 19901, United States</p>
+<ul>
+<li>Support, refunds, privacy requests and legal notices: support@runonflux.io</li>
+<li>Abuse reports: abuse@runonflux.com or <a href="https://cloud.runonflux.com/abuse" target="_blank" rel="noopener noreferrer">https://cloud.runonflux.com/abuse</a></li>
+<li>Security: security@runonflux.com</li>
+</ul>
+</div>
